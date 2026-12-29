@@ -303,7 +303,7 @@ const clearG=()=>{delete val.gh;delete val.gw;delete val.gd};
 function area(a){const out=[];for(const w of a.replace(/[(),]/g,' ').split(/\s+/).filter(Boolean)){if(/^\d/.test(w))break;if(/(시|도|구|군|읍|면|동|가|로|길)$/.test(w)||/(로|길)\d/.test(w))out.push(w.replace(/\d+(-\d+)?$/,m=>/(로|길)\d/.test(w)?'':m));else if(!out.length)out.push(w)}const noRoad=out.filter(w=>!/(로|길)$/.test(w));return (noRoad.length?noRoad:out).join(' ')}
 /* address search and GPS only work on a normal https host, not inside the shared preview page */
 /* Kakao JavaScript key, restricted to the registered site domain */
-const KAKAO_KEY='';
+const KAKAO_KEY='61a876e0308bd8aa4d65c4d42da44364';
 const HOSTED=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname);
 const tel=(n,name,lines,url)=>`<div class="hosp"><span class="t">${name}<small>${lines.join('<br>')}</small>${url?`<a class="src" href="${url}" target="_blank" rel="noopener">${H[lang].src}</a>`:''}</span><a class="ic" href="tel:${n}" target="_blank" rel="noopener" aria-label="${name} ${n}">${svg(I.phone)}</a></div>`;
 const note=m=>{const el=$('addrmsg');if(el)el.textContent=m};
@@ -318,10 +318,10 @@ function findGps(){if(!navigator.geolocation)return note(H[lang].gpsfail);note(H
 document.addEventListener('click',e=>{const b=e.target.closest('[data-loc]');if(b)(b.dataset.loc=='gps'?findGps:findAddr)()});
 const escH=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function hospsHTML(){const x=H[lang],a=(val.addr||'').trim();if(!a)return '';
- if(val.foundFor==a){if(val.state)return `<p class="fine">${x[val.state]}</p>`;
-  return `<h2 class="hh">${x.listhead}</h2><div class="rows">${val.found.map(h=>`<div class="hosp"><span class="t">${escH(h.place_name)}<small>${[h.distance?(h.distance<1000?h.distance+'m':(h.distance/1000).toFixed(1)+'km'):'',escH(h.phone),escH(h.road_address_name||h.address_name)].filter(Boolean).join('<br>')}</small><a class="src" href="${escH(h.place_url.replace(/^http:/,'https:'))}" target="_blank" rel="noopener">${x.hours}</a></span>${h.phone?`<a class="ic" href="tel:${escH(h.phone)}" target="_blank" rel="noopener" aria-label="${escH(h.place_name)}">${svg(I.phone)}</a>`:''}</div>`).join('')}</div>`}
- if(!KAKAO_KEY&&/관저|원내|가수원|건양대/.test(a))return `<h2 class="hh">${x.checked}</h2><div class="rows">${tel('042-520-0000','대전코젤병원 (소아청소년과)',['042-520-0000',x.h_kz,'대전 유성구 계백로 927'],'https://jarame.or.kr/hospitals/-31406')}${tel('1577-3330','건양대학교병원 소아청소년과',['1577-3330',x.h_wk,x.h_er,'대전 서구 관저동로 158'],'https://m.kyuh.ac.kr/main/sub01_0902.do')}${tel('042-542-7582','관저참소아청소년과의원',['042-542-7582',x.h_call,'대전 서구 관저중로 72, 3층'],'https://jarame.or.kr/hospitals/-32779')}</div><p class="fine">${x.warn}</p>`;
- return ''}
+ let msg='';if(val.foundFor==a){if(val.state=='listfail')msg=`<p class="fine">${x.listfail}</p>`;else{if(val.state)return `<p class="fine">${x[val.state]}</p>`;
+  return `<h2 class="hh">${x.listhead}</h2><div class="rows">${val.found.map(h=>`<div class="hosp"><span class="t">${escH(h.place_name)}<small>${[h.distance?(h.distance<1000?h.distance+'m':(h.distance/1000).toFixed(1)+'km'):'',escH(h.phone),escH(h.road_address_name||h.address_name)].filter(Boolean).join('<br>')}</small><a class="src" href="${escH(h.place_url.replace(/^http:/,'https:'))}" target="_blank" rel="noopener">${x.hours}</a></span>${h.phone?`<a class="ic" href="tel:${escH(h.phone)}" target="_blank" rel="noopener" aria-label="${escH(h.place_name)}">${svg(I.phone)}</a>`:''}</div>`).join('')}</div>`}}
+ if(/관저|원내|가수원|건양대/.test(a))return msg+`<h2 class="hh">${x.checked}</h2><div class="rows">${tel('042-520-0000','대전코젤병원 (소아청소년과)',['042-520-0000',x.h_kz,'대전 유성구 계백로 927'],'https://jarame.or.kr/hospitals/-31406')}${tel('1577-3330','건양대학교병원 소아청소년과',['1577-3330',x.h_wk,x.h_er,'대전 서구 관저동로 158'],'https://m.kyuh.ac.kr/main/sub01_0902.do')}${tel('042-542-7582','관저참소아청소년과의원',['042-542-7582',x.h_call,'대전 서구 관저중로 72, 3층'],'https://jarame.or.kr/hospitals/-32779')}</div><p class="fine">${x.warn}</p>`;
+ return msg}
 function hosps(){const el=$('hosps');if(el)el.innerHTML=hospsHTML()}
 function findList(){const a=(val.addr||'').trim();if(!a)return $('addr').focus();val.foundFor=a;val.state='listwait';hosps();
  const done=(state,found)=>{if(val.foundFor!=a)return;val.state=state;val.found=found;hosps()};
