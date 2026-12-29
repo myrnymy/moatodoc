@@ -127,7 +127,7 @@ h1,:lang(ko) h1{font:700 24px/34px var(--body);letter-spacing:-.025em}
 .hero.rise .bear{animation:shrink .9s cubic-bezier(.22,.8,.24,1)}@keyframes shrink{from{width:120px;height:136px;bottom:128px}}
 @media (prefers-reduced-motion:reduce){.hero.rise,.hero.rise .bear{animation:none}}
 .cute .screen.p-lang{position:absolute;left:22px;right:22px;top:238px;margin:0;border-radius:24px;padding:4px 20px 6px;overflow:visible;box-shadow:0 8px 28px rgba(31,42,46,.10);flex:none}
-.p-lang .langs button{min-height:45px}.p-lang .langs button:last-child{border-bottom:0}.p-lang .soon,.p-lang .hint{display:none}
+.p-lang .langs button{min-height:45px}.p-lang .langs button:last-child{border-bottom:0}.p-lang .hint{display:none}.phone .langs button{min-height:0;height:39px;padding-top:0;padding-bottom:0}.phone p.soon{margin-top:8px}
 .lang-foot{position:absolute!important;left:0;right:0;bottom:0;background:transparent!important}
 .agree{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--hair)}.agree:last-child{border-bottom:0}
 .agree>label{flex:1;display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 0}.agree input{position:absolute;opacity:0;width:1px;height:1px}
@@ -139,7 +139,7 @@ h1,:lang(ko) h1{font:700 24px/34px var(--body);letter-spacing:-.025em}
 .doc h4{margin:0 0 6px;font-size:18px;line-height:26px}
 .doc dl>div{display:block;padding:12px 0}.doc dt{width:auto;font-size:12px;font-weight:700}.doc dd{font-size:15px;line-height:23px;font-weight:500;margin-top:2px}
 .phone dl{display:block;margin:0}.phone dt,.phone dd{border:0;padding:0}.phone dl>div{border-bottom:1px solid var(--hair)}
-.phone p{margin-block:0}.phone p.lead{margin:0 0 20px}.phone p.fine{margin:12px 0 0}.phone p.tag{margin:4px 0 0}.phone p.soon{margin:10px 0 0}.phone .hero p{margin:4px 0 0}.phone p.state{margin-top:12px}.phone .sec h3{margin:0 0 14px}
+.phone p{margin-block:0}.phone p.lead{margin:0 0 20px}.phone p.fine{margin:12px 0 0}.phone p.tag{margin:4px 0 0}.phone p.soon{margin:10px 0 0;text-align:center}.phone .hero p{margin:4px 0 0}.phone p.state{margin-top:12px}.phone .sec h3{margin:0 0 14px}
 .doc dt{margin:0;color:var(--ink-muted)}.doc dd{margin:2px 0 0}
 .pick::after{content:""!important;width:8px;height:8px;flex:none;border-right:2px solid var(--control);border-bottom:2px solid var(--control);transform:translateY(-2px) rotate(45deg)}
 .phone .hero p.langlabel{position:absolute;left:0;right:0;top:208px;margin:0;font-size:14px;line-height:20px;font-weight:700;color:var(--ink-muted)}
@@ -230,7 +230,7 @@ const ONB=['rel','consent','baby','body','now'];
 const TABS=['home','log','help','card'];
 function screen(){
  const x=h(),tx=t();
- if(page=='lang')return {body:`<div class="langs" id="langs" aria-label="Language">${LANGS.filter(l=>l[0]).map(([c,n])=>`<button data-l="${c}" aria-pressed="${c===lang}"><span class="lname"><svg class="flag" viewBox="0 0 36 24" aria-hidden="true">${FLAG[c]}</svg>${n}</span><span class="mark"></span></button>`).join('')}</div><p class="soon">Filipino · ภาษาไทย (soon)</p><div class="hint" id="hint" role="status"></div>`,cta:[lang?tx[16]:'다음 · Next','next',!lang]};
+ if(page=='lang')return {body:`<div class="langs" id="langs" aria-label="Language">${LANGS.filter(l=>l[0]).map(([c,n])=>`<button data-l="${c}" aria-pressed="${c===lang}"><span class="lname"><svg class="flag" viewBox="0 0 36 24" aria-hidden="true">${FLAG[c]}</svg>${n}</span><span class="mark"></span></button>`).join('')}</div><p class="soon">추후 업데이트 · Coming soon: Filipino · ภาษาไทย</p><div class="hint" id="hint" role="status"></div>`,cta:[lang?tx[16]:'다음 · Next','next',!lang]};
  if(page=='rel')return {body:`<h1>${tx[13]}</h1><div class="rows">${tx[14].map((o,i)=>`<label><span class="t">${o}</span><input type="radio" name="rel" data-k="rel" value="${i}"><span class="mark"></span></label>`).join('')}</div>`,cta:[tx[16],'next',val.rel===undefined]};
  if(page=='consent'){const c=C[lang];return {body:`<h1>${c[0]}</h1><div>${c[1].slice(0,2).map(([a],i)=>`<div class="agree"><label><input type="checkbox" data-k="c${i}"><span class="mark"></span><span class="t">${a}</span></label><button class="view" data-doc="${i}">${D[lang].view}</button></div>`).join('')}</div><p class="fine">${c[2]}</p>`,cta:[tx[16],'next',!(val.c0&&val.c1)]}}
  if(page=='baby')return {body:`<h1>${tx[1]}</h1><input class="field" data-k="name" aria-label="${tx[1]}"><span class="label">${tx[2]}</span>${pick('date',tx[2])}${tog('nodate',tx[6])}<div id="approx" ${val.nodate?'':'hidden'}><span class="label">${tx[7]}</span>${pick('age',tx[7],tx[8])}</div>`,cta:[tx[16],'next']};
