@@ -302,7 +302,7 @@ const clearG=()=>{delete val.gh;delete val.gw;delete val.gd};
 function area(a){const out=[];for(const w of a.replace(/[(),]/g,' ').split(/\s+/).filter(Boolean)){if(/^\d/.test(w))break;if(/(시|도|구|군|읍|면|동|가|로|길)$/.test(w)||/(로|길)\d/.test(w))out.push(w.replace(/\d+(-\d+)?$/,m=>/(로|길)\d/.test(w)?'':m));else if(!out.length)out.push(w)}const noRoad=out.filter(w=>!/(로|길)$/.test(w));return (noRoad.length?noRoad:out).join(' ')}
 /* address search and GPS only work on a normal https host, not inside the shared preview page */
 /* Kakao JavaScript key, restricted to the registered site domain */
-const KAKAO_KEY='';
+const KAKAO_KEY='61a876e0308bd8aa4d65c4d42da44364';
 const HOSTED=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname);
 const tel=(n,name,lines,url)=>`<div class="hosp"><span class="t">${name}<small>${lines.join('<br>')}</small>${url?`<a class="src" href="${url}" target="_blank" rel="noopener">${H[lang].src}</a>`:''}</span><a class="ic" href="tel:${n}" target="_blank" rel="noopener" aria-label="${name} ${n}">${svg(I.phone)}</a></div>`;
 const note=m=>{const el=$('addrmsg');if(el)el.textContent=m};
