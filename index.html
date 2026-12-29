@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아이사랑 앱 시안</title>
+<meta name="claude:search" content="아이사랑 앱 시안. 언어를 고르고 동의와 아기 정보를 입력하면 홈 화면에서 월별 발달 체크, 걱정 기록, 증상 카드를 눌러볼 수 있는 모바일 프로토타입. 예시 데이터이고 진단을 하지 않는다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Baloo+2:wght@600;700&family=Noto+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>:root{color-scheme:light;--bg:#faf8f4;--surface:#fff;--ink:#1f2a2e;--ink-muted:#52636a;--control:#738388;--on-primary:#fff;--watch:#7a4b00;--alert:#b3261e;--pink:#f28b8b;--pink-ink:#a93d5c;--pink-soft:#ffeef0;--sky-soft:#e4f3fb;--sun-soft:#fff4c7}</style>
+<style>
+.phone{--body:"Noto Sans","Noto Sans KR",system-ui,sans-serif;--title:"Baloo 2","Jua",var(--body);--fill:#f6f3f2;--hair:#eee8e6;position:relative;width:360px;height:760px;overflow:hidden;border-radius:40px;background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--hair),0 12px 40px rgba(31,42,46,.10);font-family:var(--body);display:flex;flex-direction:column}
+:lang(ja) .phone,.phone:lang(ja){--body:"Noto Sans","Noto Sans JP",sans-serif}
+.phone:lang(zh),:lang(zh) .phone{--body:"Noto Sans","Noto Sans SC",sans-serif}
+*{box-sizing:border-box}
+button,input,textarea{font-family:var(--body);color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--pink-ink);outline-offset:2px}
+.bar{display:flex;align-items:center;gap:14px;min-height:56px;padding:16px 20px 0}
+.back{width:36px;height:36px;margin-left:-8px;display:grid;place-items:center;flex:none}
+.prog{flex:1;height:4px;border-radius:4px;background:var(--fill);overflow:hidden;margin-right:36px}.prog i{display:block;height:100%;background:var(--pink-ink)}
+.screen{flex:1;min-height:0;overflow-y:auto;padding:12px 24px 24px}
+.screen.flush{padding:0 0 24px}
+.foot{padding:8px 24px 24px}
+.cta{display:block;width:100%;min-height:54px;border-radius:16px;background:var(--pink-ink);color:var(--on-primary);font-size:17px;font-weight:700}
+.cta:disabled{background:var(--fill);color:var(--ink-muted);cursor:default}
+.cta.red{background:var(--alert)}
+.link{display:block;width:100%;min-height:44px;margin-top:6px;font-size:15px;font-weight:500;color:var(--ink-muted);text-decoration:underline;text-underline-offset:3px}
+h1{font:700 26px/36px var(--title);margin:8px 0 8px;letter-spacing:-.01em}
+:lang(ko) h1{font-weight:400}
+h2{font-size:13px;line-height:20px;font-weight:700;color:var(--ink-muted);margin:28px 0 4px}
+.lead{margin:0 0 20px;font-size:15px;line-height:24px;color:var(--ink-muted)}
+.fine{font-size:12px;line-height:18px;color:var(--ink-muted);margin:12px 0 0}
+.ko{display:block;font-size:13px;line-height:20px;font-weight:400;color:var(--ink-muted)}
+.rows>*{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;padding:10px 0;border-bottom:1px solid var(--hair);text-align:left;font-size:17px;line-height:24px}
+.rows>*:last-child{border-bottom:0}
+.rows .t{flex:1;min-width:0}.rows small{display:block;font-size:13px;line-height:19px;color:var(--ink-muted)}
+.ic{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--pink-soft);color:var(--pink-ink)}
+.chev{color:var(--control);flex:none}
+.mark{width:22px;height:22px;flex:none;border-radius:50%;border:1.5px solid var(--control);display:grid;place-items:center;font-size:13px}
+[aria-pressed="true"]>.mark,input:checked+.mark{background:var(--pink-ink);border-color:var(--pink-ink);color:var(--on-primary)}
+[aria-pressed="true"]>.mark::after,input:checked+.mark::after{content:"✓"}
+.rows input{position:absolute;opacity:0;width:1px;height:1px}
+input:focus-visible+.mark{outline:2px solid var(--pink-ink);outline-offset:2px}
+.field{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--fill);padding:0 16px;font-size:17px;text-align:left}
+textarea.field{padding:14px 16px;min-height:110px;resize:none}
+.label{display:block;font-size:13px;font-weight:700;color:var(--ink-muted);margin:18px 0 6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pick{display:flex;justify-content:space-between;align-items:center}.pick::after{content:"⌄";color:var(--control)}.pick:disabled{opacity:.4;cursor:default}
+.tog{display:flex;align-items:center;gap:8px;min-height:38px;font-size:14px;color:var(--ink-muted)}.tog input{width:18px;height:18px;accent-color:var(--pink-ink)}
+.brand{display:flex;align-items:center;justify-content:center;gap:8px;font:700 34px/44px var(--title);color:var(--pink-ink)}
+.tag{text-align:center;margin:4px 0 0;font-size:14px;line-height:22px;color:var(--ink-muted)}
+.art{display:block;width:100%;height:150px}
+.hint{min-height:20px;text-align:center;font-size:13px;color:var(--pink-ink)}
+.blink{animation:blink .5s ease-in-out 3}@keyframes blink{50%{background:var(--pink-soft)}}
+@media (prefers-reduced-motion:reduce){.blink{animation:none;background:var(--pink-soft)}}
+.head{padding:28px 24px 26px;background:linear-gradient(var(--sky-soft),var(--surface))}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:28px}.who b{display:block;font-size:17px;line-height:22px}.who small{font-size:13px;color:var(--ink-muted)}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font:700 19px var(--title);color:var(--pink-ink);box-shadow:0 2px 8px rgba(31,42,46,.08)}
+.head h1{margin:0 0 4px}.head .lead{margin-bottom:18px}
+.pad{padding:0 24px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--hair);padding:8px 8px 18px}
+.tabs button{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;font-size:11px;line-height:14px;color:var(--ink-muted);text-align:center}
+.tabs button[aria-current="page"]{color:var(--pink-ink);font-weight:700}
+.answers{display:grid;gap:10px;margin-top:28px}
+.answers button{min-height:58px;border-radius:16px;background:var(--fill);font-size:17px;font-weight:500}.answers button:hover{background:var(--pink-soft)}
+.state{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--pink-ink);margin-top:12px}.state::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.state.alert{color:var(--alert)}.state.watch{color:var(--watch)}
+dl{margin:8px 0 0}dl>div{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--hair)}dt{width:92px;flex:none;font-size:15px;color:var(--ink-muted)}dd{margin:0;font-size:19px;line-height:28px;font-weight:700}
+.sheet{position:absolute;inset:0;display:flex;align-items:flex-end;background:rgba(31,42,46,.35)}
+.panel{width:100%;background:var(--surface);border-radius:28px 28px 0 0;padding:20px 24px 28px}
+.wheels{display:flex;gap:8px;align-items:flex-end}.col{flex:1;text-align:center;font-size:13px;color:var(--ink-muted)}
+.wheel{height:220px;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;border-radius:14px;background:linear-gradient(transparent 88px,var(--fill) 88px 132px,transparent 132px)}
+.wheel::before,.wheel::after{content:"";display:block;height:88px}.wheel div{height:44px;line-height:44px;scroll-snap-align:center;font-size:22px;color:var(--ink);cursor:pointer}
+.acts{display:flex;gap:10px;margin-top:16px}.acts button{flex:1;min-height:52px;border-radius:16px;background:var(--fill);font-size:18px}.acts .ok{background:var(--pink-ink);color:var(--on-primary)}
+[hidden]{display:none!important}
+.phone{--body:"Pretendard Variable","Noto Sans","Noto Sans KR",system-ui,sans-serif;--title:var(--body);--brand:"Baloo 2","Jua","Zen Maru Gothic","ZCOOL KuaiLe",sans-serif;letter-spacing:-.01em}
+.phone:lang(ja){--body:"Pretendard Variable","Noto Sans JP",sans-serif}.phone:lang(zh){--body:"Noto Sans","Noto Sans SC",sans-serif}
+h1,:lang(ko) h1{font:700 24px/34px var(--body);letter-spacing:-.025em}
+.rows>*{border-bottom:1px solid var(--hair)}.cta{border-radius:14px}
+/* 첫 화면: 그림 + 흰 시트 */
+.hero{flex:none;position:relative;overflow:hidden;background:linear-gradient(var(--sky-soft),#f4fafd)}
+.hero svg.art2{position:absolute;inset:0;width:100%;height:100%}
+.hero .tagbox{position:absolute;left:0;right:0;text-align:center}
+.hero .tagbox svg{display:block;margin:0 auto}
+.hero p{margin:4px 0 0;font-size:13px;font-weight:600;color:var(--pink-ink)}
+.cute .screen{position:relative;margin-top:-26px;border-radius:28px 28px 0 0;background:var(--surface);padding:26px 24px 12px;box-shadow:0 -6px 24px rgba(31,42,46,.07)}
+.cute h1{margin:0 0 12px}.cute .foot{background:var(--surface)}
+.cute .rows>*{min-height:52px}
+.langs button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:49px;border-bottom:1px solid var(--hair);font-size:17px;text-align:left}
+.langs button[aria-pressed="true"]{font-weight:700;color:var(--pink-ink)}
+.soon{font-size:12px;color:var(--control);margin:10px 0 0}
+.langs.blink{animation:blink .5s ease-in-out 3}
+.gatebtn{margin-top:10px}
+.cback{position:absolute;left:12px;top:16px;z-index:2;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.85);display:grid;place-items:center}
+/* 홈 */
+.home{padding-bottom:8px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:26px 22px 14px}
+.top small{display:block;font-size:13px;color:var(--ink-muted)}.top b{font-size:20px;letter-spacing:-.02em}
+.bell{width:40px;height:40px;border-radius:50%;background:var(--fill);display:grid;place-items:center}
+.hcard{margin:0 18px;border-radius:24px;padding:20px;background:linear-gradient(150deg,#b8486a,#96324f);color:#fff;box-shadow:0 12px 24px rgba(169,61,92,.28)}
+.kid{display:flex;align-items:center;gap:12px}.kid .face{width:52px;height:52px;border-radius:50%;background:var(--sun-soft);display:grid;place-items:center}
+.kid b{display:block;font-size:18px}.kid span{font-size:13px;opacity:.85}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;margin:18px 0 16px;text-align:center}.stats div+div{border-left:1px solid rgba(255,255,255,.25)}
+.stats small{display:block;font-size:11px;opacity:.8}.stats b{font-size:17px}
+.hcard .cta{background:#fff;color:var(--pink-ink);min-height:50px}
+.hcard .meta{display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px}
+.meter{height:6px;border-radius:6px;background:rgba(255,255,255,.25);margin-bottom:14px;overflow:hidden}.meter i{display:block;height:100%;background:#fff}
+.sec{padding:24px 22px 4px}.sec+.sec,.band{border-top:8px solid #f6f4f3}
+.sec h3{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 14px;font-size:17px;letter-spacing:-.02em}.sec h3 small{font-size:12px;font-weight:500;color:var(--ink-muted)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:20px 14px 22px;text-align:center}
+.quick button{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12px;font-weight:600;line-height:16px}
+.quick .ic{width:52px;height:52px;border-radius:18px}
+.quick button:nth-child(2) .ic{background:var(--sky-soft);color:#2c6f93}.quick button:nth-child(3) .ic{background:var(--sun-soft);color:#8a6200}.quick button:nth-child(4) .ic{background:#e3f2ef;color:#0f6e66}
+.doms{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+.dom{display:flex;align-items:center;gap:10px;padding:9px 0;font-size:14px;font-weight:600;line-height:18px}.dom .ic{width:36px;height:36px;background:var(--fill);color:var(--ink-muted)}
+.dom small{display:block;font-size:12px;font-weight:500;color:var(--control)}
+.dom.ok .ic{background:#e3f2ef;color:#0f6e66}.dom.ok small{color:#0f6e66}.dom.watch .ic{background:#fff0d1;color:var(--watch)}.dom.watch small{color:var(--watch)}.dom.alert .ic{background:#fce9e7;color:var(--alert)}.dom.alert small{color:var(--alert)}
+.line{display:flex;overflow-x:auto;scrollbar-width:none;padding-bottom:14px}
+.step{flex:0 0 66px;position:relative;padding-top:22px;text-align:center;font-size:12px;color:var(--ink-muted)}
+.step::before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:var(--hair)}
+.step::after{content:"";position:absolute;left:50%;top:2px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#d9d2cf}
+.step.on{color:var(--pink-ink);font-weight:700}.step.on::after{width:14px;height:14px;top:0;margin-left:-7px;background:var(--pink-ink);box-shadow:0 0 0 5px var(--pink-soft)}
+.grow{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:14px}.grow th{font-size:12px;font-weight:500;color:var(--ink-muted);text-align:right;padding:0 0 6px}.grow th:first-child,.grow td:first-child{text-align:left}.grow td{text-align:right;padding:10px 0;border-top:1px solid var(--hair);font-weight:700}.grow td:first-child{font-weight:500;color:var(--ink-muted)}
+.hero .bear{position:absolute;left:50%;transform:translateX(-50%);overflow:visible}
+.hero .hills{position:absolute;left:0;bottom:0;width:100%;height:120px}
+.hero .sky{position:absolute;left:0;top:0;width:360px;height:240px}
+.hero.full{flex:1;height:auto}.hero.full .hills{height:230px}
+.hero.rise{animation:lift .9s cubic-bezier(.22,.8,.24,1)}@keyframes lift{from{height:var(--from,760px)}}
+.hero.rise .bear{animation:shrink .9s cubic-bezier(.22,.8,.24,1)}@keyframes shrink{from{width:120px;height:136px;bottom:128px}}
+@media (prefers-reduced-motion:reduce){.hero.rise,.hero.rise .bear{animation:none}}
+.cute .screen.p-lang{position:absolute;left:22px;right:22px;top:238px;margin:0;border-radius:24px;padding:4px 20px 6px;overflow:visible;box-shadow:0 8px 28px rgba(31,42,46,.10);flex:none}
+.p-lang .langs button{min-height:45px}.p-lang .langs button:last-child{border-bottom:0}.p-lang .soon,.p-lang .hint{display:none}
+.lang-foot{position:absolute!important;left:0;right:0;bottom:0;background:transparent!important}
+.agree{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--hair)}.agree:last-child{border-bottom:0}
+.agree>label{flex:1;display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 0}.agree input{position:absolute;opacity:0;width:1px;height:1px}
+.agree .t{flex:1;font-size:15px;line-height:21px;font-weight:600}
+.view{flex:none;min-height:40px;font-size:13px;color:var(--ink-muted);text-decoration:underline;text-underline-offset:3px}
+.doc{position:absolute!important;inset:0;z-index:5;display:flex;align-items:flex-end;background:rgba(31,42,46,.4)}
+.doc .panel{max-height:88%;display:flex;flex-direction:column;padding:22px 24px 24px}
+.doc .scroll{overflow-y:auto;margin-bottom:14px}
+.doc h4{margin:0 0 6px;font-size:18px;line-height:26px}
+.doc dl>div{display:block;padding:12px 0}.doc dt{width:auto;font-size:12px;font-weight:700}.doc dd{font-size:15px;line-height:23px;font-weight:500;margin-top:2px}
+.phone dl{display:block;margin:0}.phone dt,.phone dd{border:0;padding:0}.phone dl>div{border-bottom:1px solid var(--hair)}
+.phone p{margin-block:0}.phone p.lead{margin:0 0 20px}.phone p.fine{margin:12px 0 0}.phone p.tag{margin:4px 0 0}.phone p.soon{margin:10px 0 0}.phone .hero p{margin:4px 0 0}.phone p.state{margin-top:12px}.phone .sec h3{margin:0 0 14px}
+.doc dt{margin:0;color:var(--ink-muted)}.doc dd{margin:2px 0 0}
+.pick::after{content:""!important;width:8px;height:8px;flex:none;border-right:2px solid var(--control);border-bottom:2px solid var(--control);transform:translateY(-2px) rotate(45deg)}
+.phone .hero p.langlabel{position:absolute;left:0;right:0;top:208px;margin:0;font-size:14px;line-height:20px;font-weight:700;color:var(--ink-muted)}
+.hero .langlabel{text-align:center}
+.kid .face{position:relative;flex:none;padding:0;cursor:pointer}.kid .face img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.kid .face .cam{position:absolute;right:-3px;bottom:-3px;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--pink-ink);display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.gadd{display:block;width:100%;min-height:50px;margin:0 0 18px;border-radius:14px;background:var(--pink-soft);color:var(--pink-ink);font-weight:700;font-size:15px}
+.gdel{color:var(--control);font-size:11px;padding:4px 6px}
+input[type=date].field{-webkit-appearance:none;appearance:none;display:block}
+a.maplink{display:grid;place-items:center;margin-top:12px;padding:8px 12px;text-align:center;text-decoration:none}a.maplink[aria-disabled]{background:var(--fill);color:var(--ink-muted)}
+.rows>a,.quick a{color:inherit;text-decoration:none}.quick a{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12px;font-weight:600;line-height:16px}.quick a small{margin-top:-6px;font-size:11px;font-weight:500;color:var(--ink-muted)}
+.quick a .ic{background:#e3f2ef;color:#0f6e66}#mapq{font-weight:700;color:var(--ink)}#mapq:empty{display:none}
+.hh{margin:26px 0 4px;font-size:15px}.hosp{align-items:flex-start!important}.hosp small{display:block;line-height:1.55}.hosp .ic{text-decoration:none;flex:none}a.src{font-size:11px;color:var(--ink-muted)}
+.locbtns{display:flex;gap:8px;margin-top:8px}.locbtns button{flex:1;padding:11px 8px;border:0;border-radius:12px;background:var(--fill);font:600 14px/1.3 inherit;font-family:inherit;color:var(--ink);cursor:pointer}#addrmsg:empty{display:none}
+.pc{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;background:#fff}.pc button{align-self:flex-end;margin:10px 14px;border:0;background:none;font:600 14px inherit;cursor:pointer}.pc>div{flex:1;min-height:0}
+</style>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#e4f3fb;line-height:1.5;color:var(--ink)}
+.phone{position:fixed;left:50%;top:50%}.hero .sky{width:100%}</style>
+</head><body>
+
+<div class="phone" id="phone"><div id="view" style="display:contents"></div><input type="file" accept="image/*" id="file" hidden><div class="sheet" id="sheet" hidden><div class="panel" role="dialog" aria-modal="true"><div class="wheels" id="wheels"></div><div class="acts"><button id="cancel" aria-label="cancel">✕</button><button class="ok" id="ok" aria-label="ok">✓</button></div></div></div></div>
+<script>
+const T={"ko": ["다문화 가정을 위한 디지털 아이 돌보미", "우리 아이 이름은?", "언제 태어났어요?", "년", "월", "일", "잘 모르겠어요", "몇 개월쯤이에요?", "개월", "우리 아이는 태어날 때", "주", "잘 모르겠어요", "우리 아이는 지금", "나는 우리 아이에게", ["엄마", "아빠", "할머니", "할아버지", "기타 (보호자)"], "이전", "다음", "입력이 끝났어요!"], "en": ["A digital baby helper for multicultural families", "What is your baby's name?", "When was your baby born?", "Year", "Month", "Day", "I'm not sure", "About how many months old?", "months", "At birth, my baby was", "weeks", "I'm not sure", "Right now, my baby is", "To my baby, I am", ["Mother", "Father", "Grandmother", "Grandfather", "Other (caregiver)"], "Back", "Next", "All done!"], "vi": ["Người bạn số chăm sóc bé cho gia đình đa văn hóa", "Bé tên là gì?", "Bé sinh ngày nào?", "Năm", "Tháng", "Ngày", "Tôi không rõ", "Bé được khoảng mấy tháng?", "tháng", "Khi mới sinh, bé", "tuần", "Tôi không rõ", "Hiện tại, bé", "Với bé, tôi là", ["Mẹ", "Bố", "Bà", "Ông", "Khác (người chăm sóc)"], "Quay lại", "Tiếp theo", "Đã xong!"], "ja": ["多文化家庭のためのデジタル育児サポート", "お子さんの名前は？", "いつ生まれましたか？", "年", "月", "日", "よくわかりません", "だいたい何か月ですか？", "か月", "生まれたとき", "週", "よくわかりません", "今のお子さんは", "わたしは子どもの", ["お母さん", "お父さん", "おばあさん", "おじいさん", "その他（保護者）"], "戻る", "次へ", "入力できました！"], "zh": ["面向多文化家庭的数字育儿帮手", "宝宝叫什么名字？", "宝宝是什么时候出生的？", "年", "月", "日", "我不清楚", "大约几个月大？", "个月", "宝宝出生时", "周", "我不清楚", "宝宝现在", "我是宝宝的", ["妈妈", "爸爸", "奶奶/外婆", "爷爷/外公", "其他（照护者）"], "上一步", "下一步", "填写完成！"]};
+const W={"ko": {"baby": "우리 아이", "hi": ["{n}의 어머니,<br>환영합니다!", "{n}의 아버님,<br>환영합니다!", "{n}의 할머니,<br>환영합니다!", "{n}의 할아버지,<br>환영합니다!", "{n}의 보호자님,<br>환영합니다!"], "intro": ["달마다 아이의 발달을 기록해요", "확인이 필요하면 알려드리고, 가까운 병원과 도움 기관을 소개해요", "병원에서는 한국어 증상 카드를 보여주고, 의사 선생님 말씀은 내 언어로 번역해요"], "note": "이 앱은 진단을 하지 않아요.", "go": "시작하기"}, "en": {"baby": "your baby", "hi": ["Welcome,<br>{n}'s mother!", "Welcome,<br>{n}'s father!", "Welcome,<br>{n}'s grandmother!", "Welcome,<br>{n}'s grandfather!", "Welcome,<br>{n}'s caregiver!"], "intro": ["Record your baby's development every month", "If something needs checking, we tell you and show nearby hospitals and support services", "At the hospital, show a symptom card in Korean, and get the doctor's words in your language"], "note": "This app does not give a diagnosis.", "go": "Start"}, "vi": {"baby": "bé", "hi": ["Chào mừng<br>mẹ của {n}!", "Chào mừng<br>bố của {n}!", "Chào mừng<br>bà của {n}!", "Chào mừng<br>ông của {n}!", "Chào mừng<br>người chăm sóc {n}!"], "intro": ["Ghi lại sự phát triển của bé mỗi tháng", "Khi cần kiểm tra, ứng dụng sẽ báo cho bạn và giới thiệu bệnh viện, nơi hỗ trợ gần bạn", "Ở bệnh viện, hãy đưa thẻ triệu chứng bằng tiếng Hàn. Lời bác sĩ được dịch sang tiếng của bạn"], "note": "Ứng dụng này không chẩn đoán bệnh.", "go": "Bắt đầu"}, "ja": {"baby": "お子さん", "hi": ["{n}のお母さん、<br>ようこそ！", "{n}のお父さん、<br>ようこそ！", "{n}のおばあさん、<br>ようこそ！", "{n}のおじいさん、<br>ようこそ！", "{n}の保護者の方、<br>ようこそ！"], "intro": ["毎月、お子さんの発達を記録します", "確認が必要なときはお知らせし、近くの病院や支援機関をご案内します", "病院では韓国語の症状カードを見せ、先生の言葉はあなたの言語に翻訳します"], "note": "このアプリは診断をしません。", "go": "はじめる"}, "zh": {"baby": "宝宝", "hi": ["{n}的妈妈，<br>欢迎您！", "{n}的爸爸，<br>欢迎您！", "{n}的奶奶/外婆，<br>欢迎您！", "{n}的爷爷/外公，<br>欢迎您！", "{n}的照护者，<br>欢迎您！"], "intro": ["每个月记录宝宝的发育情况", "需要检查时会提醒您，并介绍附近的医院和帮助机构", "在医院出示韩语症状卡，医生的话会翻译成您的语言"], "note": "本应用不做诊断。", "go": "开始"}};
+const C={"ko": ["개인정보 동의", [["[필수] 개인정보 수집·이용", "아이 이름, 생년월일, 보호자 관계, 언어 · 맞춤 체크리스트 제공 · 탈퇴할 때까지"], ["[필수] 건강정보(민감정보) 수집·이용", "임신 주수, 키, 몸무게, 발달 기록 · 발달 확인과 증상 카드 · 탈퇴할 때까지"], ["[필수] 법정대리인 확인", "저는 아이의 법정대리인(부모 등)입니다"]], "동의하지 않을 수 있지만, 그러면 기록 기능을 쓸 수 없어요. 병원·기관에 정보를 보낼 때는 따로 물어봐요."], "en": ["Privacy consent", [["[Required] Personal information", "Child's name, date of birth, your relationship, language · to give the right checklist · until you delete your account"], ["[Required] Health information (sensitive)", "Weeks of pregnancy, height, weight, development records · to check development and make the symptom card · until you delete your account"], ["[Required] Legal guardian", "I am the child's legal guardian (parent, etc.)"]], "You may refuse, but then you cannot use the record features. We will ask again before sending anything to a hospital or organization."], "vi": ["Đồng ý về thông tin cá nhân", [["[Bắt buộc] Thông tin cá nhân", "Tên bé, ngày sinh, quan hệ với bé, ngôn ngữ · để đưa danh sách phù hợp · đến khi bạn xóa tài khoản"], ["[Bắt buộc] Thông tin sức khỏe (nhạy cảm)", "Tuần thai, chiều cao, cân nặng, ghi chép phát triển · để kiểm tra sự phát triển và làm thẻ triệu chứng · đến khi bạn xóa tài khoản"], ["[Bắt buộc] Người đại diện hợp pháp", "Tôi là người đại diện hợp pháp của bé (bố mẹ, v.v.)"]], "Bạn có thể không đồng ý, nhưng khi đó không dùng được chức năng ghi chép. Chúng tôi sẽ hỏi riêng trước khi gửi thông tin cho bệnh viện hoặc cơ quan."], "ja": ["個人情報の同意", [["[必須] 個人情報の収集・利用", "お子さんの名前、生年月日、続柄、言語 · 合ったチェックリストの提供 · 退会まで"], ["[必須] 健康情報（要配慮情報）の収集・利用", "在胎週数、身長、体重、発達の記録 · 発達の確認と症状カード · 退会まで"], ["[必須] 法定代理人の確認", "わたしは子どもの法定代理人（親など）です"]], "同意しないこともできますが、その場合は記録機能を使えません。病院や機関に情報を送るときは、あらためて確認します。"], "zh": ["个人信息同意", [["[必选] 收集和使用个人信息", "宝宝姓名、出生日期、监护关系、语言 · 提供合适的检查表 · 保存至注销账号"], ["[必选] 收集和使用健康信息（敏感信息）", "孕周、身高、体重、发育记录 · 检查发育并制作症状卡 · 保存至注销账号"], ["[必选] 法定代理人确认", "我是宝宝的法定代理人（父母等）"]], "您可以不同意，但将无法使用记录功能。向医院或机构发送信息前会另行询问。"]};
+
+const LANGS=[["ko","한국어"],["en","English"],["vi","Tiếng Việt"],["ja","日本語"],["zh","中文"],["","Filipino"],["","ภาษาไทย"]];
+const NAME={ko:'아이사랑',en:'AiSarang',vi:'A-i Sa-rang',ja:'アイサラン',zh:'爱萨朗'};
+const H={
+ko:{"pfind": "주소 검색", "gps": "현재 위치", "gpswait": "위치를 찾는 중이에요…", "gpsfail": "위치를 못 가져왔어요. 직접 적어 주세요.", "findfail": "주소 검색을 열지 못했어요. 직접 적어 주세요.", "privacy": "주소 검색은 카카오, 현재 위치의 주소 변환은 OpenStreetMap을 써요. 누를 때만 전달돼요.", "hnear": "병원 예시 (대전 서구 관저동)", "h_wk": "평일 8:30–17:30 (점심 12:30–13:30) · 1·3주 토 8:30–12:30", "h_er": "응급실 24시간 · 소아 전문 진료 시간은 요일마다 달라요", "h_call": "진료시간 확인 필요 (전화로 문의)", "src": "출처", "warn": "2026-12-30 확인. 가기 전에 전화로 확인하세요.", "back": "닫기", "addr": "집 주소", "addrph": "예: 대전 유성구 대학로 99", "mapbtn": "지도에서 소아청소년과 보기", "mapnote": "카카오맵이 열려요. 건물 번호와 동·호수는 빼고 동네 부분만 검색해요.","gdate":"언제 쟀어요?","gadd": "성장 기록 추가", "gask": "키와 몸무게도 기록할까요?", "gsave": "저장", "gsaveres": "저장하고 결과 보기", "gskip": "건너뛰기", "ghint": "하나만 적어도 돼요. 키 30~140cm, 몸무게 1~50kg", "gdel": "삭제","photo":"아이 사진","repick":"다시 찍기 · 다른 사진 고르기","delphoto":"사진 삭제","hello": "우리 아이는", "ht": "키", "wt": "몸무게", "grow": "성장 기록", "birth": "태어날 때", "nowS": "지금", "doms": "발달 영역", "dom": ["대근육", "소근육", "인지", "언어", "사회성", "자조"], "none": "기록 전", "can": "할 수 있어요", "look": "확인 필요", "quick": ["걱정 기록", "병원 찾기", "증상 카드", "상담 전화"], "sched": "영유아검진 일정", "done3": "{n}/3 완료", "days": "태어난 지", "dayn": "{n}일", "nogrow": "키·몸무게를 입력하면 여기에 보여요",wkl:"임신 주수",hw:"키 · 몸무게",mo:"{n}개월",month:"이번 달 발달 체크",msub:"질문 3개 · 약 1분 (12개월 예시)",start:"체크 시작하기",again:"다시 체크하기",worry:"걱정되는 게 있어요",wsub:"언제든 바로 기록해요",chk:"다음 영유아검진",now:"지금 받을 수 있는 시기예요",from:"생후 {a}~{b}개월",first:"생후 14~35일",find:"병원·도움 찾기",tabs:["홈","기록","병원·도움","증상 카드"],q:["이름을 부르면 돌아보나요?","'바바, 마마' 같은 옹알이를 하나요?","가구를 잡고 일어서나요?"],a:["예","아직","잘 모르겠어요"],alert:["진료 권고","아이와 함께 진료를 받아 보세요"],watch:["지켜보기","2주 뒤에 다시 확인해 주세요"],fine:["기록 완료","기록했어요. 걱정되면 진료를 받으세요"],nodx:"진단이 아니에요. 문항과 기준은 예시예요.",card:"증상 카드 보기",lost:"하던 말이나 행동을 못 하게 됐어요",lsub:"기다리지 말고 진료를 받으세요",other:"그 밖의 걱정",ph:"어떤 점이 걱정되나요?",save:"기록하기",empty:"아직 기록이 없어요",show:"이 화면을 의사에게 보여주세요",call:"24시간 · 다국어 상담",near:"800m · 예시",done:"홈으로"},
+en:{"pfind": "Search address", "gps": "Use my location", "gpswait": "Finding your location…", "gpsfail": "Could not get your location. Please type it.", "findfail": "Could not open address search. Please type it.", "privacy": "Address search uses Kakao; your location is turned into an address by OpenStreetMap. Only when you tap.", "hnear": "Example clinics (Gwanjeo-dong, Daejeon)", "h_wk": "Mon–Fri 8:30–17:30 (lunch 12:30–13:30) · 1st & 3rd Sat 8:30–12:30", "h_er": "Emergency room 24h · pediatric specialist hours vary by day", "h_call": "Hours unconfirmed (please call)", "src": "Source", "warn": "Checked 2026-12-30. Call before you go.", "back": "Close", "addr": "Home address (in Korean)", "addrph": "e.g. 대전 유성구 대학로 99", "mapbtn": "See pediatric clinics on the map", "mapnote": "Opens Kakao Map. Only the area is searched, not the building or unit number.","gdate":"When was it measured?","gadd": "Add growth record", "gask": "Record height and weight too?", "gsave": "Save", "gsaveres": "Save and see results", "gskip": "Skip", "ghint": "One is enough. Height 30–140 cm, weight 1–50 kg", "gdel": "Delete","photo":"Child's photo","repick":"Retake or choose another","delphoto":"Delete photo","hello": "Our baby", "ht": "Height", "wt": "Weight", "grow": "Growth", "birth": "At birth", "nowS": "Now", "doms": "Development areas", "dom": ["Gross motor", "Fine motor", "Thinking", "Language", "Social", "Self-care"], "none": "Not recorded", "can": "Can do", "look": "Check this", "quick": ["Worry note", "Hospitals", "Symptom card", "Help line"], "sched": "Health screening schedule", "done3": "{n}/3 done", "days": "Days old", "dayn": "{n}", "nogrow": "Add height and weight to see them here",wkl:"Weeks of pregnancy",hw:"Height · weight",mo:"{n} months",month:"This month's check",msub:"3 questions · about 1 minute (12-month sample)",start:"Start the check",again:"Check again",worry:"I'm worried about something",wsub:"Record it any time",chk:"Next infant health screening",now:"You can get it now",from:"{a}–{b} months old",first:"14–35 days old",find:"Find hospitals and help",tabs:["Home","Records","Help","Symptom card"],q:["Does your baby turn when you call their name?","Does your baby babble, like 'baba' or 'mama'?","Does your baby pull up to stand?"],a:["Yes","Not yet","I'm not sure"],alert:["See a doctor","Please take your baby to see a doctor"],watch:["Keep watching","Please check again in 2 weeks"],fine:["Recorded","Saved. If you are worried, see a doctor"],nodx:"This is not a diagnosis. Questions and rules are samples.",card:"Show symptom card",lost:"My baby lost words or skills they had",lsub:"Don't wait. See a doctor",other:"Another worry",ph:"What worries you?",save:"Save",empty:"No records yet",show:"Show this screen to the doctor",call:"24 hours · many languages",near:"800 m · sample",done:"Back to home"},
+vi:{"pfind": "Tìm địa chỉ", "gps": "Vị trí hiện tại", "gpswait": "Đang tìm vị trí…", "gpsfail": "Không lấy được vị trí. Vui lòng tự nhập.", "findfail": "Không mở được tìm địa chỉ. Vui lòng tự nhập.", "privacy": "Tìm địa chỉ dùng Kakao; vị trí được đổi thành địa chỉ bằng OpenStreetMap. Chỉ khi bạn bấm.", "hnear": "Ví dụ bệnh viện (Gwanjeo-dong, Daejeon)", "h_wk": "T2–T6 8:30–17:30 (nghỉ trưa 12:30–13:30) · T7 tuần 1, 3: 8:30–12:30", "h_er": "Cấp cứu 24 giờ · giờ bác sĩ nhi khác nhau theo ngày", "h_call": "Chưa rõ giờ khám (hãy gọi hỏi)", "src": "Nguồn", "warn": "Kiểm tra ngày 2026-12-30. Hãy gọi trước khi đi.", "back": "Đóng", "addr": "Địa chỉ nhà (tiếng Hàn)", "addrph": "VD: 대전 유성구 대학로 99", "mapbtn": "Xem khoa nhi trên bản đồ", "mapnote": "Mở Kakao Map. Chỉ tìm theo khu vực, không gửi số nhà, số phòng.","gdate":"Đo ngày nào?","gadd": "Thêm số đo", "gask": "Ghi cả chiều cao, cân nặng?", "gsave": "Lưu", "gsaveres": "Lưu và xem kết quả", "gskip": "Bỏ qua", "ghint": "Chỉ cần một mục. Cao 30–140 cm, nặng 1–50 kg", "gdel": "Xóa","photo":"Ảnh của bé","repick":"Chụp lại hoặc chọn ảnh khác","delphoto":"Xóa ảnh","hello": "Bé nhà mình", "ht": "Chiều cao", "wt": "Cân nặng", "grow": "Tăng trưởng", "birth": "Khi sinh", "nowS": "Hiện tại", "doms": "Lĩnh vực phát triển", "dom": ["Vận động thô", "Vận động tinh", "Nhận thức", "Ngôn ngữ", "Giao tiếp", "Tự lập"], "none": "Chưa ghi", "can": "Làm được", "look": "Cần xem lại", "quick": ["Ghi lo lắng", "Bệnh viện", "Thẻ triệu chứng", "Đường dây"], "sched": "Lịch khám sức khỏe", "done3": "{n}/3 xong", "days": "Ngày tuổi", "dayn": "{n}", "nogrow": "Nhập chiều cao, cân nặng để xem ở đây",wkl:"Tuần thai",hw:"Chiều cao · cân nặng",mo:"{n} tháng",month:"Kiểm tra tháng này",msub:"3 câu hỏi · khoảng 1 phút (mẫu 12 tháng)",start:"Bắt đầu kiểm tra",again:"Kiểm tra lại",worry:"Tôi đang lo lắng",wsub:"Ghi lại bất cứ lúc nào",chk:"Lần khám sức khỏe trẻ tiếp theo",now:"Bé có thể khám ngay bây giờ",from:"{a}–{b} tháng tuổi",first:"14–35 ngày tuổi",find:"Tìm bệnh viện, hỗ trợ",tabs:["Trang chủ","Ghi chép","Hỗ trợ","Thẻ triệu chứng"],q:["Bé có quay lại khi được gọi tên không?","Bé có bập bẹ (ba ba, ma ma) không?","Bé có vịn để đứng dậy không?"],a:["Có","Chưa","Tôi không rõ"],alert:["Nên đi khám","Nên cho bé đi khám bác sĩ"],watch:["Theo dõi thêm","Hãy kiểm tra lại sau 2 tuần"],fine:["Đã ghi","Đã ghi lại. Nếu lo lắng, hãy đi khám"],nodx:"Đây không phải là chẩn đoán. Câu hỏi và tiêu chí chỉ là mẫu.",card:"Xem thẻ triệu chứng",lost:"Bé mất lời nói hoặc kỹ năng đã có",lsub:"Đừng chờ. Hãy đi khám",other:"Lo lắng khác",ph:"Bạn lo điều gì?",save:"Lưu",empty:"Chưa có ghi chép",show:"Đưa màn hình này cho bác sĩ",call:"24 giờ · có tiếng Việt",near:"800 m · ví dụ",done:"Về trang chủ"},
+ja:{"pfind": "住所検索", "gps": "現在地", "gpswait": "位置を確認しています…", "gpsfail": "位置を取得できませんでした。直接入力してください。", "findfail": "住所検索を開けませんでした。直接入力してください。", "privacy": "住所検索はKakao、現在地の住所変換はOpenStreetMapを使います。押したときだけ送信されます。", "hnear": "病院の例（大田 西区 관저동）", "h_wk": "平日8:30–17:30（昼12:30–13:30）・第1・3土8:30–12:30", "h_er": "救急は24時間・小児専門の診療時間は曜日で異なります", "h_call": "診療時間は未確認（電話で確認）", "src": "出典", "warn": "2026-12-30確認。行く前に電話で確認してください。", "back": "閉じる", "addr": "自宅の住所（韓国語）", "addrph": "例: 대전 유성구 대학로 99", "mapbtn": "地図で小児科を見る", "mapnote": "Kakaoマップが開きます。番地や部屋番号は除き、地域だけで検索します。","gdate":"いつ測りましたか？","gadd": "成長記録を追加", "gask": "身長と体重も記録しますか？", "gsave": "保存", "gsaveres": "保存して結果を見る", "gskip": "スキップ", "ghint": "片方だけでも大丈夫です。身長30〜140cm、体重1〜50kg", "gdel": "削除","photo":"お子さんの写真","repick":"撮り直す・別の写真を選ぶ","delphoto":"写真を削除","hello": "うちの子は", "ht": "身長", "wt": "体重", "grow": "成長の記録", "birth": "出生時", "nowS": "現在", "doms": "発達の分野", "dom": ["粗大運動", "微細運動", "認知", "言語", "社会性", "身の回り"], "none": "記録前", "can": "できる", "look": "要確認", "quick": ["心配メモ", "病院を探す", "症状カード", "相談電話"], "sched": "乳幼児健診の日程", "done3": "{n}/3 完了", "days": "生まれて", "dayn": "{n}日", "nogrow": "身長と体重を入力するとここに出ます",wkl:"在胎週数",hw:"身長 · 体重",mo:"{n}か月",month:"今月の発達チェック",msub:"質問3つ · 約1分（12か月の例）",start:"チェックを始める",again:"もう一度チェック",worry:"心配なことがあります",wsub:"いつでも記録できます",chk:"次の乳幼児健診",now:"今、受けられる時期です",from:"生後{a}〜{b}か月",first:"生後14〜35日",find:"病院・支援を探す",tabs:["ホーム","記録","病院・支援","症状カード"],q:["名前を呼ぶと振り向きますか？","「ばば、まま」のような喃語がありますか？","家具につかまって立ちますか？"],a:["はい","まだ","よくわかりません"],alert:["受診をおすすめします","お子さんと一緒に受診してください"],watch:["様子を見る","2週間後にもう一度確認してください"],fine:["記録しました","記録しました。心配なときは受診してください"],nodx:"診断ではありません。質問と基準は例です。",card:"症状カードを見る",lost:"できていた言葉や動きができなくなった",lsub:"待たずに受診してください",other:"その他の心配",ph:"どんなことが心配ですか？",save:"記録する",empty:"まだ記録がありません",show:"この画面を先生に見せてください",call:"24時間 · 多言語相談",near:"800m · 例",done:"ホームへ"},
+zh:{"pfind": "搜索地址", "gps": "当前位置", "gpswait": "正在定位…", "gpsfail": "无法获取位置，请直接输入。", "findfail": "无法打开地址搜索，请直接输入。", "privacy": "地址搜索使用Kakao，当前位置由OpenStreetMap转换为地址。仅在点击时发送。", "hnear": "医院示例（大田西区관저동）", "h_wk": "周一至周五 8:30–17:30（午休12:30–13:30）· 第1、3个周六 8:30–12:30", "h_er": "急诊24小时 · 儿科专科时间每天不同", "h_call": "就诊时间待确认（请电话咨询）", "src": "来源", "warn": "2026-12-30核实。前往前请先电话确认。", "back": "关闭", "addr": "家庭住址（韩文）", "addrph": "例：대전 유성구 대학로 99", "mapbtn": "在地图上查看儿科", "mapnote": "将打开Kakao地图。只搜索所在区域，不含楼号门牌。","gdate":"什么时候量的？","gadd": "添加成长记录", "gask": "要一起记录身高体重吗？", "gsave": "保存", "gsaveres": "保存并查看结果", "gskip": "跳过", "ghint": "只填一项也可以。身高30～140cm，体重1～50kg", "gdel": "删除","photo":"宝宝照片","repick":"重拍或选择其他照片","delphoto":"删除照片","hello": "我们的宝宝", "ht": "身高", "wt": "体重", "grow": "成长记录", "birth": "出生时", "nowS": "现在", "doms": "发育领域", "dom": ["大运动", "精细动作", "认知", "语言", "社交", "自理"], "none": "未记录", "can": "会做", "look": "需确认", "quick": ["记录担心", "查找医院", "症状卡", "咨询电话"], "sched": "婴幼儿体检日程", "done3": "已完成 {n}/3", "days": "出生天数", "dayn": "{n}天", "nogrow": "输入身高体重后会显示在这里",wkl:"孕周",hw:"身高 · 体重",mo:"{n}个月",month:"本月发育检查",msub:"3个问题 · 约1分钟（12个月示例）",start:"开始检查",again:"重新检查",worry:"我有担心的事",wsub:"随时记录",chk:"下次婴幼儿体检",now:"现在可以体检",from:"出生{a}～{b}个月",first:"出生14～35天",find:"查找医院和帮助",tabs:["首页","记录","医院·帮助","症状卡"],q:["叫名字时会回头吗？","会发出“爸爸、妈妈”之类的声音吗？","会扶着家具站起来吗？"],a:["会","还不会","我不清楚"],alert:["建议就诊","请带宝宝去看医生"],watch:["继续观察","请两周后再检查一次"],fine:["已记录","已记录。如果担心，请就诊"],nodx:"这不是诊断。问题和标准仅为示例。",card:"查看症状卡",lost:"原来会说的话或会做的动作不会了",lsub:"请不要等待，马上就诊",other:"其他担心",ph:"您担心什么？",save:"记录",empty:"还没有记录",show:"请把此画面给医生看",call:"24小时 · 多语言咨询",near:"800米 · 示例",done:"回首页"}};
+const KO=H.ko, LANG_KO={ko:'한국어',en:'영어',vi:'베트남어',ja:'일본어',zh:'중국어'};
+const Q_CARD=['이름 부르면 돌아보기','옹알이','잡고 일어서기'];
+const svg=(d,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const I={camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/>',walk:'<circle cx="13" cy="4" r="2"/><path d="m9 21 3-6 3 3v3M12 15l1-6-4 2-1 3M13 9l3 3h3"/>',hand:'<path d="M8 12V5a1.5 1.5 0 0 1 3 0v6V4a1.5 1.5 0 0 1 3 0v7V6a1.5 1.5 0 0 1 3 0v9a6 6 0 0 1-11 3l-3-5a1.500 1.500 0 0 1 2.500-1.500z"/>',bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500L9 15h6l1-1.500A6 6 0 0 0 12 3z"/>',people:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 6a3 3 0 0 1 0 6M18 15a5 5 0 0 1 3 5"/>',cup:'<path d="M7 9h10l-1.500 11h-7zM6 9h12M9 9V6h6v3M12 6V3"/>',home:'<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>',log:'<path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/>',help:'<path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><path d="M12 7v6M9 10h6"/>',card:'<path d="M3 6h18v12H3zM7 10h4M7 14h10"/>',chat:'<path d="M4 5h16v11H10l-5 4v-4H4zM12 8v3M12 13.5v.1"/>',cal:'<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>',phone:'<path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"/>',back:'<path d="m15 5-7 7 7 7"/>',chev:'<path d="m9 6 6 6-6 6"/>'};
+const chev=`<span class="chev">${svg(I.chev,18)}</span>`;
+const heart='<svg width="28" height="26" viewBox="0 0 28 26" aria-hidden="true"><path d="M14 25C-6 13 2-3 14 7C26-3 34 13 14 25Z" style="fill:var(--pink)"/></svg>';
+const art='<svg class="art" viewBox="0 0 360 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 92Q100 40 210 90T360 76V150H0Z" style="fill:var(--sky-soft)"/><path d="M0 128Q120 88 240 122T360 112V150H0Z" style="fill:var(--sun-soft)"/><g transform="translate(180 108)"><g style="fill:#d9ab7e"><circle cx="-21" cy="-19" r="11"/><circle cx="21" cy="-19" r="11"/><circle r="28"/></g><ellipse cy="9" rx="14" ry="11" style="fill:var(--bg)"/><g style="fill:var(--ink)"><circle cx="-10" cy="-4" r="2.6"/><circle cx="10" cy="-4" r="2.6"/><ellipse cy="4" rx="4" ry="3"/></g><path d="M-5 11Q0 15 5 11" style="fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round"/></g></svg>';
+const ribbon='<svg width="300" height="78" viewBox="0 0 300 78" role="img" aria-label="NAME"><text x="150" y="50" text-anchor="middle" style="fill:var(--pink-ink);stroke:#fff;stroke-width:8;stroke-linejoin:round;paint-order:stroke;font:400 44px var(--brand);letter-spacing:.02em">NAME</text><path d="M112 64Q150 78 188 64" style="fill:none;stroke:var(--pink);stroke-width:4;stroke-linecap:round"/></svg>';
+const bear=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><g style="fill:#d9ab7e"><ellipse cy="54" rx="34" ry="36"/><ellipse cx="-27" cy="80" rx="17" ry="12"/><ellipse cx="27" cy="80" rx="17" ry="12"/><circle cx="-25" cy="-24" r="13"/><circle cx="25" cy="-24" r="13"/><circle r="35"/></g><ellipse cy="60" rx="21" ry="22" style="fill:#f3d9bd"/><g style="fill:#ffeef0"><circle cx="-25" cy="-24" r="6"/><circle cx="25" cy="-24" r="6"/></g><ellipse cy="12" rx="17" ry="13" style="fill:#faf8f4"/><g style="fill:#1f2a2e"><circle cx="-13" cy="-4" r="3.4"/><circle cx="13" cy="-4" r="3.4"/><ellipse cy="6" rx="5" ry="3.6"/></g><path d="M-6 15Q0 21 6 15" style="fill:none;stroke:#1f2a2e;stroke-width:1.8;stroke-linecap:round"/><g style="fill:#f28b8b;opacity:.55"><circle cx="-23" cy="8" r="5.5"/><circle cx="23" cy="8" r="5.5"/></g><path d="M0 70C-24 54-12 36 0 48C12 36 24 54 0 70Z" style="fill:#f28b8b"/><g style="fill:#c99668"><circle cx="-19" cy="52" r="10"/><circle cx="19" cy="52" r="10"/></g></g>`;
+const cloud=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" style="fill:#fff"><circle cx="18" cy="20" r="14"/><circle cx="38" cy="14" r="18"/><circle cx="58" cy="21" r="13"/><rect x="18" y="18" width="40" height="16" rx="8"/></g>`;
+const balloon=(x,y,c)=>`<g transform="translate(${x} ${y})"><path d="M0 18q-8 14 0 26t0 22" style="fill:none;stroke:#9aa7ab;stroke-width:1"/><ellipse rx="15" ry="18" style="fill:${c}"/></g>`;
+const HERO={welcome:300,rel:232,consent:232,baby:232,body:232,now:232};
+function hero(tx,rise){
+ const full=page=='lang',H0=HERO[page]||200,small=H0<200&&!full,big=full||H0>=300,k=full?1:H0>=300?1:H0>=200?.62:0;
+ const tag=ribbon.replaceAll('NAME',NAME[lang||'ko']).replace('width="300" height="78"',big?'width="300" height="78"':'width="230" height="60"');
+ const bottom=full?128:-6;
+ const b=k?`<svg class="bear" style="bottom:${bottom}px" width="${120*k}" height="${136*k}" viewBox="-60 -40 120 136" aria-hidden="true">${bear(0,0,1)}</svg>`:'';
+ return `<div class="hero ${full?'full':''} ${rise?'rise':''}" ${full?'':`style="height:${H0}px"`}><svg class="sky" viewBox="0 0 360 240" aria-hidden="true"><circle cx="318" cy="52" r="24" style="fill:#fff4c7;stroke:#fff9e2;stroke-width:8"/>${cloud(10,22,.85)}${cloud(268,108,.7)}${small?'':balloon(30,96,'#f7a9a9')+balloon(330,118,'#ffe08a')}</svg><svg class="hills" viewBox="0 0 360 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 56Q90 12 190 58T360 42V120H0Z" style="fill:#d9efe9"/><path d="M0 86Q120 50 230 84T360 76V120H0Z" style="fill:#fff0c2"/></svg>${b}${full?'<p class="langlabel">Language · 언어 · Ngôn ngữ</p>':''}<div class="tagbox" style="top:${big?70:H0>=200?48:34}px">${tag}${full?`<p>${tx[0]}</p><p style="font-weight:500;color:var(--ink-muted);font-size:11px">${{ko:'시안이에요. 입력은 저장되지 않아요',en:'Prototype. Nothing you type is saved',vi:'Bản thử. Thông tin không được lưu',ja:'試作版です。入力は保存されません',zh:'试作版，输入内容不会保存'}[lang||'ko']}</p>`:''}</div></div>`;
+}
+const face=`<svg width="40" height="40" viewBox="-40 -40 80 76" aria-hidden="true"><g style="fill:#d9ab7e"><circle cx="-23" cy="-22" r="12"/><circle cx="23" cy="-22" r="12"/><circle r="31"/></g><ellipse cy="11" rx="15" ry="12" style="fill:#faf8f4"/><g style="fill:#1f2a2e"><circle cx="-11" cy="-4" r="3.4"/><circle cx="11" cy="-4" r="3.4"/><ellipse cy="6" rx="4.5" ry="3.4"/></g></svg>`;
+const D={
+ko:{view:"내용 보기",ok:"확인하고 동의",close:"닫기",h:["수집·이용 목적","수집 항목","보유·이용 기간","동의를 거부할 권리"],
+d:[["달별 체크리스트와 검진 시기 안내","아이 이름, 생년월일, 보호자 관계, 사용 언어, 아이 사진(선택)","회원 탈퇴 시까지 (탈퇴하면 삭제)","거부할 수 있어요. 거부하면 기록 기능을 쓸 수 없어요."],["발달 확인, 증상 카드 만들기","임신 주수, 키, 몸무게, 발달 체크 답, 걱정 기록 (건강에 관한 민감정보)","회원 탈퇴 시까지 (탈퇴하면 삭제)","거부할 수 있어요. 거부하면 발달 기록과 증상 카드를 쓸 수 없어요."],["만 14세 미만 아동의 정보는 법정대리인의 동의가 필요해요","동의하는 사람이 부모 등 법정대리인인지 확인","회원 탈퇴 시까지","확인하지 않으면 아이 정보를 기록할 수 없어요."]],
+etc:"병원·기관에 보낼 때는 보낼 때마다 따로 동의를 받아요. 저장 위치와 번역 업체 위탁, 국외 이전 여부는 아직 정하지 않았어요. 정해지면 여기에 알릴게요. (시안)"},
+en:{view:"View",ok:"I have read and agree",close:"Close",h:["Purpose","Information collected","How long we keep it","Your right to refuse"],
+d:[["Monthly checklist and health screening reminders","Child's name, date of birth, your relationship, language, child's photo (optional)","Until you delete your account","You may refuse. Then you cannot use the record features."],["Checking development and making the symptom card","Weeks of pregnancy, height, weight, checklist answers, worry notes (sensitive health information)","Until you delete your account","You may refuse. Then you cannot use development records or the symptom card."],["A legal guardian must consent for a child under 14","Confirming that the person agreeing is a parent or other legal guardian","Until you delete your account","Without this, the child's information cannot be recorded."]],
+etc:"We ask again each time before sending anything to a hospital or organization. Storage location, translation contractors and overseas transfer are not decided yet. (Prototype)"},
+vi:{view:"Xem",ok:"Đã đọc và đồng ý",close:"Đóng",h:["Mục đích","Thông tin thu thập","Thời gian lưu giữ","Quyền từ chối"],
+d:[["Danh sách kiểm tra hằng tháng và nhắc lịch khám","Tên bé, ngày sinh, quan hệ với bé, ngôn ngữ, ảnh của bé (không bắt buộc)","Đến khi bạn xóa tài khoản","Bạn có thể từ chối. Khi đó không dùng được chức năng ghi chép."],["Kiểm tra sự phát triển và làm thẻ triệu chứng","Tuần thai, chiều cao, cân nặng, câu trả lời kiểm tra, ghi chép lo lắng (thông tin sức khỏe nhạy cảm)","Đến khi bạn xóa tài khoản","Bạn có thể từ chối. Khi đó không dùng được ghi chép phát triển và thẻ triệu chứng."],["Trẻ dưới 14 tuổi cần người đại diện hợp pháp đồng ý","Xác nhận người đồng ý là bố mẹ hoặc người đại diện hợp pháp","Đến khi bạn xóa tài khoản","Nếu không xác nhận, không thể ghi thông tin của bé."]],
+etc:"Mỗi lần gửi cho bệnh viện hoặc cơ quan, chúng tôi sẽ hỏi riêng. Nơi lưu trữ, đơn vị dịch thuật và việc chuyển ra nước ngoài chưa được quyết định. (Bản thử)"},
+ja:{view:"内容を見る",ok:"読んで同意する",close:"閉じる",h:["利用目的","収集する項目","保存期間","同意を拒否する権利"],
+d:[["毎月のチェックリストと健診時期のお知らせ","お子さんの名前、生年月日、続柄、言語、お子さんの写真（任意）","退会まで","拒否できます。その場合、記録機能は使えません。"],["発達の確認と症状カードの作成","在胎週数、身長、体重、チェックの回答、心配の記録（健康に関する要配慮情報）","退会まで","拒否できます。その場合、発達記録と症状カードは使えません。"],["14歳未満の子どもの情報には法定代理人の同意が必要です","同意する人が親などの法定代理人かの確認","退会まで","確認できないと、お子さんの情報を記録できません。"]],
+etc:"病院や機関へ送るときは、その都度あらためて同意を確認します。保存場所、翻訳の委託先、国外移転はまだ決まっていません。（試作）"},
+zh:{view:"查看",ok:"已阅读并同意",close:"关闭",h:["使用目的","收集项目","保存期限","拒绝同意的权利"],
+d:[["每月检查表和体检时间提醒","宝宝姓名、出生日期、监护关系、语言、宝宝照片（可选）","保存至注销账号","您可以拒绝，但将无法使用记录功能。"],["检查发育并制作症状卡","孕周、身高、体重、检查回答、担心记录（健康敏感信息）","保存至注销账号","您可以拒绝，但将无法使用发育记录和症状卡。"],["收集14岁以下儿童信息需要法定代理人同意","确认同意人是父母等法定代理人","保存至注销账号","未确认则无法记录宝宝信息。"]],
+etc:"每次向医院或机构发送前都会另行征得同意。存储位置、翻译服务委托和是否向境外传输尚未确定。（试作版）"}};
+let growth=[],prev='',lang=null,page='lang',hist=[],val={},ans=[],records=[],last=null;
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const h=()=>H[lang||'ko'], t=()=>T[lang||'ko'];
+const sub=s=>lang&&lang!='ko'?`<span class="ko">${s}</span>`:'';
+const babyName=()=>(val.name||'').trim()||W[lang||'ko'].baby;
+const today=()=>{const d=new Date();return `${d.getFullYear()}. ${d.getMonth()+1}. ${d.getDate()}`};
+function months(){if(val.nodate||!val.date)return val.age??12;const n=new Date(),[y,m,d]=val.date;return Math.max(0,(n.getFullYear()-y)*12+n.getMonth()+1-m-(n.getDate()<d?1:0))}
+const CHECKUPS=[[0,1],[4,6],[9,12],[18,24],[30,36],[42,48],[54,60],[66,71]];
+const show=k=>{const v=val[k];if(v===undefined)return '—';if(k=='date')return v.map((n,i)=>String(n).padStart(i?2:4,'0')).join('. ');return (k=='wk'||k=='age')?v:v.toFixed(1)};
+const pick=(k,label,unit='')=>`<button class="field pick" data-p="${k}" aria-label="${label}">${show(k)}${unit&&val[k]!==undefined?' '+unit:''}</button>`;
+const tog=(k,label)=>`<label class="tog"><input type="checkbox" data-k="${k}">${label}</label>`;
+const ONB=['rel','consent','baby','body','now'];
+const TABS=['home','log','help','card'];
+function screen(){
+ const x=h(),tx=t();
+ if(page=='lang')return {body:`<div class="langs" id="langs" aria-label="Language">${LANGS.filter(l=>l[0]).map(([c,n])=>`<button data-l="${c}" aria-pressed="${c===lang}">${n}<span class="mark"></span></button>`).join('')}</div><p class="soon">Filipino · ภาษาไทย (soon)</p><div class="hint" id="hint" role="status"></div>`,cta:[lang?tx[16]:'다음 · Next','next',!lang]};
+ if(page=='rel')return {body:`<h1>${tx[13]}</h1><div class="rows">${tx[14].map((o,i)=>`<label><span class="t">${o}</span><input type="radio" name="rel" data-k="rel" value="${i}"><span class="mark"></span></label>`).join('')}</div>`,cta:[tx[16],'next',val.rel===undefined]};
+ if(page=='consent'){const c=C[lang];return {body:`<h1>${c[0]}</h1><div>${c[1].slice(0,2).map(([a],i)=>`<div class="agree"><label><input type="checkbox" data-k="c${i}"><span class="mark"></span><span class="t">${a}</span></label><button class="view" data-doc="${i}">${D[lang].view}</button></div>`).join('')}</div><p class="fine">${c[2]}</p>`,cta:[tx[16],'next',!(val.c0&&val.c1)]}}
+ if(page=='baby')return {body:`<h1>${tx[1]}</h1><input class="field" data-k="name" aria-label="${tx[1]}"><span class="label">${tx[2]}</span>${pick('date',tx[2])}${tog('nodate',tx[6])}<div id="approx" ${val.nodate?'':'hidden'}><span class="label">${tx[7]}</span>${pick('age',tx[7],tx[8])}</div>`,cta:[tx[16],'next']};
+ if(page=='body')return {body:`<h1>${tx[9]}</h1><span class="label">${x.wkl}</span>${pick('wk',x.wkl,tx[10])}${tog('nowk',tx[11])}<span class="label">${x.hw}</span><div class="two">${pick('bh','cm','cm')}${pick('bw','kg','kg')}</div>${tog('nobirth',tx[11])}`,cta:[tx[16],'next']};
+ if(page=='now')return {body:`<h1>${tx[12]}</h1><span class="label">${x.hw}</span><div class="two">${pick('h','cm','cm')}${pick('w','kg','kg')}</div>${tog('nonow',tx[11])}`,cta:[tx[16],'next']};
+ if(page=='welcome'){const w=W[lang];return {body:`<h1>${w.hi[+val.rel].replace('{n}',()=>esc(babyName()))}</h1><div class="rows" style="font-size:15px">${w.intro.map((s,i)=>`<div><span class="ic">${svg(I[['log','help','card'][i]])}</span><span class="t" style="font-size:15px">${s}</span></div>`).join('')}</div><p class="fine" style="text-align:center">${w.note}</p>`,cta:[w.go,'next']}}
+
+ if(page=='home'){const m=months(),c=CHECKUPS.findIndex(([,b])=>m<=b);
+  const days=!val.nodate&&val.date?Math.max(0,Math.floor((new Date()-new Date(val.date[0],val.date[1]-1,val.date[2]))/864e5)):null;
+  const n=(k,u)=>{const v=k[0]=='b'?(val.nobirth?undefined:val[k]):[...growth].reverse().find(g=>g[k]!==undefined)?.[k];return v===undefined?'—':v.toFixed(1)+' '+u};
+  const done=last&&!last.lost?3:0;
+  const has=growth.length||(!val.nobirth&&(val.bh!==undefined||val.bw!==undefined));
+  const stat=(a,b)=>`<div><small>${a}</small><b>${b}</b></div>`;
+  const q=(go,ic,i)=>`<button data-go="${go}"><span class="ic">${svg(I[ic],24)}</span>${x.quick[i]}</button>`;
+  // 3 sample questions map to social, language, gross motor
+  const qi={4:0,3:1,0:2};
+  const dom=x.dom.map((d,i)=>{let cl='',st=x.none;const j=qi[i];if(j!==undefined&&done){const a=last.a[j];cl=a==0?'ok':(a==1&&j<2)?'alert':'watch';st=a==0?x.can:x.look}
+   return `<div class="dom ${cl}"><span class="ic">${svg(I[['walk','hand','bulb','chat','people','cup'][i]],20)}</span><span>${d}<small>${st}</small></span></div>`}).join('');
+  const steps=CHECKUPS.map(([a,b],i)=>`<div class="step ${i==c&&m>=a?'on':''}">${i==0?'14–35d':a+'–'+b}</div>`).join('');
+  const ck=c<0?'':(c==0?x.first:x.from.replace('{a}',CHECKUPS[c][0]).replace('{b}',CHECKUPS[c][1]))+(m>=CHECKUPS[c][0]?' · '+x.now:'');
+  return {flush:true,tab:0,body:`<div class="home"><div class="top"><span><small>${x.hello}</small><b>${(val.name||'').trim()?esc(babyName())+' · ':''}${x.mo.replace('{n}',m)}</b></span><button class="bell" data-go="log" aria-label="${x.tabs[1]}">${svg(I.bell,20)}</button></div>
+<div class="hcard"><div class="kid"><button class="face" data-photo aria-label="${x.photo}">${val.photo?`<img src="${val.photo}" alt="">`:face}<i class="cam">${svg(I.camera,13)}</i></button><span><b>${x.month}</b><span>${x.msub}</span></span></div>${days===null&&!has?'<div style="height:16px"></div>':`<div class="stats">${stat(x.days,days===null?'—':x.dayn.replace('{n}',days))}${stat(x.ht,n('h','cm'))}${stat(x.wt,n('w','kg'))}</div>`}<div class="meta"><span>${x.done3.replace('{n}',done)}</span><span>${last?x[last.kind][0]:''}</span></div><div class="meter"><i style="width:${done/3*100}%"></i></div><button class="cta" data-go="q0">${last?x.again:x.start}</button></div>
+<div class="quick">${q('worry','chat',0)}${q('help','help',1)}${q('card','card',2)}<a href="tel:1577-1366" target="_blank" rel="noopener"><span class="ic">${svg(I.phone,24)}</span>${x.quick[3]}<small>1577-1366</small></a></div>
+<div class="sec band"><h3>${x.doms}<small>${last?last.date:''}</small></h3><div class="doms">${dom}</div></div>
+<div class="sec band"><h3>${x.sched}</h3><div class="line" id="line">${steps}</div><p class="fine" style="margin:0 0 14px">${ck}</p></div>
+<div class="sec band"><h3>${x.grow}</h3>${has?`<table class="grow"><tr><th></th><th>${x.ht}</th><th>${x.wt}</th></tr><tr><td>${x.birth}</td><td>${n('bh','cm')}</td><td>${n('bw','kg')}</td></tr>${growth.map((g,i)=>`<tr><td>${g.date} <button class="gdel" data-gdel="${i}" aria-label="${x.gdel}">✕</button></td><td>${g.h===undefined?'—':g.h.toFixed(1)+' cm'}</td><td>${g.w===undefined?'—':g.w.toFixed(1)+' kg'}</td></tr>`).join('')}</table>`:`<p class="fine" style="margin:0 0 14px">${x.nogrow}</p>`}<button class="gadd" data-go="addgrow">＋ ${x.gadd}</button></div></div>`}}
+ if(page=='grow'||page=='addgrow'){const f=(k,l,u)=>`<label class="label" for="${k}">${l} (${u})</label><input class="field" id="${k}" data-k="${k}" inputmode="decimal" autocomplete="off">`;return {body:`<h1>${page=='grow'?x.gask:x.gadd}</h1>${page=='addgrow'?`<label class="label" for="gd">${x.gdate}</label><input class="field" type="date" id="gd" data-k="gd" min="${!val.nodate&&val.date?iso(val.date):iso([new Date().getFullYear()-7,1,1])}" max="${isoToday()}">`:''}${f('gh',x.ht,'cm')}${f('gw',x.wt,'kg')}<p class="fine">${x.ghint}</p>${page=='grow'?`<button class="link" data-do="gskip">${x.gskip}</button>`:''}`,cta:[page=='grow'?x.gsaveres:x.gsave,'gsave',!gform()||!gdOk()]}}
+ if(page[0]=='q'){const i=+page[1];return {prog:(i+1)/3,body:`<h1>${x.q[i]}</h1>${sub(KO.q[i])}<div class="answers">${x.a.map((a,j)=>`<button data-ans="${j}">${a}${sub(KO.a[j])}</button>`).join('')}</div>`}}
+ if(page=='result'){const k=last.kind;return {body:`<div class="state ${k=='fine'?'':k}">${x[k][0]}${lang!='ko'?' · '+KO[k][0]:''}</div><h1>${x[k][1]}</h1>${sub(KO[k][1])}<div class="rows" style="margin-top:20px">${last.not.map(i=>`<div><span class="t">${x.q[i]}<small>${x.a[last.a[i]]}</small></span></div>`).join('')}</div>${last.lost?`<p class="lead">${x.lost}</p>`:''}<p class="fine">${x.nodx}</p><button class="link" data-go="home">${x.done}</button>`,cta:k=='alert'?[x.card,'card',false,'red']:[x.done,'home']}}
+ if(page=='worry')return {body:`<h1>${x.worry}</h1><div class="rows"><button data-do="lost"><span class="t"><b>${x.lost}</b><small style="color:var(--alert)">${x.lsub}</small></span>${chev}</button></div><label class="label" for="wt">${x.other}</label><textarea class="field" id="wt" data-k="worry" placeholder="${x.ph}"></textarea>`,cta:[x.save,'saveworry',!(val.worry||'').trim()]};
+ if(page=='log')return {tab:1,body:`<h1>${x.tabs[1]}</h1>${records.length?`<div class="rows">${records.map(r=>`<div><span class="t">${r.note?esc(r.note):x[r.kind][0]}<small>${r.date}</small></span></div>`).join('')}</div>`:`<p class="lead">${x.empty}</p>`}`};
+ if(page=='help')return {tab:2,body:`<h1>${x.tabs[2]}</h1><label class="label" for="addr">${x.addr}</label><input class="field" id="addr" data-k="addr" autocomplete="off" placeholder="${x.addrph}">${HOSTED?`<div class="locbtns"><button type="button" data-loc="find">${x.pfind}</button><button type="button" data-loc="gps">📍 ${x.gps}</button></div><p class="fine" id="addrmsg" role="status"></p><p class="fine">${x.privacy}</p>`:''}<a class="cta maplink" id="maplink" target="_blank" rel="noopener">${x.mapbtn}</a><p class="fine" id="mapq"></p><p class="fine">${x.mapnote}</p><div class="rows" style="margin-top:24px"><a href="tel:1577-1366" target="_blank" rel="noopener"><span class="t">다누리콜센터 1577-1366<small>${x.call}</small></span><span class="ic">${svg(I.phone)}</span></a></div><h2 class="hh">${x.hnear}</h2><div class="rows">${tel('1577-3330','건양대학교병원 소아청소년과',['1577-3330',x.h_wk,x.h_er,'대전 서구 관저동로 158'],'https://m.kyuh.ac.kr/main/sub01_0902.do')}${tel('042-542-7582','관저참소아청소년과의원',['042-542-7582',x.h_call,'대전 서구 관저중로 72, 3층'],'https://jarame.or.kr/hospitals/-32779')}</div><p class="fine">${x.warn}</p>`};
+ if(page=='card'){if(!last)return {tab:3,body:`<h1>${x.tabs[3]}</h1><p class="lead">${x.empty}</p>`,cta:[x.start,'q0']};
+  const list=a=>a.length?a.map(i=>Q_CARD[i]).join('<br>'):'없음';
+  const d=[['아이',esc(babyName())+' · '+months()+'개월'],['아직 안 함',last.lost?'—':list(last.not.filter(i=>last.a[i]==1))],['불확실',last.lost?'—':list(last.not.filter(i=>last.a[i]==2))],['할 수 있음',last.lost?'—':list([0,1,2].filter(i=>last.a[i]==0))],['못 하게 됨',last.lost?'있음 (보호자 확인)':'확인 안 함'],['기록일',last.date],['보호자 언어',LANG_KO[lang]+(lang=='ko'?'':' (통역 필요)')]];
+  return {tab:3,body:`<div lang="ko"><h1>${last.kind=='alert'?'발달 확인이 필요해요':'발달 기록'}</h1><dl>${d.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div><p class="fine">${x.show} · ${x.nodx}</p>`}}
+}
+function render(keep){
+ const s=screen(),tx=t(),x=h();document.documentElement.lang=lang||'ko';
+ const top=keep&&$('screen')?$('screen').scrollTop:0,i=ONB.indexOf(page);
+ const cute=page=='lang'||page=='welcome'||ONB.includes(page);
+ $('phone').classList.toggle('cute',cute);
+ const rise=page=='rel'&&prev=='lang';prev=page;
+ if(rise)$('phone').style.setProperty('--from',($('view').querySelector('.hero')?.offsetHeight||760)+'px');
+ const bar=cute?hero(tx,rise)+(page=='lang'?'':`<button class="cback" data-do="back" aria-label="${tx[15]}">${svg(I.back)}</button>`):TABS.includes(page)?(page=='home'?'':'<div class="bar"></div>'):`<div class="bar"><button class="back" data-do="back" aria-label="${tx[15]}">${svg(I.back)}</button>${s.prog?`<span class="prog"><i style="width:${s.prog*100}%"></i></span>`:''}</div>`;
+ const btn=s.cta?`<button class="cta ${s.cta[3]||''}" id="next" data-do="${s.cta[1]}" ${s.cta[2]?'disabled':''}>${s.cta[0]}</button>`:'';
+ const inner=s.body;
+ $('view').innerHTML=bar+`<div class="screen ${s.flush?'flush':''} p-${page}" id="screen">${inner}</div>`+(btn?`<div class="foot ${page=='lang'?'lang-foot':''}">${btn}</div>`:'')+(s.tab!==undefined?`<nav class="tabs">${TABS.map((p,j)=>`<button data-tab="${p}" ${s.tab==j?'aria-current="page"':''}>${svg(I[['home','log','help','card'][j]])}${x.tabs[j]}</button>`).join('')}</nav>`:'');
+ const L=$('line');if(L){const o=L.querySelector('.on');if(o)L.scrollLeft=o.offsetLeft-L.offsetLeft-120}
+ $('screen').scrollTop=top;
+ document.querySelectorAll('[data-k]').forEach(e=>{const k=e.dataset.k;if(e.type=='checkbox')e.checked=!!val[k];else if(e.type=='radio')e.checked=val[k]===e.value;else e.value=val[k]||''});
+ sync();
+}
+const OFF={nodate:['date'],nowk:['wk'],nobirth:['bh','bw'],nonow:['h','w']};
+function sync(){
+ for(const [k,ks] of Object.entries(OFF))ks.forEach(p=>{const e=document.querySelector(`[data-p="${p}"]`);if(e)e.disabled=!!val[k]});
+ const a=$('approx');if(a)a.hidden=!val.nodate;
+ const ml=$('maplink');if(ml){const q=area(val.addr||'');$('mapq').textContent=q?'🔍 '+q+' 소아청소년과':'';if(q){ml.href='https://map.kakao.com/link/search/'+encodeURIComponent(q+' 소아청소년과');ml.removeAttribute('aria-disabled')}else{ml.removeAttribute('href');ml.setAttribute('aria-disabled','true')}}
+ const n=$('next');if(!n)return;
+ if(page=='rel')n.disabled=val.rel===undefined;
+ if(page=='consent')n.disabled=!(val.c0&&val.c1);
+ if(page=='worry')n.disabled=!(val.worry||'').trim();
+ if(page=='grow'||page=='addgrow')n.disabled=!gform()||!gdOk();
+}
+function gform(){const out={};for(const [k,key,lo,hi] of [['gh','h',30,140],['gw','w',1,50]]){const t=String(val[k]??'').trim().replace(',','.');if(!t)continue;const v=Number(t);if(!(v>=lo&&v<=hi))return null;out[key]=v}return Object.keys(out).length?out:null}
+const iso=([y,m,d])=>`${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+const isoToday=()=>{const n=new Date();return iso([n.getFullYear(),n.getMonth()+1,n.getDate()])};
+const shown=d=>d.split('-').map(Number).join('. ');
+const sortKey=g=>iso(g.date.split('. ').map(Number));
+const gdOk=()=>page!='addgrow'||(!!val.gd&&val.gd<=isoToday()&&(val.nodate||!val.date||val.gd>=iso(val.date)));
+const clearG=()=>{delete val.gh;delete val.gw;delete val.gd};
+function area(a){const out=[];for(const w of a.replace(/[(),]/g,' ').split(/\s+/).filter(Boolean)){if(/^\d/.test(w))break;if(/(시|도|구|군|읍|면|동|가|로|길)$/.test(w)||/(로|길)\d/.test(w))out.push(w.replace(/\d+(-\d+)?$/,m=>/(로|길)\d/.test(w)?'':m));else if(!out.length)out.push(w)}return out.join(' ')}
+/* address search and GPS only work on a normal https host, not inside the shared preview page */
+const HOSTED=location.protocol==='https:'&&!/claude|anthropic/.test(location.hostname);
+const tel=(n,name,lines,url)=>`<div class="hosp"><span class="t">${name}<small>${lines.join('<br>')}</small>${url?`<a class="src" href="${url}" target="_blank" rel="noopener">${H[lang].src}</a>`:''}</span><a class="ic" href="tel:${n}" target="_blank" rel="noopener" aria-label="${name} ${n}">${svg(I.phone)}</a></div>`;
+const note=m=>{const el=$('addrmsg');if(el)el.textContent=m};
+const setAddr=a=>{val.addr=a;const f=$('addr');if(f){f.value=a;f.dispatchEvent(new Event('input',{bubbles:true}))}};
+function findAddr(){const open=()=>{const w=document.createElement('div');w.className='pc';w.innerHTML=`<button type="button">${H[lang].back} ✕</button><div></div>`;$('phone').appendChild(w);w.firstChild.onclick=()=>w.remove();
+  new (window.kakao&&kakao.Postcode||daum.Postcode)({width:'100%',height:'100%',oncomplete:d=>{w.remove();setAddr(d.roadAddress||d.jibunAddress||d.address)}}).embed(w.lastChild)};
+ if(window.kakao&&kakao.Postcode||window.daum&&daum.Postcode)return open();
+ const load=h=>{const sc=document.createElement('script');sc.src=`https://${h}/mapjsapi/bundle/postcode/prod/postcode.v2.js`;sc.onload=open;sc.onerror=()=>{sc.remove();h=='t1.kakaocdn.net'?load('t1.daumcdn.net'):note(H[lang].findfail)};document.head.appendChild(sc)};load('t1.kakaocdn.net')}
+function findGps(){if(!navigator.geolocation)return note(H[lang].gpsfail);note(H[lang].gpswait);
+ navigator.geolocation.getCurrentPosition(async p=>{try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&accept-language=ko&lat=${p.coords.latitude}&lon=${p.coords.longitude}`);const d=(await r.json()).address;
+   const a=[d.province||d.state,d.city||d.county,d.borough||d.city_district,d.quarter||d.suburb||d.neighbourhood||d.village||d.town,d.road].filter(Boolean).join(' ');if(!a)throw 0;note('');setAddr(a)}catch(e){note(H[lang].gpsfail)}},()=>note(H[lang].gpsfail),{timeout:10000})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-loc]');if(b)(b.dataset.loc=='gps'?findGps:findAddr)()});
+const go=p=>{hist.push(page);page=p;render()};
+const root=p=>{hist=[];page=p;render()};
+function finish(){
+ const not=[0,1,2].filter(i=>ans[i]!=0);
+ last={kind:ans[0]==1||ans[1]==1?'alert':not.length?'watch':'fine',a:[...ans],not,date:today()};
+ records.unshift(last);clearG();hist=['home'];page='grow';render();
+}
+const ACT={
+ next(){if(page=='welcome'){const g={};if(!val.nonow){if(val.h!==undefined)g.h=val.h;if(val.w!==undefined)g.w=val.w}if(!growth.length&&Object.keys(g).length)growth.push({date:today(),...g});return root('home')}go({lang:'rel',rel:'consent',consent:'baby',baby:'body',body:'now',now:'welcome'}[page])},
+
+ gsave(){const g=gform();if(!g)return;if(!gdOk())return;growth.push({date:page=='addgrow'?shown(val.gd):today(),...g});growth.sort((a,b)=>sortKey(a).localeCompare(sortKey(b)));clearG();if(page=='grow'){page='result';render()}else{page=hist.pop()||'home';render()}},
+ gskip(){clearG();page='result';render()},
+ back(){page=hist.pop()||'home';render()},
+ lost(){last={kind:'alert',lost:true,a:[],not:[],date:today()};records.unshift(last);go('result')},
+ saveworry(){records.unshift({note:val.worry.trim(),date:today()});delete val.worry;root('log')},
+ q0(){ans=[];go('q0')},
+ card(){root('card')},home(){root('home')}
+};
+function openDoc(i){const d=D[lang];
+ $('view').insertAdjacentHTML('beforeend',`<div class="doc"><div class="panel" role="dialog" aria-modal="true"><div class="scroll"><h4>${C[lang][1][i][0]}</h4><dl>${d.d[i].map((v,j)=>`<div><dt>${d.h[j]}</dt><dd>${v}</dd></div>`).join('')}</dl><p class="fine">${d.etc}</p></div><button class="cta" data-agree="${i}">${d.ok}</button><button class="link" data-close>${d.close}</button></div></div>`);
+}
+function photoMenu(){const x=h();
+ $('view').insertAdjacentHTML('beforeend',`<div class="doc"><div class="panel" role="dialog" aria-modal="true"><button class="cta" data-repick>${x.repick}</button><button class="link" data-delphoto>${x.delphoto}</button><button class="link" data-close>${D[lang].close}</button></div></div>`);
+}
+// square-crop and shrink; the photo stays in this browser only
+$('file').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const u=URL.createObjectURL(f),im=new Image();
+ im.onload=()=>{const n=Math.min(im.width,im.height),c=document.createElement('canvas');c.width=c.height=256;c.getContext('2d').drawImage(im,(im.width-n)/2,(im.height-n)/2,n,n,0,0,256,256);val.photo=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);render(true)};
+ im.onerror=()=>URL.revokeObjectURL(u);im.src=u});
+// min, max, start
+const NUM={age:[0,71,12],wk:[22,43,40],bh:[30,60,50],bw:[0,6,3],h:[40,130,70],w:[2,35,8]};
+const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const now=new Date();let cur=null;
+const idx=w=>Math.max(0,Math.min(w.children.length-1,Math.round(w.scrollTop/44)));
+const value=w=>+w.children[idx(w)].dataset.v;
+function openPick(k){
+ cur=k;const tx=t();let cols;
+ if(k=='date'){const d=val.date||[now.getFullYear(),1,1];cols=[[tx[3],range(now.getFullYear()-6,now.getFullYear()),d[0]],[tx[4],range(1,12),d[1]],[tx[5],range(1,31),d[2]]]}
+ else{const [a,b,start]=NUM[k],v=val[k]??start;
+  if(k=='age'||k=='wk')cols=[[k=='age'?tx[8]:tx[10],range(a,b),v]];
+  else cols=[[k[k.length-1]=='w'?'kg':'cm',range(a,b),Math.floor(v)],['.',range(0,9),Math.round(v*10)%10]]}
+ $('wheels').innerHTML=cols.map(([l,list])=>`<div class="col">${l}<div class="wheel" tabindex="0" role="listbox" aria-label="${l}">${list.map(n=>`<div role="option" data-v="${n}">${n}</div>`).join('')}</div></div>`).join('');
+ $('sheet').hidden=false;
+ document.querySelectorAll('.wheel').forEach((w,i)=>{w.scrollTop=cols[i][1].indexOf(cols[i][2])*44});
+ document.querySelector('.wheel').focus();
+}
+$('wheels').addEventListener('click',e=>{const o=e.target.closest('[data-v]');if(o){const w=o.parentNode;w.scrollTop=[...w.children].indexOf(o)*44}});
+$('cancel').onclick=()=>{$('sheet').hidden=true};
+$('ok').onclick=()=>{
+ const v=[...document.querySelectorAll('.wheel')].map(value);
+ if(cur=='date'){v[2]=Math.min(v[2],new Date(v[0],v[1],0).getDate());const d=new Date(v[0],v[1]-1,v[2]);val.date=d>now?[now.getFullYear(),now.getMonth()+1,now.getDate()]:v}
+ else val[cur]=v.length==1?v[0]:v[0]+v[1]/10;
+ $('sheet').hidden=true;render(true);
+};
+$('phone').addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;val[k]=e.target.type=='checkbox'?e.target.checked:e.target.value;
+ if(k=='rel')['c0','c1','c2','guard','sent','parentOk'].forEach(x=>delete val[x]);
+ sync()});
+$('phone').addEventListener('click',e=>{
+ const q=s=>e.target.closest(s);let b;
+ if(b=q('[data-p]'))return openPick(b.dataset.p);
+ if(q('.sheet'))return;
+ if(b=q('[data-gdel]')){growth.splice(+b.dataset.gdel,1);return render(true)}
+ if(b=q('[data-photo]'))return val.photo?photoMenu():$('file').click();
+ if(q('[data-repick]')){q('.doc').remove();return $('file').click()}
+ if(q('[data-delphoto]')){delete val.photo;return render(true)}
+ if(b=q('[data-doc]'))return openDoc(+b.dataset.doc);
+ if(q('.doc')){if(b=q('[data-agree]')){val['c'+b.dataset.agree]=true;return render(true)}if(q('[data-close]')||!q('.panel'))q('.doc').remove();return}
+ if((b=q('[data-l]'))&&b.dataset.l){lang=b.dataset.l;return render(true)}
+ if(b=q('[data-do]'))return ACT[b.dataset.do]();
+ if(b=q('[data-tab]'))return root(b.dataset.tab);
+ if(b=q('[data-go]')){const p=b.dataset.go;if(p=='q0')return ACT.q0();if(p=='addgrow'){clearG();val.gd=isoToday()}return p=='home'?root(p):TABS.includes(p)?root(p):go(p)}
+ if(b=q('[data-ans]')){ans[+page[1]]=+b.dataset.ans;return page=='q2'?finish():go('q'+(+page[1]+1))}
+ if(page=='lang'&&!lang&&!q('#langs')){const l=$('langs');l.classList.remove('blink');void l.offsetWidth;l.classList.add('blink');$('hint').innerHTML='Language · 언어 · Ngôn ngữ · 言語 · 语言'}
+});
+render();
+</script>
+
+<script>
+function fit(){const w=innerWidth,h=innerHeight,m=w<=480,k=m?Math.min(w/360,h/740):Math.min(1,(h-24)/760),p=document.getElementById('phone');
+p.style.width=(m?w/k:360)+'px';p.style.height=(m?h/k:760)+'px';p.style.borderRadius=m?'0':'40px';p.style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('resize',fit);fit();
+</script>
+</body></html>
