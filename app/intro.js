@@ -1,3 +1,27 @@
+// 화면이 바뀌어 제목 로고가 새로 그려지면, 이전 자리와 크기에서 새 자리로 미끄러진다.
+(()=>{
+const find=root=>{const hit=root.querySelector('svg.logo');if(hit)return hit;for(const el of root.querySelectorAll('*'))if(el.shadowRoot){const h=find(el.shadowRoot);if(h)return h}return null};
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+// 상자가 아니라 그 안에 실제로 그려지는 그림(viewBox 320x124)의 위치와 배율
+const art=el=>{const r=el.getBoundingClientRect();if(!r.width)return null;const k=Math.min(r.width/320,r.height/124);return{x:r.left+(r.width-320*k)/2,y:r.top+(r.height-124*k)/2,k,left:r.left,top:r.top}};
+let node=null,last=null;
+(function tick(){
+  requestAnimationFrame(tick);
+  const logo=find(document);
+  if(!logo){node=last=null;return}
+  const now=art(logo);if(!now)return;
+  if(logo!==node){
+    node=logo;
+    if(last&&!still.matches&&(Math.abs(last.x-now.x)>1||Math.abs(last.y-now.y)>1||Math.abs(last.k-now.k)>.01)){
+      const s=last.k/now.k,tx=last.x-now.left-s*(now.x-now.left),ty=last.y-now.top-s*(now.y-now.top);
+      logo.style.transformOrigin='0 0';
+      logo.animate([{transform:`translate(${tx}px,${ty}px) scale(${s})`},{transform:'none'}],{duration:600,easing:'cubic-bezier(.45,0,.2,1)'});
+      return;   // 이번 프레임의 위치는 last(출발점)를 그대로 둔다
+    }
+  }
+  last=now;
+})();
+})();
 // 오프닝: 앱의 제목 로고 그 자체가 가운데에서 제자리로 올라간다 (바꿔치기 없음). app/?intro=1 일 때만.
 (()=>{
 if(!new URLSearchParams(location.search).has('intro'))return;
