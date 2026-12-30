@@ -4,14 +4,23 @@ const find=root=>{const hit=root.querySelector('svg.logo');if(hit)return hit;for
 const still=matchMedia('(prefers-reduced-motion:reduce)');
 // 상자가 아니라 그 안에 실제로 그려지는 그림(viewBox 320x124)의 위치와 배율
 const art=el=>{const r=el.getBoundingClientRect();if(!r.width)return null;const k=Math.min(r.width/320,r.height/124);return{x:r.left+(r.width-320*k)/2,y:r.top+(r.height-124*k)/2,k,left:r.left,top:r.top}};
-let node=null,last=null;
+let node=null,last=null,tall=null;   // tall: 직전 화면의 위쪽 그림 높이와 곰돌이 크기
+const measure=logo=>{const h=logo.closest('.hero'),b=h&&h.querySelector('.bear');if(!h||!b)return null;const c=getComputedStyle(b);return{h:parseFloat(getComputedStyle(h).height),w:c.width,bh:c.height,hero:h,bear:b}};
 (function tick(){
   requestAnimationFrame(tick);
   const logo=find(document);
-  if(!logo){node=last=null;return}
+  if(!logo){node=last=tall=null;return}
   const now=art(logo);if(!now)return;
+  const size=measure(logo);
   if(logo!==node){
     node=logo;
+    // 흰 상자가 커지거나 작아질 때 뚝 끊기지 않게 위쪽 그림 높이를 이어서 바꾼다 (첫 화면에서 올라오는 동작은 앱에 이미 있음)
+    if(tall&&size&&!still.matches&&Math.abs(tall.h-size.h)>1&&!size.hero.classList.contains('rise')){
+      const opt={duration:600,easing:'cubic-bezier(.45,0,.2,1)'};
+      size.hero.animate([{height:tall.h+'px'},{height:size.h+'px'}],opt);
+      size.bear.animate([{width:tall.w,height:tall.bh},{width:size.w,height:size.bh}],opt);
+    }
+    tall=size&&{h:tall?tall.h:size.h,w:tall?tall.w:size.w,bh:tall?tall.bh:size.bh};
     if(last&&!still.matches&&(Math.abs(last.x-now.x)>1||Math.abs(last.y-now.y)>1||Math.abs(last.k-now.k)>.01)){
       const s=last.k/now.k,tx=last.x-now.left-s*(now.x-now.left),ty=last.y-now.top-s*(now.y-now.top);
       logo.style.transformOrigin='0 0';
@@ -19,7 +28,7 @@ let node=null,last=null;
       return;   // 이번 프레임의 위치는 last(출발점)를 그대로 둔다
     }
   }
-  last=now;
+  last=now;tall=size;
 })();
 })();
 // 오프닝: 앱의 제목 로고 그 자체가 가운데에서 제자리로 올라간다 (바꿔치기 없음). app/?intro=1 일 때만.
