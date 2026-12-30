@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>모아토닥</title>
-<meta name="claude:search" content="모아토닥. 다문화 가정 영유아 발달기록 앱 시제품. 보호자가 한국어, 영어, 베트남어, 일본어, 중국어 중 언어를 고르고 동의와 아이 정보를 입력한 뒤 달마다 발달을 체크하고 걱정을 기록한다. 레드플래그를 먼저 보호자에게 알리고 대전의 병원과 센터 번호를 안내하며, 의사는 QR코드로 표시된 한국어 기록을 2시간 동안 본다. 하늘색 배경과 곰 그림, 아기수첩, 증상 카드, 진료 통역.">
+<meta name="claude:search" content="모아토닥. 다문화 가정 영유아 발달기록 앱 시제품. 보호자가 한국어, 영어, 베트남어, 일본어, 중국어, 필리핀어, 태국어 중 언어를 고르고 동의와 아이 정보를 입력한 뒤 달마다 발달을 체크하고 걱정을 기록한다. 레드플래그를 먼저 보호자에게 알리고 대전의 병원과 센터 번호를 안내하며, 의사는 QR코드로 표시된 한국어 기록을 2시간 동안 본다. 하늘색 배경과 곰 그림, 아기수첩, 증상 카드, 진료 통역.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-title" content="모아토닥">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Baloo+2:wght@600;700&family=Noto+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="first.css">
@@ -79,7 +80,7 @@ textarea.field{padding:14px 16px;min-height:110px;resize:none}
 .hero .tagbox svg{display:block;margin:0 auto}
 .hero p{margin:4px 0 0;font-size:13px;font-weight:600;color:var(--pink-ink)}
 .cute .screen{position:relative;margin-top:-26px;border-radius:28px 28px 0 0;background:var(--surface);padding:26px 24px 12px;box-shadow:0 -6px 24px rgba(31,42,46,.07)}
-.cute .screen{scrollbar-width:none}.cute .screen::-webkit-scrollbar{display:none}@media (max-height:800px){.cute .screen .rows>div{padding-top:8px;padding-bottom:8px;min-height:0}.cute .screen .fine{margin:6px 0 0}}.phone.cute h1{margin:0 0 12px}.cute .foot{background:var(--surface)}
+.calm{margin:0 20px 14px;padding:14px 16px;border-radius:18px;background:#fff6e5;display:flex;flex-direction:column;gap:6px;text-align:start}.calm>b{font-size:15px;line-height:1.4;color:#7a4a06}.calm>span{font-size:13px;line-height:1.45;color:#5d5348}.calm .when{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:2px 0 0}.calm .when small{font-size:12px;color:#7a4a06}.calm .when b{font-size:15px;color:#1f191c}.calm .done{margin:2px 0 0;font-size:13px;font-weight:700;color:#2f7d5b}.calm button.sub{background:#fff;color:#a93e5c;border:1px solid #e7c3cd}.calm button{margin-top:4px;min-height:44px;border:0;border-radius:12px;background:#a93e5c;color:#fff;font:inherit;font-weight:700;font-size:14px}.phone.cute h1{margin:0 0 12px}.cute .foot{background:var(--surface)}
 .cute .rows>*{min-height:52px}
 .langs button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:49px;border-bottom:1px solid var(--hair);font-size:17px;text-align:left}
 .langs button[aria-pressed="true"]{font-weight:700;color:var(--pink-ink)}
@@ -102,9 +103,9 @@ textarea.field{padding:14px 16px;min-height:110px;resize:none}
 .meter{height:6px;border-radius:6px;background:rgba(255,255,255,.25);margin-bottom:14px;overflow:hidden}.meter i{display:block;height:100%;background:#fff}
 .sec{padding:24px 22px 4px}.sec+.sec,.band{border-top:8px solid #f6f4f3}
 .sec h3{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 14px;font-size:17px;letter-spacing:-.02em}.sec h3 small{font-size:12px;font-weight:500;color:var(--ink-muted)}
-.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:20px 14px 22px;text-align:center}
-.quick button{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12px;font-weight:600;line-height:16px}
-.quick .ic{width:52px;height:52px;border-radius:18px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:20px 8px 22px;text-align:center}
+.quick button{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:15px;font-weight:600;line-height:20px;word-break:keep-all}
+.quick .ic{width:46px;height:46px;border-radius:16px}
 .quick button:nth-child(2) .ic{background:var(--sky-soft);color:#2c6f93}.quick button:nth-child(3) .ic{background:var(--sun-soft);color:#8a6200}.quick button:nth-child(4) .ic{background:#e3f2ef;color:#0f6e66}
 .doms{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
 .dom{display:flex;align-items:center;gap:10px;padding:9px 0;font-size:14px;font-weight:600;line-height:18px}.dom .ic{width:36px;height:36px;background:var(--fill);color:var(--ink-muted)}
@@ -147,7 +148,7 @@ textarea.field{padding:14px 16px;min-height:110px;resize:none}
 .gdel{color:var(--control);font-size:11px;padding:4px 6px}
 .phone input[type=date].field{-webkit-appearance:none;appearance:none;display:block}
 a.maplink{display:grid;place-items:center;margin-top:12px;padding:8px 12px;text-align:center;text-decoration:none}a.maplink[aria-disabled]{background:var(--fill);color:var(--ink-muted)}
-.rows>a,.quick a{color:inherit;text-decoration:none}.quick a{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12px;font-weight:600;line-height:16px}.quick a small{margin-top:-6px;font-size:11px;font-weight:500;color:var(--ink-muted)}
+.rows>a,.quick a{color:inherit;text-decoration:none}.quick a{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:15px;font-weight:600;line-height:20px;word-break:keep-all}.quick a small{margin-top:-6px;font-size:13px;line-height:18px;font-weight:500;color:var(--ink-muted)}
 .quick a .ic{background:#e3f2ef;color:#0f6e66}#mapq{font-weight:700;color:var(--ink)}#mapq:empty{display:none}
 .hh{margin:26px 0 4px;font-size:15px}.hosp{align-items:flex-start!important}.hosp small{display:block;line-height:1.55}.hosp .ic{text-decoration:none;flex:none}a.src{font-size:11px;color:var(--ink-muted)}
 .locbtns{display:flex;gap:8px;margin-top:8px}.locbtns button{flex:1;padding:11px 8px;border:0;border-radius:12px;background:var(--fill);font:600 14px/1.3 inherit;font-family:inherit;color:var(--ink);cursor:pointer}#addrmsg:empty{display:none}
@@ -158,7 +159,7 @@ a.maplink{display:grid;place-items:center;margin-top:12px;padding:8px 12px;text-
 
 /* 의사 화면과 공통 부품 */
 body{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 "Pretendard Variable","Noto Sans","Noto Sans KR","Noto Sans SC","Noto Sans JP",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
-.phone{line-height:1.5}:lang(zh),:lang(ja){word-break:normal}
+.phone{line-height:1.5}:lang(zh),:lang(ja),:lang(th){word-break:normal}
 *{min-width:0}p{margin:0}a{color:inherit}
 main{max-width:1240px;margin:auto;padding:24px;display:grid;grid-template-columns:360px minmax(0,1fr);gap:28px;align-items:start}
 footer{max-width:1240px;margin:auto;padding:0 24px 48px}footer .in{background:var(--surface);border-radius:20px;padding:8px 22px 16px}
@@ -185,8 +186,8 @@ footer{max-width:1240px;margin:auto;padding:0 24px 48px}footer .in{background:va
 .li{border-top:1px solid var(--hair);padding:14px 0;display:grid;gap:8px}
 .m{color:var(--mut);font-size:13px}.b{font-weight:700}
 .tag{display:inline-block;font-size:12px;line-height:18px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--sun-soft);color:#6b4e00}.li>.tag{justify-self:start}.tag.r{background:var(--alert);color:#fff}.tag.s{background:var(--sky-soft);color:#1f4f66}
-.ans{display:grid;grid-template-columns:1fr 1fr;gap:6px}.ans .bt{font-size:14px;padding:6px 8px;font-weight:500}.phone .ans .bt.lost[aria-pressed=true],.phone .answers button:last-child[aria-pressed=true]{background:var(--alert);color:#fff}
-.phone .answers button{background:var(--fill);padding:8px 14px}.phone .answers button[aria-pressed=true]{background:var(--pink-soft);box-shadow:inset 0 0 0 1.5px var(--pink-ink)}.phone .answers button:last-child[aria-pressed=true] .ko{color:#fff}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:6px}.ans .bt{font-size:14px;padding:6px 8px;font-weight:500}.phone .ans .bt.lost[aria-pressed=true],.phone .answers button.lost[aria-pressed=true]{background:var(--alert);color:#fff}
+.phone .answers button{background:var(--fill);padding:8px 14px}.phone .answers button[aria-pressed=true]{background:var(--pink-soft);box-shadow:inset 0 0 0 1.5px var(--pink-ink)}.phone .answers button.lost[aria-pressed=true] .ko{color:#fff}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.facts{display:flex;flex-wrap:wrap;gap:4px 20px}
 #doc .flag{padding:12px 0;border-top:1px solid rgba(179,38,30,.22);display:grid;gap:5px}#doc .flag:first-of-type{border:0}.off{opacity:.5}.q{font-size:15px}
 .stp{display:flex;gap:10px;align-items:center}.stp i{width:22px;height:22px;border-radius:50%;border:2px solid var(--pink-ink);flex:none}.stp.on i{background:var(--pink-ink)}
@@ -198,8 +199,7 @@ mark{background:#ffd3d0;color:#7d150f;border-radius:4px;padding:1px 3px;font-wei
 .scroll{overflow-x:auto}.mx{min-width:460px}.mx th,.mx td{padding:3px;text-align:center}.mx th:first-child{text-align:start;white-space:nowrap;padding-right:8px}.mx span{display:block;border-radius:10px;padding:7px 2px;font-size:13px;line-height:1.2;font-weight:600}
 .k-yes{background:#e3f2ef;color:#0b5a53}.k-some{background:var(--sun-soft);color:#6b4e00}.k-no{background:#fce9e7;color:var(--alert)}.k-lost{background:var(--alert);color:#fff}.k-none{border:1.5px dashed #b9b0ac;color:var(--mut);background:none}
 .msg{max-width:88%;border-radius:18px;padding:10px 14px;background:var(--fill);display:grid;gap:4px;justify-self:start;font-size:16px}.msg.me{justify-self:end;background:var(--pink-soft)}
-#cf{background:var(--surface);border-radius:20px;padding:14px 18px;display:grid;gap:8px}#cf .row{flex-wrap:nowrap}#cf input{flex:1;letter-spacing:.08em}#cf .bt{flex:none}#cm{font-size:14px}#cm:empty{display:none}#cf.on{outline:3px solid var(--pink)}#cf .only{display:none}
-.cd{font-size:26px;font-weight:700;letter-spacing:.06em}.qr{background:#fff;border-radius:14px;padding:10px;width:min(100%,250px);justify-self:center}.qr svg{display:block;width:100%;height:auto}
+.qr{background:#fff;border-radius:14px;padding:10px;width:min(100%,250px);justify-self:center}.qr svg{display:block;width:100%;height:auto}
 .vd{flex:none;background:var(--sky-soft);color:#1f4f66;font-size:12px;line-height:18px;font-weight:600;text-align:center;padding:5px 12px}.phone .hero p.vv{color:var(--ink-muted);font-size:11px;font-weight:500;line-height:16px;margin:2px 0 0;padding:0 40px}
 .seg{display:inline-flex;gap:6px}
 .sw{display:none;gap:8px;justify-content:center;margin-bottom:14px}.sw .bt{background:var(--surface);flex:1;max-width:240px}.sw .bt[aria-pressed=true]{background:var(--pink-ink)}
@@ -216,32 +216,38 @@ mark{background:#ffd3d0;color:#7d150f;border-radius:4px;padding:1px 3px;font-wei
 .mini{display:flex;justify-content:center;gap:18px;margin-top:4px}.mini button{min-height:36px;font-size:13px;font-weight:600;color:var(--ink-muted);text-decoration:underline;text-underline-offset:3px}.mini .nud{color:var(--pink-ink)}.phone .lang-foot{padding:0 24px 8px}
 .phone .field:disabled{opacity:.4}.phone .screen textarea.field{display:block}.phone a.maplink{display:grid}
 .nar{display:none}.rows>.nar:last-child{border:0}
-body.share main{grid-template-columns:minmax(0,900px);justify-content:center;display:grid;padding:16px}body.share #mom,body.share #sw,body.share footer,body.share #cf{display:none!important}body.share #doc{display:flex!important;height:auto;min-height:60vh}body.share #doc .scr{overflow:visible}
-@media(max-width:940px){.sw{display:flex}main{display:block;padding:16px}#mom{margin:auto}#right{display:block}#doc{height:auto;min-height:70vh}#doc .scr{overflow:visible}.nar{display:block!important}.nar button{display:flex;width:100%;align-items:center;gap:14px;text-align:left}main[data-r=mom] #right,main[data-r=doc] #mom,main[data-r=doc] #cf,main[data-r=code] #mom,main[data-r=code] #doc,main[data-r=info] #mom,main[data-r=info] #right{display:none}#cf .only{display:block}body:not([data-r=info]) footer{display:none}footer{padding-top:0}}
+body.share main{grid-template-columns:minmax(0,900px);justify-content:center;display:grid;padding:16px}body.share #mom,body.share #sw,body.share footer{display:none!important}body.share #doc{display:flex!important;height:auto;min-height:60vh}body.share #doc .scr{overflow:visible}
+@media(max-width:940px){.sw{display:flex}main{display:block;padding:16px}#mom{margin:auto}#right{display:block}#doc{height:auto;min-height:70vh}#doc .scr{overflow:visible}.nar{display:block!important}.nar button{display:flex;width:100%;align-items:center;gap:14px;text-align:left}main[data-r=mom] #right,main[data-r=doc] #mom,main[data-r=code] #mom,main[data-r=code] #doc,main[data-r=info] #mom,main[data-r=info] #right{display:none}body:not([data-r=info]) footer{display:none}footer{padding-top:0}}
 @media(max-width:480px){body[data-r=mom]{overflow:hidden}body[data-r=mom] .sw{display:none}body[data-r=mom] #mom{position:fixed;left:0;top:0;border-radius:0;transform-origin:0 0;box-shadow:none}.pair,#right .three{grid-template-columns:1fr}#doc .scr{padding:16px}.dtop{padding:14px 16px}body:not(.share):not([data-r=mom]) main{padding:12px}}
+.p-curve .warn{width:100%;margin-left:0;margin-right:0}.kpick{text-align:left;min-height:44px}.kpick small,.kpick b{display:block}.kc{margin:0 18px 12px}.who{margin:0;padding:8px 22px 0;font-size:14px;font-weight:700;color:var(--pink-ink)}.krow{display:flex;align-items:center;gap:8px}.kgo{flex:1;display:flex!important;align-items:center;gap:12px;text-align:left}.kface{flex:none;width:44px;height:44px;border-radius:50%;overflow:hidden;background:#ffe9b0;display:block}.kface img,.kface svg{width:100%;height:100%;object-fit:cover;display:block}.wl{margin:0;padding-left:18px;display:grid;gap:8px}.gcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:10px}.gcs figure{margin:0}.gch{display:block;width:100%;height:auto;margin:8px 0}.gch text{font-size:11px;fill:#5f6b72}.gch .p{fill:#7a8389}.gch .g{stroke:#eee9e7;fill:none}.gch .c{fill:none;stroke:#9fc3d3;stroke-width:1}.gch .c.o{stroke:#6fa3b8;stroke-dasharray:4 3}.gch .c.m{stroke:#2c6f93;stroke-width:2}.gch .k{fill:none;stroke:var(--pink-ink);stroke-width:2}.gch circle{fill:var(--pink-ink);stroke:#fff;stroke-width:1.5}.gch circle.b{fill:#fff;stroke:var(--pink-ink);stroke-width:2}
+.cute .screen{scrollbar-width:none}.cute .screen::-webkit-scrollbar{display:none}
+@media (max-height:800px){.cute .screen .rows>div{padding-top:8px;padding-bottom:8px;min-height:0}.cute .screen .fine{margin:6px 0 0}}
 </style></head><body data-r="mom">
+<script src="intro.js"></script>
 <main id="main"><div class="sw" id="sw"></div>
 <section class="phone" id="mom" aria-label="보호자 휴대폰 화면"><div id="view" style="display:contents"></div><input type="file" accept="image/*" id="file" hidden><div class="sheet" id="sheet" hidden><div class="panel" role="dialog" aria-modal="true"><div class="wheels" id="wheels"></div><div class="acts"><button id="cancel" aria-label="닫기">✕</button><button class="ok" id="ok" aria-label="확인">✓</button></div></div></div></section>
-<div id="right"><form id="cf"><label for="code">의사용 코드 8자리</label><p class="m only">보호자 화면의 QR코드 아래에 있는 코드를 입력하면 의사 화면이 열립니다.</p><p id="cm" role="status"></p><div class="row"><input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="예: K7MQ-4XWP"><button class="bt p">의사 화면 열기</button></div></form><section id="doc" aria-label="의사 진료 화면"></section></div></main>
+<div id="right"><section id="doc" aria-label="의사 진료 화면"></section></div></main>
 <footer><div class="in"><details id="lim" open><summary>위험 신호 규칙과 이 시제품의 한계</summary><div class="st">
 <div class="row" id="ops"></div>
-<label for="host">로그인 없는 시연용 주소 (선택)<input id="host" type="url" placeholder="https://"></label><p class="m" id="hm" role="status">이 주소가 있으면 QR코드가 로그인 없이 누구에게나 의사 화면을 엽니다. 가상 데이터로만 쓰세요. 비우면 원래 방식으로 돌아갑니다.</p>
 <div class="st" id="appqr"></div>
 <table><tbody id="rules"></tbody></table>
-<p class="m">체크 문항은 이 시제품을 위해 새로 쓴 임시 문항입니다. K-DST 문항이 아니며, 전문가 검수와 번역 타당성 확인을 거치지 않았습니다. 개월 수 배치는 CDC 이정표를 참고했습니다. 레드플래그는 규칙과 AI가 함께 찾으므로 놓치거나 잘못 표시할 수 있습니다. 전화번호는 2026년 12월 29일에 확인했고, 구별 번호는 대전과 인천만 있습니다. 화면의 베트남어, 중국어, 영어, 일본어도 원어민 검수 전입니다. 병원 이름의 번역은 공식 외국어 이름과 다를 수 있어 한국어 이름을 함께 보여줍니다.</p>
-<p class="m">아이와 기록은 모두 지어낸 예시입니다. 입력한 내용은 이 브라우저에 저장되고 실제 병원으로 전송되지 않습니다. 소아청소년과 지도 버튼을 누르면 적은 주소가 동과 호수를 뺀 채 카카오맵 검색어로 전달됩니다. QR코드를 만들면 암호화한 사본이 이 페이지의 저장소에 올라가며, 열쇠는 QR코드와 그 아래 코드에만 있습니다. 2시간이 지나면 화면이 닫힙니다. 사본은 그때 이 페이지가 열려 있으면 바로, 아니면 다음에 누군가 열 때 지워집니다. 기록을 저장하거나 ‘한국어로 옮기기’를 누르면 기록이, 통역을 쓰면 대화가 Claude에게 전달되므로 실제 아이의 정보는 넣지 마세요.</p>
-<p class="m">근거: <a href="https://www.nice.org.uk/guidance/cg128/chapter/recommendations">NICE CG128</a>, <a href="https://www.cdc.gov/act-early/milestones/2-years.html">CDC 2세 발달 이정표</a>, <a href="https://cdc.gov/act-early/digital-online-checklist/18-months.html">CDC 18개월 체크리스트</a>. 대전 정밀검사 병원: <a href="https://seogu.go.kr/health/sub03_03_02.do">서구 보건소</a>. 대전 가족센터: <a href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=2269">대전시</a>. 대전 보건소: <a href="https://www.donggu.go.kr/dg/kor/contents/209">동구</a>, <a href="https://djjunggu.go.kr/health/sub04_07_08.do">중구</a>, <a href="https://www.yuseong.go.kr/health/sub03_03_02.do">유성구</a>, <a href="https://www.daedeok.go.kr/chc/goContents.do?link=%2Fchc%2Fchc02%2FCHC020401&amp;menuId=CHC020401">대덕구</a>. 다른 지역 병원: <a href="https://www.mohw.go.kr/menu.es?mid=a10710060500">보건복지부 발달장애인 거점병원</a>. 인천 센터: <a href="https://www.incheon.go.kr/welfare/WE020509">인천시 가족센터</a>, <a href="https://www.mogef.go.kr/sp/fam/sp_fam_f003.do">가족센터 대표번호</a>. 통역: <a href="https://www.mogef.go.kr/sp/fam/sp_fam_f011.do">다누리콜센터</a>.</p>
+<p class="m">체크 문항은 이 시제품을 위해 새로 쓴 문항이며 K-DST 문항이 아닙니다. K-DST 검사지는 승인 없이 바꿔 쓸 수 없어 옮기거나 번역하지 않았습니다. 월령 구간 20개, 발달 영역 6개(자조는 18개월부터), 교정 연령(37주 미만, 24개월까지), 위험 신호의 주제와 월령은 K-DST 사용지침서를 따랐습니다. 문항을 처음 묻는 개월 수는 CDC 이정표를 따랐고 한국 아이로 표준화하지 않았습니다. 점수나 판정이 없으므로 영유아 건강검진을 대신하지 못합니다. 전문가 검수와 번역 타당성 확인을 거치지 않았습니다. 레드플래그는 규칙과 AI가 함께 찾으므로 놓치거나 잘못 표시할 수 있습니다. 전화번호는 2026년 12월 29일에 확인했고, 구별 번호는 대전과 인천만 있습니다. 화면의 베트남어, 중국어, 영어, 일본어, 필리핀어, 태국어도 원어민 검수 전입니다. 병원 이름의 번역은 공식 외국어 이름과 다를 수 있어 한국어 이름을 함께 보여줍니다.</p>
+<p class="m"><b>이 앱은 진단하지 않고, 보호자가 관찰한 것을 의사에게 전달만 합니다. 보호자 동의를 받고, AI 사용을 알립니다.</b> 의사가 앱으로 결정이나 답을 보내는 기능은 없습니다.</p>
+<p class="m">아이와 기록은 모두 지어낸 예시입니다. 기록을 저장하거나 번역하면 글이 외부 AI 서비스로 보내집니다. 병원 전산으로는 전송되지 않습니다. 소아청소년과 지도 버튼을 누르면 적은 주소가 동과 호수를 뺀 채 카카오맵 검색어로 전달됩니다. QR코드를 만들면 이 휴대폰에서 암호화한 사본이 서버에 올라가며, 푸는 열쇠는 QR코드에만 있어 서버는 내용을 읽을 수 없습니다. 사본은 2시간이 지나거나 보호자가 ‘지금 없애기’를 누르면 서버에서 지워지고, QR코드를 다시 찍어도 열리지 않습니다. 의사가 이미 화면을 캡처했다면 그 그림까지 지울 수는 없습니다. AI는 보호자의 글을 발달 영역이나 범주로 나누지 않습니다. 글을 옮기고, 병원에서 확인할 위험 신호가 적혀 있는지만 찾아 알립니다. 기록을 저장하거나 ‘한국어로 옮기기’를 누르면 기록이, 통역을 쓰면 대화가 Vercel의 서버를 거쳐 미국 Anthropic의 AI(Claude)로 전달되므로 실제 아이의 정보는 넣지 마세요.</p>
+<p class="m">근거: <a href="https://kdca.go.kr/bbs/kdca/55/259125/download.do">K-DST 개정판 사용지침서 (질병관리본부, 2017)</a>, <a href="https://www.cdc.gov/act-early/media/pdfs/2025/10/cdc-milestone-checklists-ltsae-korean.pdf">CDC 월령별 이정표 (한국어)</a>, <a href="https://www.nice.org.uk/guidance/cg128/chapter/recommendations">NICE CG128</a>, <a href="https://www.cdc.gov/act-early/milestones/2-years.html">CDC 2세 발달 이정표</a>, <a href="https://cdc.gov/act-early/digital-online-checklist/18-months.html">CDC 18개월 체크리스트</a>. 대전 정밀검사 병원: <a href="https://seogu.go.kr/health/sub03_03_02.do">서구 보건소</a>. 대전 가족센터: <a href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=2269">대전시</a>. 대전 보건소: <a href="https://www.donggu.go.kr/dg/kor/contents/209">동구</a>, <a href="https://djjunggu.go.kr/health/sub04_07_08.do">중구</a>, <a href="https://www.yuseong.go.kr/health/sub03_03_02.do">유성구</a>, <a href="https://www.daedeok.go.kr/chc/goContents.do?link=%2Fchc%2Fchc02%2FCHC020401&amp;menuId=CHC020401">대덕구</a>. 다른 지역 병원: <a href="https://www.mohw.go.kr/menu.es?mid=a10710060500">보건복지부 발달장애인 거점병원</a>. 인천 센터: <a href="https://www.incheon.go.kr/welfare/WE020509">인천시 가족센터</a>, <a href="https://www.mogef.go.kr/sp/fam/sp_fam_f003.do">가족센터 대표번호</a>. 통역: <a href="https://www.mogef.go.kr/sp/fam/sp_fam_f011.do">다누리콜센터</a>.</p>
 </div></details></div></footer>
-<script src="intro.js?v=5"></script><script src="qrcode.js"></script>
+<script src="qrcode.js"></script>
 <script src="text.js"></script>
-<script src="prompts.js"></script>
-<script src="first.js?v=12"></script>
+<script src="fil-th.js"></script>
+<script src="growth.js"></script>
+<script src="first.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),e=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const DOCS=[['Giấy tờ tùy thân của bố hoặc mẹ','父亲或母亲的身份证','부모 신분증'],['Sổ đăng ký cư trú','居民登记誊本','주민등록등본'],['Kết quả khám sức khỏe trẻ em có ghi “심화평가 권고”','写有“심화평가 권고”的婴幼儿体检结果','영유아 건강검진 결과통보서 (심화평가 권고 포함)'],['Kết quả đánh giá phát triển','发育精密检查结果','발달 정밀검사 결과 통보서'],['Hóa đơn và bảng kê chi tiết viện phí','医疗费收据和明细','진료비 영수증과 상세내역서'],['Bản sao sổ ngân hàng của bố hoặc mẹ','父亲或母亲的存折复印件','부모 통장 사본']];
-const LG=['vi','zh','ko','en','ja'],LN=['Tiếng Việt','中文','한국어','English','日本語'],LOC=['vi-VN','zh-CN','ko-KR','en-US','ja-JP'];
-const LK=['베트남어','중국어','한국어','영어','일본어'],REL=['엄마','아빠','할머니','할아버지','기타 보호자'];
+// 순서 번호가 저장된 기록에 들어가므로 새 언어는 맨 뒤에만 더한다
+const LG=['vi','zh','ko','en','ja','fil','th'],LN=['Tiếng Việt','中文','한국어','English','日本語','Filipino','ภาษาไทย'],LOC=['vi-VN','zh-CN','ko-KR','en-US','ja-JP','fil-PH','th-TH'];
+const LK=['베트남어','중국어','한국어','영어','일본어','필리핀어','태국어'],REL=['엄마','아빠','할머니','할아버지','기타 보호자'];
 const DAY=864e5;
 // [베트남어, 중국어, 한국어]
 const T={
@@ -268,18 +274,18 @@ uns:['Câu này có thể hiểu nhiều nghĩa. Bác sĩ sẽ hỏi lại.','�
 cons:['Tôi đồng ý chỉ cho bác sĩ khám cho con xem nội dung này.','我同意只让给孩子看病的医生查看。','아이를 진료하는 의사에게만 보여주는 데 동의해요.'],
 go:['Gửi cho bác sĩ','发送给医生','의사에게 전하기'],sent:['Đã gửi','已发送','전했어요'],chg:['Có thay đổi sau khi gửi','发送后有新的改动','보낸 뒤 바뀐 내용이 있어요'],
 notdx:['Đây không phải là chẩn đoán. Bác sĩ sẽ khám rồi mới quyết định.','这不是诊断。医生检查后才会判断。','진단이 아니에요. 의사가 진찰하고 판단해요.'],
-wait:['Bác sĩ chưa trả lời','医生还没有回复','아직 의사의 답이 없어요'],waitp:['Khi bác sĩ quyết định, mẹ sẽ thấy lời giải thích ở đây.','医生决定后，说明会显示在这里。','의사가 정하면 여기에서 설명해 드릴게요.'],
-note:['Lời nhắn của bác sĩ','医生的留言','의사의 말'],fam:['Cho gia đình xem bằng tiếng Hàn','用韩语给家人看','가족에게 한국어로 보여주기'],
-say:['Đưa câu này cho nhân viên bệnh viện','把这句话给医院工作人员看','병원 접수처에 이 문장을 보여 주세요'],copy:['Sao chép','复制','복사'],copied:['Đã chép','已复制','복사했어요'],
+
+
+
 cost:['Hỗ trợ chi phí','费用补助','검사비 지원'],
 costy:['Tối đa 200.000 won; hộ nhận trợ cấp cơ bản hoặc cận nghèo tối đa 400.000 won. Làm xét nghiệm trong vòng 1 năm kể từ ngày khám sức khỏe trẻ, rồi nộp đơn cho trung tâm y tế công (보건소) trước cuối tháng 6 năm sau. Hãy hỏi trước về giấy tờ.','最多20万韩元；基本生活保障户或次贫困户最多40万韩元。请在婴幼儿体检后1年内做检查，并在检查次年6月底前向保健所（보건소）申请。请先询问所需材料。','최대 20만 원, 기초생활수급자와 차상위계층은 최대 40만 원이에요. 영유아 건강검진을 받은 날부터 1년 안에 검사를 받고, 다음 해 6월 말까지 보건소에 신청해요. 필요한 서류는 보건소에 먼저 물어보세요.'],
 costn:['Hỗ trợ này dành cho trẻ được ghi “심화평가 권고” trong khám sức khỏe trẻ em. Hãy hỏi bác sĩ có thể khám theo chương trình đó không.','这项补助只适用于婴幼儿健康体检结果为“심화평가 권고”的孩子。请问医生能否接受该体检。','이 지원은 영유아 건강검진에서 ‘심화평가 권고’를 받은 아이가 대상이에요. 검진으로 받을 수 있는지 의사에게 물어보세요.'],
 call:['Phiên dịch qua điện thoại 24 giờ: Danuri 1577-1366','24小时电话翻译：Danuri 1577-1366','24시간 전화 통역: 다누리콜센터 1577-1366'],
-s0:['Đã được đề nghị đánh giá','医生建议进一步评估','심화평가를 권고받았어요'],s1:['Đã đặt lịch','已预约','예약했어요'],s2:['Đã đi đánh giá','已完成评估','평가를 받았어요'],
+
 hard:['Điều gì làm mẹ khó đi?','有什么困难吗？','가기 어려운 이유가 있나요?'],
-again:['Đi khám lại sau','请在以下时间后复诊：','다시 만날 때:'],wk_:['tuần','周','주 뒤'],
-early:['Nếu con mất đi lời nói hoặc việc đã từng làm được, hãy đi khám ngay, đừng chờ đến hẹn.','如果孩子不再会以前会说的话或会做的事，请不要等到预约日，马上就诊。','하던 말이나 행동을 잃으면 예약일을 기다리지 말고 바로 진료를 받으세요.'],
-mean:['Trong lúc chờ, mẹ cứ nói chuyện với con bằng tiếng của mẹ và ghi lại điều mẹ thấy.','等待期间，请继续用您的母语和孩子说话，并记录您看到的变化。','기다리는 동안 어머니 나라 말로 계속 이야기해 주고, 본 것을 기록해 주세요.'],
+
+
+
 
 qrb:['Tạo mã QR cho bác sĩ','生成给医生的二维码','의사용 QR코드 만들기'],qrh:['Đưa mã này cho bác sĩ quét','请让医生扫描这个二维码','의사에게 이 QR코드를 보여 주세요'],qrp:['Bác sĩ xem được trên thiết bị của mình. Sau 2 giờ màn hình sẽ biến mất.','医生可以在自己的设备上查看。2小时后页面会消失。','의사가 자기 기기에서 볼 수 있어요. 2시간이 지나면 화면이 사라져요.'],qrc:['Nếu ứng dụng Claude mở ra, bác sĩ mở “모아토닥” rồi nhập mã này:','如果打开的是Claude应用，请医生打开“모아토닥”并输入此代码：','Claude 앱이 열리면 모아토닥을 열고 이 코드를 입력하세요:'],qrx:['Hủy ngay','立即取消','지금 없애기'],qrl:['Còn lại','剩余时间','남은 시간'],qrf:['Chưa tạo được mã QR. Mẹ hãy đưa điện thoại này cho bác sĩ xem.','无法生成二维码。请把这部手机给医生看。','QR코드를 만들지 못했어요. 이 휴대폰을 의사에게 직접 보여 주세요.'],
 vd:['Dữ liệu giả để trình diễn, không phải trẻ thật','演示用虚拟数据，不是真实的孩子','가상 데이터입니다. 실제 아이가 아닙니다.'],
@@ -289,7 +295,7 @@ x_no:['Chưa từng khám','没有做过体检','검진을 받은 적 없음'],x
 none:['Chưa ghi','没有记录','기록 없음'],nonep:['“Chưa ghi” không có nghĩa là con không làm được.','“没有记录”不代表孩子不会。','‘기록 없음’은 못 한다는 뜻이 아니에요.'],
 pace:['Mỗi trẻ phát triển với tốc độ riêng. Mẹ có thể xem lại các mốc tháng trước.','每个孩子的速度不同。也可以回看之前月龄的内容。','아이마다 속도가 달라요. 지난 개월 수도 눌러서 볼 수 있어요.'],
 ban:['Có điều nên hỏi bác sĩ sớm','有些变化建议尽早问医生','의사에게 먼저 물어보면 좋은 변화가 있어요'],
-see:['Xem mẹ có thể làm gì','看看可以怎么做','할 수 있는 일 보기'],
+
 alp:['Dấu hiệu này không có nghĩa là con bị bệnh nặng hay khuyết tật. Cũng có trẻ bắt kịp sau đó. Khám sớm sẽ giúp biết con cần gì.','这不代表孩子有严重疾病或残疾，也有孩子后来会赶上来。早点检查，就能早点知道孩子需要什么。','이 신호가 큰 병이나 장애를 뜻하는 것은 아니에요. 나중에 따라잡는 아이도 있어요. 일찍 확인하면 아이에게 필요한 것을 빨리 알 수 있어요.'],
 soon:['Con không còn làm được việc từng làm. Mẹ hãy đặt lịch khám sớm, đừng chờ đến kỳ khám định kỳ.','孩子不再会以前会的事。请尽快预约就诊，不要等到定期体检。','하던 것을 하지 않게 됐다면 정기 검진을 기다리지 말고 가까운 날로 진료를 예약하세요.'],
 cani:['Con đang làm tốt','孩子做得好的地方','아이가 잘하고 있는 것'],
@@ -298,7 +304,7 @@ o_find:['Tìm số bệnh viện và trung tâm gần nhà','查找附近医院�
 o_send:['Chuẩn bị ghi chép cho bác sĩ xem','准备给医生看的记录','의사에게 보여줄 기록 준비하기'],
 o_talk:['Dùng phiên dịch khi đi khám','就诊时使用翻译','진료 때 통역 쓰기'],
 o_cost:['Xem hỗ trợ chi phí xét nghiệm','了解检查费用补助','검사비 지원 알아보기'],
-back:['Quay lại','返回','돌아가기'],decb:['Xem quyết định của bác sĩ','查看医生的决定','의사의 결정 보기'],
+back:['Quay lại','返回','돌아가기'],
 reg:['Nơi mẹ sống','居住地区','사는 지역'],gu:['Quận, huyện','区、郡','구, 군'],pick:['Hãy chọn','请选择','고르세요'],
 hos:['Bệnh viện','医院','병원'],hosp:['Đây là bệnh viện chuyên về phát triển do nhà nước chỉ định. Hãy gọi trước để hỏi có nhận trẻ nhỏ đánh giá phát triển không, chi phí và thời gian chờ.','这些是政府指定的发育障碍重点医院。请先打电话询问能否做婴幼儿发育评估、费用和等候时间。','정부가 지정한 발달장애인 거점병원이에요. 영유아 발달 정밀검사가 되는지, 비용과 대기 기간을 전화로 먼저 물어보세요.'],
 hosd:['Đây là các cơ sở đánh giá phát triển cho trẻ nhỏ tại Daejeon do trung tâm y tế công giới thiệu. Hãy gọi trước để hỏi độ tuổi nhận khám, chi phí và thời gian chờ.','这些是大田保健所介绍的婴幼儿发育精密检查机构。请先打电话询问接诊年龄、费用和等候时间。','보건소가 안내하는 대전의 영유아 발달 정밀검사 의료기관이에요. 볼 수 있는 나이, 비용, 대기 기간을 전화로 먼저 물어보세요.'],
@@ -317,7 +323,7 @@ ck:['Lịch khám sức khỏe trẻ em miễn phí','免费婴幼儿体检时�
 };
 for(const k in X.T)T[k].push(...X.T[k]);Object.assign(T,N);DOCS.forEach((d,i)=>d.push(...X.DOCS[i]));
 // 엄마가 아닌 보호자에게는 부르는 말을 바꾼다
-const VR=['','bố','bà','ông','bạn'],up=w=>w[0].toUpperCase()+w.slice(1),ad=v=>{const r=s.child.rel;if(!(r>0)||!v)return v;const l=L();return l===0?v.replace(/Mẹ/g,up(VR[r])).replace(/mẹ/g,VR[r]):l===1?v.replace(/妈妈的语言/g,'您的语言'):l===2?v.replace(/어머니 나라 말|엄마 나라 말/g,'보호자 나라 말').replace(/어머니/g,'보호자'):v};
+const VR=['','bố','bà','ông','bạn'],up=w=>w[0].toUpperCase()+w.slice(1),ad=v=>{const r=s.child.rel;if(!(r>0)||!v)return v;const l=L();return l===0?v.replace(/Mẹ/g,up(VR[r])).replace(/mẹ/g,VR[r]):l===1?v.replace(/妈妈的语言/g,'您的语言'):l===2?v.replace(/어머니 나라 말|엄마 나라 말/g,'보호자 나라 말').replace(/어머니/g,'보호자'):l===6?v.replace(/(?<!แม่)ลูก(?!บอล|ปัด)/g,r<4?r>1?'หลาน':'ลูก':'เด็ก'):v};
 const L=()=>s.lang,t=k=>ad(T[k][L()]);
 const D={
 gross:[['Vận động','大动作','대근육'],'<circle cx="19" cy="7" r="4"/><path d="M18 12l-3 9 6 5 1 7M15 21l-4 5-6 1M17 14l-7 3-2 4M18 14l5 5 6-1"/>'],
@@ -356,7 +362,7 @@ const Q=[
 ["hand", "fine", "Một tay giữ, tay kia làm việc khác", "一只手拿着，另一只手做别的", "한 손으로 잡고 다른 손 쓰기", 24],
 ["toys", "cog", "Chơi nhiều đồ chơi cùng lúc", "同时玩几种玩具", "장난감 여러 개를 함께 가지고 놀기", 24],
 ["two", "lang", "Ghép hai từ, như “mẹ bế”", "把两个词连起来说，如“妈妈抱”", "“엄마 안아”처럼 두 낱말 이어 말하기", 24],
-["face", "soc", "Nhìn mặt mẹ khi gặp điều mới lạ", "遇到新情况时看妈妈的表情", "낯선 상황에서 엄마 얼굴 살피기", 24],
+["face", "soc", "Nhìn mặt mẹ khi gặp điều mới lạ", "遇到新情况时看妈妈的表情", "낯선 상황에서 보호자 얼굴 살피기", 24],
 ["spoon", "self", "Tự ăn bằng thìa", "自己用勺子吃饭", "숟가락으로 혼자 먹기", 24],
 ["jump", "gross", "Nhún nhảy bằng hai chân", "双脚一起跳", "두 발로 깡충 뛰기", 30],
 ["page", "fine", "Lật từng trang sách", "一页一页翻书", "책장을 한 장씩 넘기기", 30],
@@ -380,19 +386,58 @@ const Q=[
 ["ten", "cog", "Đếm đến 10", "数到10", "열까지 세기", 60],
 ["story", "lang", "Kể chuyện có ít nhất hai sự việc", "讲包含至少两件事的故事", "두 가지 이상 일어난 일을 이야기로 말하기", 60],
 ["rule", "soc", "Theo luật và chờ đến lượt khi chơi", "玩游戏时守规则、会轮流", "놀이에서 규칙과 차례 지키기", 60],
-["btn2", "self", "Tự cài vài cúc áo", "自己扣上几颗扣子", "단추 몇 개 끼우기", 60]];
-const qt=q=>L()<3?q[2+L()]:X.Q[q[0]][L()-3];
-const MB=[6,9,12,18,24,30,36,48,60];
-const band=a=>MB.filter(m=>m<=a).pop()||6;
+["btn2", "self", "Tự cài vài cúc áo", "自己扣上几颗扣子", "단추 몇 개 끼우기", 60],
+["head", "gross", "Giữ đầu vững khi được bế", "抱着时头能稳稳竖起", "안아 주면 고개를 가누기", 4],
+["hold", "fine", "Nắm đồ chơi khi được đặt vào tay", "把玩具放到手里会握住", "손에 쥐여 준 장난감 잡고 있기", 4],
+["look", "cog", "Chăm chú nhìn bàn tay của mình", "好奇地看自己的手", "자기 손을 관심 있게 바라보기", 4],
+["coo", "lang", "Phát ra tiếng khi có người nói chuyện với con", "有人跟孩子说话时会发出声音回应", "말을 걸면 소리 내어 반응하기", 4],
+["smile", "soc", "Tự mỉm cười để được chú ý", "主动微笑来引起注意", "먼저 웃어서 관심 끌기", 4],
+["steps", "gross", "Tự đi vài bước", "自己走几步", "혼자 몇 걸음 떼기", 15],
+["feed", "fine", "Tự bốc thức ăn bằng ngón tay để ăn", "自己用手指拿东西吃", "손가락으로 음식을 집어 먹기", 15],
+["stack", "cog", "Xếp chồng hai đồ vật nhỏ", "把两个小东西叠起来", "작은 물건 두 개 쌓기", 15],
+["ask", "lang", "Chỉ tay để xin thứ con muốn hoặc nhờ giúp", "用手指着要东西或求助", "원하는 것이나 도움이 필요할 때 손으로 가리키기", 15],
+["show", "soc", "Đưa đồ vật con thích cho người khác xem", "把喜欢的东西拿给别人看", "좋아하는 물건을 가져와 보여주기", 15],
+["oneh", "fine", "Con gần như chỉ dùng một tay phải không?", "孩子几乎只用一只手吗？", "거의 한쪽 손만 쓰나요?", 0],
+["tip", "gross", "Khi đứng hoặc đi, con luôn nhón gót phải không? (Chỉ thỉnh thoảng thì chọn “Không phải”)", "站着或走路时，孩子总是踮着脚尖吗？（只是偶尔的话，请选“不是”）", "서거나 걸을 때 늘 까치발을 하나요? (가끔이면 ‘아니요’)", 0],
+["eye", "soc", "Nhìn vào mắt người chăm sóc", "和照顾自己的人对视", "돌봐 주는 사람과 눈 맞추기", 0],
+["attn", "soc", "Chỉ tay, gọi hoặc rủ chơi để người lớn chú ý đến con", "会用手指、叫大人或拉大人一起玩，引起大人注意", "가리키거나 부르거나 놀자고 하며 어른의 관심 끌기", 0],
+["peer", "soc", "Quan tâm đến trẻ cùng tuổi, nhìn hoặc làm theo", "对同龄孩子感兴趣，会看或模仿他们", "또래에게 관심을 보이고 따라 해 보기", 0],
+["role", "soc", "Cùng người khác chơi đóng vai, như mẹ con hoặc bác sĩ", "和别人一起玩角色扮演，比如过家家、当医生", "소꿉놀이나 병원놀이처럼 역할을 나눠 놀기", 0],
+["group", "soc", "Chơi trốn tìm hoặc đuổi bắt cùng nhiều trẻ", "和几个孩子一起玩捉迷藏或追人游戏", "여러 아이와 숨바꼭질이나 잡기 놀이 하기", 0],
+["feel", "soc", "Nhận ra người khác đang vui, buồn hay giận", "能看出别人是高兴、难过还是生气", "다른 사람의 기분을 알아차리기", 0]];
+// 보호자가 엄마가 아니면 문항 속 부르는 말도 바꾼다. 부모를 부르는 말을 묻는 문항은 그대로 둔다
+const qt=q=>{if(L()>2)return ad(X.Q[q[0]][L()-3]);const v=q[2+L()];return ['mama','two','role'].includes(q[0])?v:L()===1&&s.child.rel>0?v.replace(/妈妈/g,'大人'):ad(v)};
+// 네, 아니요로 답하는 문항. ‘네’를 no(확인 필요), ‘아니요’를 yes로 저장한다
+const YN=['oneh','tip'],yn=k=>YN.includes(k),AN=k=>yn(k)?['no','yes','some']:['yes','some','no','lost'],al=(k,a,l)=>T[yn(k)?{no:'yes',yes:'no',some:'dk',lost:'a_lost'}[a]:'a_'+a][l];
+// 문항이 처음 나오는 개월 수 (CDC 이정표)
+const MB=[4,6,9,12,15,18,24,30,36,48,60];
+// 국내 K-DST 검사지 20종의 월령 구간. 이보다 어리면 묻지 않는다
+const KB=[[4,5],[6,7],[8,9],[10,11],[12,13],[14,15],[16,17],[18,19],[20,21],[22,23],[24,26],[27,29],[30,32],[33,35],[36,41],[42,47],[48,53],[54,59],[60,65],[66,71]];
+const kb=a=>KB.filter(b=>b[0]<=a).pop(),kn=b=>b.join('–');
+// 영역마다 구간 시작 월령까지 나온 문항 중 가장 최근 것 하나. 자조는 K-DST처럼 18개월부터 묻는다
+const base=b=>b?Object.keys(D).filter(d=>d!=='self'||b[0]>=18).map(d=>Q.filter(q=>q[1]===d&&q[5]&&q[5]<=b[0]).sort((x,y)=>x[5]-y[5]).pop()).filter(Boolean):[];
+// 놓치면 안 되는 문항을 묻는 월령. 주제와 월령 모두 K-DST 추가질문을 따른다
+const ASK={oneh:[6,13],tip:[8,21],name:[12,71],eye:[12,71],walk:[16,30],attn:[18,71],word:[24,47],two:[36,47],pret:[24,26],peer:[36,71],role:[36,47],group:[48,71],feel:[60,71]};
+const asks=b=>b?Object.keys(ASK).filter(k=>ASK[k][0]<=b[0]&&ASK[k][1]>=b[0]):[];
+const items=b=>{const x=base(b);return [...asks(b).filter(k=>!x.some(q=>q[0]===k)).map(k=>Q.find(q=>q[0]===k)),...x]};
 const qk=k=>Q.find(q=>q[0]===k)[4];
 const W=['기록 없음','0','1–10','11–50','50+'];
 const CK=[[4,6],[9,12],[18,24],[30,36],[42,48],[54,60],[66,71]];
 const RULES=[
-['lost','먼저 확인','하던 말이나 행동을 잃었다고 보호자가 답함 (모든 영역, 모든 나이)','NICE CG128 1.3.1, 1.3.2'],
-['name','먼저 확인','12개월 이상, 이름을 불러도 돌아보는 것을 아직 못 봄','NICE CG128 부록. 12개월 기준은 임시값'],
-['walk','확인 필요','18개월 이상, 혼자 걷는 것을 아직 못 봄','CDC 18개월'],
-['point','확인 필요','18개월 이상, 가리켜 보여주는 것을 아직 못 봄','CDC 18개월'],
-['two','확인 필요','24개월 이상, 두 낱말 잇기를 아직 못 봄 (두 언어 합산)','CDC 2세'],
+['lost','맨 위','하던 말이나 행동을 잃었다고 보호자가 답함 (모든 영역, 모든 나이)','팀이 정한 안전 규칙. K-DST 추가질문에는 없음 (NICE CG128 1.3.1, 1.3.2)'],
+['name','먼저 확인','12개월 이상, 이름을 불러도 돌아보는 것을 아직 못 봄','K-DST 추가질문 주제 (12~71개월)'],
+['eye','먼저 확인','12개월 이상, 눈을 맞추는 것을 아직 못 봄','K-DST 추가질문 주제 (12~71개월)'],
+['oneh','먼저 확인','6~13개월, 거의 한쪽 손만 쓴다고 답함','K-DST 추가질문 주제 (6~13개월)'],
+['tip','먼저 확인','8개월 이상, 서거나 걸을 때 늘 까치발을 한다고 답함','K-DST 추가질문 주제 (8~21개월)'],
+['walk','먼저 확인','16개월 이상, 혼자 걷는 것을 아직 못 봄','K-DST 추가질문 주제 (16~30개월)'],
+['attn','먼저 확인','18개월 이상, 어른의 관심을 끄는 것을 아직 못 봄','K-DST 추가질문 주제 (18~71개월)'],
+['word','먼저 확인','24개월 이상, 뜻이 있는 낱말을 아직 못 들음 (어느 나라 말이든)','K-DST 추가질문 주제 (24~47개월)'],
+['two','먼저 확인','36개월 이상, 두 낱말 잇기를 아직 못 봄 (어느 나라 말이든)','K-DST 추가질문 주제 (36~47개월)'],
+['pret','먼저 확인','24개월 이상, 흉내 놀이를 아직 못 봄','K-DST 추가질문 주제 (24~26개월)'],
+['peer','먼저 확인','36개월 이상, 또래에게 관심을 보이는 것을 아직 못 봄','K-DST 추가질문 주제 (36~71개월)'],
+['role','먼저 확인','36개월 이상, 역할 놀이를 아직 못 봄','K-DST 추가질문 주제 (36~47개월)'],
+['group','먼저 확인','48개월 이상, 여러 아이와 규칙 있는 놀이를 아직 못 봄','K-DST 추가질문 주제 (48~71개월)'],
+['feel','먼저 확인','60개월 이상, 다른 사람의 기분을 알아차리는 것을 아직 못 봄','K-DST 추가질문 주제 (60~71개월)'],
 ['maybe','확인 필요','잃은 것인지 보호자가 모르겠다고 답함','놓침 방지용 임시 규칙'],
 ['ai','같은 순위','AI가 글에서 위 신호를 찾음. 해당 신호와 같은 순위로 알리고 ‘AI가 찾음’으로 표시. 규칙이 찾은 신호를 지우거나 낮추지 못함','팀 결정, 전문가 검수 필요']];
 const FT={lost:['Con không còn làm việc từng làm được','以前会的，现在不会了','전에 하던 것을 지금은 하지 않아요','하던 것을 잃음'],
@@ -400,9 +445,20 @@ name:['Gọi tên mà con không quay lại','叫名字时没有回头','이름�
 two:['Chưa ghép hai từ khi nói','还不会把两个词连起来说','두 낱말을 아직 이어 말하지 않아요','두 낱말을 이어 말하지 않음'],
 walk:['Chưa tự đi','还不会自己走路','아직 혼자 걷지 않아요','혼자 걷지 않음'],
 point:['Chưa chỉ tay cho mẹ xem','还不会用手指给人看','아직 손으로 가리켜 보여주지 않아요','가리켜 보여주지 않음'],
-maybe:['Có thể con không còn làm việc từng làm được','可能不再会以前会的事','전에 하던 것을 잃었을 수 있어요','하던 것을 잃었는지 다시 물어보기']};
-const ftm=c=>L()<3?FT[c][L()]:X.FT[c][L()-3];
-const MIN={name:12,two:24,walk:18,point:18};
+maybe:['Có thể con không còn làm việc từng làm được','可能不再会以前会的事','전에 하던 것을 잃었을 수 있어요','하던 것을 잃었는지 다시 물어보기'],
+eye:['Chưa thấy con nhìn vào mắt người chăm sóc','还没看到孩子和人对视','아직 눈을 맞추지 않아요','눈을 맞추지 않음'],
+oneh:['Con gần như chỉ dùng một tay','孩子几乎只用一只手','거의 한쪽 손만 써요','거의 한쪽 손만 씀'],
+tip:['Con luôn nhón gót khi đứng hoặc đi','站着或走路时总是踮脚尖','서거나 걸을 때 늘 까치발을 해요','서거나 걸을 때 늘 까치발을 함'],
+attn:['Con chưa gọi hoặc rủ người lớn chú ý','孩子还不会主动引起大人注意','아직 어른의 관심을 끌려고 하지 않아요','어른의 관심을 끄는 행동이 없음'],
+word:['Con chưa nói từ có nghĩa','孩子还不会说有意义的词','아직 뜻이 있는 낱말을 말하지 않아요','뜻이 있는 낱말을 말하지 않음'],
+pret:['Con chưa chơi giả vờ','孩子还不玩假装游戏','아직 흉내 놀이를 하지 않아요','흉내 놀이를 하지 않음'],
+peer:['Con chưa quan tâm đến trẻ cùng tuổi','孩子对同龄孩子还不感兴趣','아직 또래에게 관심을 보이지 않아요','또래에게 관심을 보이지 않음'],
+role:['Con chưa chơi đóng vai cùng người khác','孩子还不和别人玩角色扮演','아직 역할을 나눠 놀지 않아요','역할 놀이를 하지 않음'],
+group:['Con chưa chơi trò có luật cùng nhiều trẻ','孩子还不和几个孩子一起玩有规则的游戏','아직 여러 아이와 규칙 있는 놀이를 하지 않아요','여러 아이와 규칙 있는 놀이를 하지 않음'],
+feel:['Con chưa nhận ra cảm xúc của người khác','孩子还看不出别人的心情','아직 다른 사람의 기분을 알아차리지 못해요','다른 사람의 기분을 알아차리지 못함']};
+const ftm=c=>L()<3?(L()===0?ad(FT[c][0]):FT[c][L()]):ad(X.FT[c][L()-3]);
+// 신호로 보는 가장 어린 개월 수. 한쪽 손 쓰기는 자라면서 자연스러워지므로 K-DST 월령까지만 본다
+const MIN=Object.fromEntries(Object.keys(ASK).map(k=>[k,ASK[k][0]])),sigAt=(k,a)=>a>=MIN[k]&&!(k==='oneh'&&a>13);
 // 지역: [베트남어 표기, 중국어, 한국어]
 const RG=[['Seoul','首尔','서울'],['Busan','釜山','부산'],['Daegu','大邱','대구'],['Incheon','仁川','인천'],['Gwangju','光州','광주'],['Daejeon','大田','대전'],['Ulsan','蔚山','울산'],['Sejong','世宗','세종'],['Gyeonggi','京畿','경기'],['Gangwon','江原','강원'],['Chungbuk','忠北','충북'],['Chungnam','忠南','충남'],['Jeonbuk','全北','전북'],['Jeonnam','全南','전남'],['Gyeongbuk','庆北','경북'],['Gyeongnam','庆南','경남'],['Jeju','济州','제주']];
 const HP={서울:[['한양대병원','02-2290-8873'],['서울대병원','02-2072-1549'],['세브란스병원','02-2228-6036']],부산:[['온종합병원','051-607-0012']],인천:[['인하대병원','032-890-1051']],대전:[['건양대병원','042-600-9257']],경기:[['성남시의료원','031-730-4325']],강원:[['강원대병원','033-243-0303'],['원주세브란스병원','033-742-2258']],충북:[['충북대병원','043-269-7878']],전북:[['전북대병원','063-259-3319']],경남:[['양산부산대병원','055-360-3555']],제주:[['제주대병원','064-717-2201']]};
@@ -422,9 +478,9 @@ const NM={
 '대전광역시 가족센터 (유성구 관평동)':['Trung tâm Gia đình thành phố Daejeon (Yuseong-gu)','大田广域市家庭中心（儒城区）'],'부평구 다문화가족지원센터':['Trung tâm Hỗ trợ Gia đình Đa văn hóa Bupyeong-gu','富平区多文化家庭支援中心']};
 const PL={동구:['Dong-gu','东区'],중구:['Jung-gu','中区'],서구:['Seo-gu','西区'],유성구:['Yuseong-gu','儒城区'],대덕구:['Daedeok-gu','大德区'],강화군:['Ganghwa-gun','江华郡'],계양구:['Gyeyang-gu','桂阳区'],검단구:['Geomdan-gu','黔丹区'],남동구:['Namdong-gu','南洞区'],미추홀구:['Michuhol-gu','弥邹忽区'],부평구:['Bupyeong-gu','富平区'],서해구:['Seohae-gu','西海区'],연수구:['Yeonsu-gu','延寿区'],영종구:['Yeongjong-gu','永宗区'],옹진군:['Ongjin-gun','瓮津郡'],제물포구:['Jemulpo-gu','济物浦区'],
 관저동:['Gwanjeo-dong','关雎洞'],둔산동:['Dunsan-dong','屯山洞'],탄방동:['Tanbang-dong','炭坊洞'],대사동:['Daesa-dong','大寺洞'],대흥동:['Daeheung-dong','大兴洞'],원내동:['Wonnae-dong','元内洞'],봉명동:['Bongmyeong-dong','凤鸣洞'],원신흥동:['Wonsinheung-dong','元新兴洞'],송촌동:['Songchon-dong','宋村洞']};
-RG.forEach((r,i)=>r.push(r[0],X.RG[i]));for(const k in PL){PL[k][3]=PL[k][0];PL[k][4]=X.PL[k]}for(const k in NM){NM[k][3]=X.NM[k][0];NM[k][4]=X.NM[k][1]}
+RG.forEach((r,i)=>r.push(r[0],X.RG[i],r[0],X.RGT[i]));for(const k in PL){PL[k][3]=PL[k][0];PL[k][4]=X.PL[k];PL[k][5]=PL[k][6]=PL[k][0]}for(const k in NM){NM[k][3]=X.NM[k][0];NM[k][4]=X.NM[k][1];NM[k][5]=NM[k][6]=X.NM[k][2]}
 const pl=x=>PL[x]?.[L()]||x;
-const nm=n=>{if(NM[n])return NM[n][L()]||n;const [g,k]=n.split(' '),i=L(),p=PL[g]?.[i];if(p){if(k==='가족센터')return ['Trung tâm Gia đình '+p,p+'家庭中心',,p+' Family Center',p+'家族センター'][i];if(k==='보건소')return ['Trung tâm Y tế công '+p,p+'保健所',,p+' Public Health Center',p+'保健所'][i]}return n};
+const nm=n=>{if(NM[n])return NM[n][L()]||n;const [g,k]=n.split(' '),i=L(),p=PL[g]?.[i];if(p){if(k==='가족센터')return ['Trung tâm Gia đình '+p,p+'家庭中心',,p+' Family Center',p+'家族センター',p+' Family Center','ศูนย์ครอบครัว '+p][i];if(k==='보건소')return ['Trung tâm Y tế công '+p,p+'保健所',,p+' Public Health Center',p+'保健所',p+' Public Health Center','ศูนย์สาธารณสุข '+p][i]}return n};
 // 모국어 이름을 크게, 간판과 전화에 쓰는 한국어 이름을 아래에
 const nk=(n,sub='')=>{const x=nm(n),k=x!==n;return `<b ${k?'':'lang="ko"'}>${x}</b>${k?`<br><span class="m" lang="ko">${n}</span>`:''}${sub?`<br><span class="m">${sub}</span>`:''}`};
 const tel=n=>`<a class="tel" href="tel:${n}">${n}</a>`;
@@ -434,10 +490,6 @@ doc:[
 ['Con bắt đầu như vậy từ khi nào?','从什么时候开始这样的？','언제부터 그랬나요?'],['Con đã từng kiểm tra thính lực chưa?','孩子做过听力检查吗？','청력검사를 받은 적이 있나요?'],['Con có bị sốt hoặc đau ở đâu không?','孩子发烧或哪里疼吗？','열이 있거나 아픈 곳이 있나요?'],['Con có đang uống thuốc hoặc bị dị ứng không?','孩子在吃药吗？有过敏吗？','먹는 약이나 알레르기가 있나요?'],['Bây giờ tôi sẽ khám cho con.','现在我来给孩子做检查。','지금부터 아이를 진찰할게요.']]};
 for(const w in X.QP)QP[w].forEach((q,i)=>q.push(...X.QP[w][i]));
 $('rules').innerHTML=RULES.map(r=>`<tr><td class="b">${r[1]}</td><td>${r[2]}<br><span class="m">${r[3]}</span></td></tr>`).join('');
-const DEC={
-watch:['경과 관찰',['Bác sĩ muốn theo dõi thêm','医生希望继续观察','조금 더 지켜보기로 했어요'],['Hiện tại bác sĩ muốn xem con thay đổi thế nào theo thời gian. Mẹ hãy tiếp tục ghi lại, rồi mang đến lần khám sau.','医生想看看孩子随时间的变化。请继续记录，下次就诊时带来。','의사가 아이의 변화를 시간을 두고 보려고 해요. 계속 기록하고 다음 진료 때 보여 주세요.']],
-recheck:['재검사',['Bác sĩ muốn kiểm tra lại','医生希望再检查一次','한 번 더 검사하기로 했어요'],['Kết quả một lần chưa đủ để kết luận. Bác sĩ muốn kiểm tra lại vào ngày khác.','只看一次还不能下结论。医生想改天再检查一次。','한 번의 결과만으로는 알기 어려워요. 의사가 다른 날 다시 검사하려고 해요.']],
-refer:['심화평가 의뢰',['Bác sĩ đề nghị đánh giá chuyên sâu','医生建议做进一步的专业评估','더 자세한 평가를 받기로 했어요'],['Đánh giá chuyên sâu (심화평가) là xem kỹ hơn con cần giúp gì. Đây không phải là chẩn đoán. Điều mẹ phát hiện đã giúp bác sĩ biết cần xem gì.','进一步评估（심화평가）是为了更仔细地了解孩子需要什么帮助。这不是诊断。您的观察帮助医生知道该看哪里。','심화평가는 아이에게 어떤 도움이 필요한지 자세히 보는 검사예요. 진단이 아니에요. 어머니가 발견한 변화 덕분에 의사가 어디를 볼지 알 수 있었어요.']]};
 const B={
 cost:['비용',['Chi phí','费用','비용']],
 time:['시간',['Thời gian','时间','시간'],['Khi đặt lịch, hãy hỏi về giờ khám sớm, muộn hoặc thứ Bảy, và xin gọi khi có người hủy hẹn.','预约时可以问有没有早晚或周六的时间，并请对方在有人取消时联系您。','예약할 때 이른 시간, 늦은 시간, 토요일이 되는지 묻고, 취소 자리가 나면 연락해 달라고 하세요.']],
@@ -445,13 +497,13 @@ talk:['의사소통',['Ngôn ngữ','语言沟通','말이 안 통함'],['Gọi 
 move:['교통, 동행',['Đi lại','交通、陪同','교통, 동행'],['Hỏi trung tâm hỗ trợ gia đình đa văn hóa gần nhà xem có người đi cùng không.','请询问附近的多文化家庭支援中心，是否有人可以陪同。','가까운 다문화가족지원센터에 함께 가 줄 사람이 있는지 물어보세요.']],
 fear:['두려움',['Sợ kết quả','害怕结果','결과가 무서움'],['Mẹ lo là điều dễ hiểu. Đánh giá là để tìm cách giúp con, không phải để tìm lỗi của mẹ.','担心是很自然的。评估是为了找到帮助孩子的方法，不是要责怪您。','걱정되는 게 당연해요. 평가는 아이를 도울 방법을 찾는 일이지, 어머니 잘못을 찾는 일이 아니에요.']],
 fam:['가족의 반대',['Gia đình không đồng ý','家人不同意','가족의 반대'],['Mẹ có thể mở phần giải thích tiếng Hàn ở trên cho gia đình xem.','您可以打开上面的韩语说明给家人看。','위에 있는 한국어 설명을 열어 가족에게 보여 주세요.']]};
-for(const k in X.DEC)for(const i of[0,1])DEC[k][i+1].push(...X.DEC[k][i]);for(const k in X.B)X.B[k].forEach((v,i)=>B[k][i+1].push(...v));
+for(const k in X.B)X.B[k].forEach((v,i)=>B[k][i+1].push(...v));
 const KEY='eommamal-v1';
 const iso=d=>{d=new Date(d);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 function seed(){
  const n=Date.now(),b=new Date();b.setMonth(b.getMonth()-32);b.setDate(b.getDate()-9);
- const r=(id,d,dom,kind,lost,text,brief,ko,unsure='')=>({id,t:n-d*DAY,dom,kind,lost,text,lg:0,brief,ko,back:text,unsure,ok:!unsure,skip:false});
- const x={lang:0,lg:true,on:true,page:'home',nav:[],ag:[true,true],qs:[],qi:0,photo:'',growth:[{d:iso(n-95*DAY),h:90.1,w:12.8},{d:iso(n-6*DAY),h:92,w:13.4,c:48.6}],role:'mom',child:{rel:0,raw:{date:[b.getFullYear(),b.getMonth()+1,b.getDate()],wk:38,bh:49.5,bw:3.1,h:92,w:13.4},nd:'',bh:49.5,bw:3.1,name:'하늘',birth:iso(b),gest:38,ht:'92.0',wt:'13.4',hc:'48.6',wm:2,wk:2,ex:'re',exw:iso(new Date(new Date().getFullYear(),new Date().getMonth()-9,1)).slice(0,7),exd:''},
+ const r=(id,d,dom,kind,lost,text,brief,ko,unsure='')=>({id,t:n-d*DAY,kind,lost,text,lg:0,brief,ko,back:text,unsure,ok:!unsure,skip:false});
+ const x={lang:0,lg:true,on:true,page:'home',nav:[],ag:[true,true,true,true],qs:[],qi:0,photo:'',growth:[{d:iso(n-95*DAY),h:90.1,w:12.8,ly:0},{d:iso(n-6*DAY),h:92,w:13.4,c:48.6,ly:0}],role:'mom',child:{rel:0,sex:'f',raw:{date:[b.getFullYear(),b.getMonth()+1,b.getDate()],wk:38,bh:49.5,bw:3.1,h:92,w:13.4},nd:'',bh:49.5,bw:3.1,name:'하늘',birth:iso(b),gest:38,ht:'92.0',wt:'13.4',hc:'48.6',wm:2,wk:2,ex:'re',exw:iso(new Date(new Date().getFullYear(),new Date().getMonth()-9,1)).slice(0,7),exd:''},
  recs:[
  r('a',2,'self','can','no','Con tự xúc cơm bằng thìa, vẫn còn đổ nhiều.','숟가락으로 혼자 밥을 먹음','아이가 숟가락으로 혼자 밥을 떠먹습니다. 아직 많이 흘립니다.'),
  r('b',5,'soc','wor','no','Dạo này con hơi lì.','요즘 고집스럽거나 반응이 무덤덤함','요즘 아이가 조금 고집스럽습니다. 또는 반응이 무덤덤합니다.','‘lì’는 고집스럽다는 뜻과 무덤덤하다는 뜻이 모두 있음'),
@@ -459,62 +511,118 @@ function seed(){
  r('d',12,'soc','wor','no','Tôi gọi tên con ba, bốn lần mà con không quay lại. Nhưng nghe tiếng mở gói bánh thì con chạy đến ngay.','이름을 불러도 돌아보지 않음, 과자 봉지 소리에는 바로 옴','이름을 서너 번 불러도 돌아보지 않습니다. 하지만 과자 봉지 여는 소리가 나면 바로 달려옵니다.'),
  r('e',20,'lang','wor','yes','Trước đây con hay gọi “mẹ” và nói “bế”. Khoảng hai tháng nay con không nói hai từ đó nữa.','“엄마”, “안아” 두 낱말을 두 달째 말하지 않음','예전에는 “엄마”라고 부르고 “안아”라고 자주 말했습니다. 약 두 달 전부터 이 두 낱말을 하지 않습니다.')],
  chk:{sit:'yes',pass:'yes',babl:'yes',name:'no',pull:'yes',pick:'yes',find:'yes',mama:'lost',walk:'yes',draw:'yes',chore:'yes',word:'lost',point:'some',cup2:'yes',kick:'yes',hand:'yes',two:'no',face:'some',spoon:'yes',jump:'yes',page:'some',near:'some',shoe:'yes'},
- band:0,v:5,aiOff:false,judge:{},chkT:{},hist:[{q:'word',from:'yes',to:'lost',t0:n-78*DAY,t:n-20*DAY},{q:'jump',from:'no',to:'yes',t0:n-52*DAY,t:n-8*DAY}],region:'대전',gu:'',addr:'',cost:false,only:false,dv:'sum',mt:'',dtx:'',talk:[{w:'doc',tri:QP.doc[0]},{w:'mom',src:'Khoảng hai tháng trước, sau khi con bị ốm.',lg:0,out:'두 달 전쯤, 아이가 아프고 난 뒤부터요.',back:'Khoảng hai tháng trước, sau khi con bị ốm.'}],dr:{dom:'lang',kind:'wor',text:'',lost:''},consent:true,sent:null,dirty:false,dec:null,df:{type:'',note:'',weeks:'4',ck:true},prog:{step:0,why:''},tm:{on:0,last:0}};
+ band:0,v:5,kids:[],kid:'k1',aiOff:false,chkT:{},visits:[],hist:[{q:'word',from:'yes',to:'lost',t0:n-78*DAY,t:n-20*DAY},{q:'jump',from:'no',to:'yes',t0:n-52*DAY,t:n-8*DAY}],region:'대전',gu:'',addr:'',cost:false,only:false,dv:'sum',mt:'',dtx:'',talk:[{w:'doc',tri:QP.doc[0]},{w:'mom',src:'Khoảng hai tháng trước, sau khi con bị ốm.',lg:0,out:'두 달 전쯤, 아이가 아프고 난 뒤부터요.',back:'Khoảng hai tháng trước, sau khi con bị ốm.'}],dr:{kind:'wor',text:'',lost:''},consent:true,sent:null,dirty:false,prog:{step:0,why:''},tm:{on:0,last:0}};
  const g=(i,rule,src,ko)=>x.recs.find(r=>r.id===i).signs=[{rule,src,ko}];
  g('d','name','gọi tên con ba, bốn lần mà con không quay lại','이름을 서너 번 불러도 돌아보지 않습니다');g('e','lost','con không nói hai từ đó nữa','이 두 낱말을 하지 않습니다');
  x.sent=snap(x);return x}
 // 처음 시작하는 빈 상태
-function blank(){return {...seed(),lang:2,lg:false,on:false,page:'lang',ag:[false,false],growth:[],child:{rel:-1,raw:{},nd:'',bh:'',bw:'',name:'',birth:'',gest:'',ht:'',wt:'',hc:'',wm:0,wk:0,ex:'',exw:'',exd:''},recs:[],chk:{},hist:[],talk:[],consent:false,sent:null}}
-const snap=x=>JSON.parse(JSON.stringify({t:Date.now(),child:x.child,recs:x.recs.filter(r=>!r.skip),chk:x.chk,hist:x.hist}));
-let s,busy=false,msg='',undo=null,edit='',rec=null,ai=null,tb=false,hit='';
+function blank(){return {...seed(),lang:2,lg:false,on:false,page:'lang',ag:[],growth:[],child:{rel:-1,sex:'',raw:{},nd:'',bh:'',bw:'',name:'',birth:'',gest:'',ht:'',wt:'',hc:'',wm:0,wk:0,ex:'',exw:'',exd:''},recs:[],chk:{},hist:[],visits:[],talk:[],consent:false,sent:null}}
+// 아이마다 따로 저장하는 것. s에는 지금 보는 아이의 것이 들어 있고, 다른 아이의 것은 s.kids에 넣어 둔다
+const KIDK=['kid','child','ag','agt','photo','growth','recs','chk','chkT','hist','visits','sent','dirty','prog','share','talk','mt','dtx','qs','qi','dr','consent','band','gk','gi','gnx','view','vi','old','only','dv','qrd','tm','adding'];
+const newId=()=>'k'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+const parkOf=x=>Object.fromEntries(KIDK.map(k=>[k,x[k]]));
+function wear(k,kids){const o={...s};for(const x of KIDK)delete o[x];s={...o,...k,kids};gf={};undo=null;edit=hit=msg=shNote='';qrErr=false;pop=ask=null;last=''}
+// 필수 동의 네 가지: 개인정보, 건강정보, 법정대리인, 국외 AI
+const agAll=()=>[0,1,2,3].every(i=>s.ag[i]);
+const allKids=()=>[parkOf(s),...s.kids],kname=c=>(c.name||'').trim()?e(c.name):t('kdnone'),kage=c=>c.birth?t('mo').replace('{n}',age(c.birth)):'';
+const snap=x=>JSON.parse(JSON.stringify({t:Date.now(),child:x.child,recs:x.recs.filter(r=>!r.skip).map(({dom,domBy,...r})=>r),chk:x.chk,hist:x.hist,chkT:x.chkT,growth:x.growth,visits:x.visits||[]}));
+let s,busy=false,msg='',undo=null,edit='',rec=null,ai=false,tb=false,hit='';
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-function boot(d,x){const h=!x&&location.hash.match(HASH);if(h){openShare(h);return}const g=!x&&location.hash.match(DEMO);if(g){openDemo(g[1]);return}try{s=d?.recs?d:JSON.parse(localStorage.getItem(KEY))}catch{}if(s?.page&&new URLSearchParams(location.search).has('intro')){s.page='lang';s.lg=false;s.on=false}
+function boot(){const h=location.hash.match(HASH);if(h||/^\/d\/?$/.test(location.pathname)){openShare(h);return}try{s=JSON.parse(localStorage.getItem(KEY))}catch{}
  // 예전 화면에서 직접 남긴 기록은 이어서 쓰고, 예시만 있었다면 처음 화면부터 시작한다
  if(s?.recs&&(s.v||0)<5){const z=seed();if(s.recs.every(r=>/^[a-e]$/.test(r.id)))s=null;else{const c={...z.child,...s.child},[y,m,q]=c.birth.split('-').map(Number);c.raw={date:[y,m,q],wk:+c.gest||undefined};c.bh=c.bw='';s={...z,talk:[],...s,child:c,growth:+c.ht||+c.wt?[{d:iso(Date.now()),...(+c.ht&&{h:+c.ht}),...(+c.wt&&{w:+c.wt}),...(+c.hc&&{c:+c.hc})}]:[],v:5,page:'home',nav:[]}}}
- if(!s?.recs||!P[s.page])s=blank();if(!['mom','doc'].includes(s.role))s.role='mom';draw();const c=!x&&location.hash.match(DECH);if(c)openDec(c[1])}
+ if(!s?.recs||!P[s.page])s=blank();if(new URLSearchParams(location.search).has('intro')){s.page='lang';s.lg=false;s.on=false;s.nav=[]}if(!['mom','doc'].includes(s.role))s.role='mom';s.bin||=[];s.visits||=[];s.kids||=[];s.kid||=newId();for(const k of [s,...s.kids])for(const x of ['dec','judge','df','news'])delete k[x];for(const k of s.kids)if(!k.share?.cancel)k.share=null;if(!s.share?.cancel)s.share=null;draw();flush()}
 const keep=()=>{if(SH)return;try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
 const age=(b,at=Date.now())=>{const [y,m,d]=b.split('-').map(Number),n=new Date(at);return Math.max(0,(n.getFullYear()-y)*12+n.getMonth()+1-m-(n.getDate()<d?1:0))||0};
-const cor=c=>{const a=age(c.birth),g=+c.gest||40;return g<37&&a<24?Math.max(0,Math.floor(a-(40-g)/4.345)):a};
+const cor=c=>{const a=age(c.birth),g=+c.gest||40;if(!(g<37&&a<24))return a;const [y,m,d]=c.birth.split('-').map(Number);return age(iso(new Date(y,m-1,d+(40-g)*7)))};
 const dt=(x,l=2)=>new Intl.DateTimeFormat(LOC[l],{month:'long',day:'numeric'}).format(x);
 // 규칙 기반 위험 신호: AI를 쓰지 않는다
 // 돌려주는 값: {c:규칙, dom, lv:1|2, ev:[{by:'chk'|'mom'|'ai', ko, src, lg, t}]}
 // AI가 글에서 찾은 신호(signs)도 같은 순위의 신호로 올린다. AI는 신호를 더할 수만 있다.
+// 체크한 날. 모르면 undefined
+const chkAt=(d,k)=>d.chkT?.[k]||(d.hist||[]).filter(h=>h.q===k).map(h=>h.t).sort((a,b)=>b-a)[0];
 function flags(d){
- const o=[],a=cor(d.child),LV={lost:1,name:1,maybe:2,two:2,walk:2,point:2};
- const add=(c,dom,v)=>{let f=o.find(x=>x.c===c&&x.dom===dom);if(!f)o.push(f={c,dom,lv:LV[c],ev:[]});f.ev.push(v)};
+ const o=[],a=cor(d.child),LV={maybe:2},ct=k=>chkAt(d,k);
+ // 글은 발달 영역으로 나누지 않는다. ds는 보호자가 체크한 문항의 영역이고 홈 화면에만 쓴다
+ const add=(c,v,dom)=>{let f=o.find(x=>x.c===c);if(!f)o.push(f={c,lv:LV[c]||1,ds:[],ev:[]});f.ev.push(v);if(dom)f.ds.push(dom)};
  const rec=(r,by,g)=>({by,t:r.t,ko:r.err?'':r.brief||g?.ko,src:g?.src||r.text,lg:r.lg,says:by==='ai'&&g.rule==='lost'&&r.lost==='no'});
- for(const r of d.recs)if(r.lost==='yes')add('lost',r.dom,rec(r,'mom',r.signs?.find(g=>g.rule==='lost')));else if(r.lost==='dk'&&!r.signs?.some(g=>g.rule==='lost'))add('maybe',r.dom,rec(r,'mom'));
- for(const q of Q)if(d.chk[q[0]]==='lost')add('lost',q[1],{by:'chk',ko:`${q[4]}: 전에는 했는데 지금은 안 함`});
- for(const k in MIN)if(d.chk[k]==='no'&&a>=MIN[k])add(k,Q.find(q=>q[0]===k)[1],{by:'chk',ko:`${qk(k)}: 아직 못 봄`});
- for(const r of d.recs)for(const g of r.signs||[]){if(g.rule==='lost'){if(r.lost!=='yes')add('lost',r.dom,rec(r,'ai',g))}else if(a>=MIN[g.rule])add(g.rule,Q.find(q=>q[0]===g.rule)[1],rec(r,'ai',g))}
- return o.sort((x,y)=>x.lv-y.lv)}
+ for(const r of d.recs)if(r.lost==='yes')add('lost',rec(r,'mom',r.signs?.find(g=>g.rule==='lost')));else if(r.lost==='dk'&&!r.signs?.some(g=>g.rule==='lost'))add('maybe',rec(r,'mom'));
+ for(const q of Q)if(d.chk[q[0]]==='lost')add('lost',{by:'chk',t:ct(q[0]),ko:`${q[4]}: 전에는 했는데 지금은 안 함`},q[1]);
+ for(const k in MIN)if(d.chk[k]==='no'&&sigAt(k,a))add(k,{by:'chk',t:ct(k),ko:yn(k)?`${qk(k).replace(/ \(.*\)/,'')} 네`:`${qk(k)}: 아직 못 봄`},Q.find(q=>q[0]===k)[1]);
+ for(const r of d.recs)for(const g of r.signs||[]){if(g.rule==='lost'){if(r.lost!=='yes')add('lost',rec(r,'ai',g))}else if(sigAt(g.rule,a))add(g.rule,rec(r,'ai',g))}
+ return o.sort((x,y)=>(y.c==='lost')-(x.c==='lost')||x.lv-y.lv)}
+// 해낸 문항, 나이가 많은 문항부터
+// ---- 병원에 다녀온 날: {d:날짜, t:이 시각부터를 ‘직전 진료 이후’로 본다, dec·note:그날 앱으로 받은 의사의 안내} ----
+const dayT=d=>+new Date(d+'T00:00'),visits=d=>(Array.isArray(d.visits)?d.visits:[]).filter(v=>/^\d{4}-\d\d-\d\d$/.test(v?.d)&&dayT(v.d)&&v.d<=iso(d.t||Date.now())).map(v=>({...v,t:+v.t||dayT(v.d)})).sort((a,b)=>a.d<b.d?1:-1);
+// 의사의 안내를 받은 날이면 그때 보여 준 기록까지를 지난 진료로 본다. 날짜만 알면 빠뜨리지 않도록 그날 기록은 모두 ‘이후’에 넣는다
+// 다녀온 날에 만든 QR이 있으면 그때 보여 준 기록 다음부터 새 기록으로 본다
+function addVisit(d){const q=s.sent;s.visits=s.visits.filter(v=>v.d!==d);s.visits.push({d,t:q?.q&&iso(q.t)===d?q.t:dayT(d)});touch()}
+// QR을 만든 날을 병원에 다녀온 날로 저장할지 묻는다
+const qrw=()=>t('qrw').replace('{c}',x_().tabs[3]);
+const visitAsk=()=>{if(!s.sent?.q)return '';const d=iso(s.sent.t),n=dt(s.sent.t,L());return s.visits.some(v=>v.d===d)?`<p class="box mint b">✓ ${t('viy')} · ${n}</p>`:`<div class="box sky"><p>${t('viq').replace('{d}',n)}</p><button class="bt p" data-a="vask">${t('via')}</button></div>`};
+const visitLi=()=>{const v=visits(s)[0];return li('page:visit','help',t('vih'),v?dt(dayT(v.d),L()):t('vin'))};
+const can=k=>Q.filter(q=>k[q[0]]==='yes'&&!yn(q[0])).sort((x,y)=>(y[5]||MIN[y[0]])-(x[5]||MIN[x[0]]));
 const BY={chk:'보호자 체크',mom:'보호자 답',ai:'AI가 찾음'};
-const live=()=>flags({child:s.child,recs:s.recs,chk:s.chk}),sig=()=>live().map(f=>f.c+f.dom);
+// 새 신호인지는 영역이 아니라 근거로 가린다. AI가 영역만 채웠을 때 경고가 다시 뜨지 않는다
+const live=()=>flags({child:s.child,recs:s.recs,chk:s.chk,chkT:s.chkT,hist:s.hist}),sig=()=>live().flatMap(f=>f.ev.map(v=>f.c+'|'+v.by+'|'+(v.by==='chk'?v.ko:v.t)));
 function hl(x,l){let h=e(x);for(const p of l){const q=e(p);if(q&&h.includes(q))h=h.replace(q,()=>`<mark>${q}</mark>`)}return h}
 // 표시할 구절을 못 찾은 위험 신호 기록은 글 전체를 표시한다
 const marks=(r,k)=>{const x=k==='src'?r.text:r.ko,l=(r.signs||[]).map(g=>g[k]).filter(v=>v&&x.includes(v));return l.length?l:isRed(r)?[x]:[]};
 const isRed=r=>r.lost==='yes'||r.lost==='dk'||(r.signs||[]).length>0;
 const btn=(a,l,on,c='')=>`<button data-a="${a}" class="bt ${c}" ${on===undefined?'':`aria-pressed="${!!on}"`}>${l}</button>`;
-const ban=()=>live().length?`<button class="warn" data-a="signal"><span class="t"><small>${x_().alert[0]}</small><b>${t('ban')}</b><span>${t('see')}</span></span>${chev}</button>`:'';
+const ban=()=>live().length?`<button class="warn" data-a="signal"><span class="t"><small>${x_().alert[0]}</small><b>${t('ban')}</b><span>${t('nd1')}</span></span>${chev}</button>`:'';
 // ---- 보호자 화면: 모아토닥 시안의 화면 순서와 모양 ----
 const x_=()=>H[LG[L()]],tx=()=>DT[LG[L()]],ONB=['rel','consent','baby','body','now'],TABS=['home','log','help','card'];
 const CHECKUPS=[[0,1],[4,6],[9,12],[18,24],[30,36],[42,48],[54,60],[66,71]];
+// 알림이 없다고 안심해 검진을 미루지 않게: 알림이 없을 때 홈 위에 보여준다.
+// 검진 시기는 CHECKUPS (1차는 생후 14~35일, 이후 개월 수). 아이 생일을 모르거나 71개월을 넘으면 시기 줄은 뺀다.
+const CALM={ko:['알림이 없어도 괜찮다는 뜻은 아니에요','이 앱은 진단하지 않아요. 영유아검진은 꼭 받으세요.','지금 검진 기간','다음 검진','생후 14~35일','생후 {a}~{b}개월','병원·도움 보기','이번 검진 받았어요','이번 시기 검진 받음'],
+en:['No alert does not mean all is well','This app does not diagnose. Please get the regular checkup.','Checkup window now','Next checkup','14–35 days old','{a}–{b} months old','See clinics and help','I had this checkup','This checkup is done'],
+vi:['Không có cảnh báo không có nghĩa là mọi thứ đều ổn','Ứng dụng không chẩn đoán. Hãy đưa bé đi khám sức khỏe định kỳ.','Đang trong thời gian khám','Lần khám tới','14–35 ngày tuổi','{a}–{b} tháng tuổi','Xem bệnh viện và hỗ trợ','Bé đã khám đợt này','Đã khám đợt này'],
+zh:['没有提醒不代表一切正常','本应用不做诊断。请按时带孩子体检。','现在是体检期','下次体检','出生14～35天','{a}～{b}个月','查看医院和帮助','这次体检做过了','本期体检已完成'],
+ja:['お知らせがなくても安心とは限りません','このアプリは診断しません。健診は必ず受けてください。','今が健診の時期です','次の健診','生後14〜35日','生後{a}〜{b}か月','病院・相談先を見る','今回の健診は受けました','今回の健診は受診済み'],
+fil:['Walang babala ay hindi nangangahulugang ayos ang lahat','Hindi nagdidiagnose ang app. Ipa-checkup pa rin ang bata sa takdang panahon.','Panahon na ng checkup','Susunod na checkup','14–35 araw','{a}–{b} buwan','Tingnan ang klinika at tulong','Tapos na ang checkup na ito','Tapos na ang checkup ngayon'],
+th:['ไม่มีการแจ้งเตือน ไม่ได้แปลว่าทุกอย่างปกติ','แอปนี้ไม่วินิจฉัยโรค กรุณาพาลูกไปตรวจสุขภาพตามกำหนด','ถึงช่วงตรวจสุขภาพแล้ว','ตรวจครั้งถัดไป','อายุ 14–35 วัน','อายุ {a}–{b} เดือน','ดูโรงพยาบาลและความช่วยเหลือ','ตรวจรอบนี้แล้ว','ตรวจรอบนี้เรียบร้อยแล้ว']};
+const calm=(c,m,ci)=>{const w=CALM[LG[L()]]||CALM.en,range=i=>i===0?w[4]:w[5].replace('{a}',CHECKUPS[i][0]).replace('{b}',CHECKUPS[i][1]);let when='';if(c.birth&&ci>=0){const done=c.ckd===ci,open=m>=CHECKUPS[ci][0],n=done?ci+1:ci;if(done)when+=`<p class="done">✓ ${w[8]}</p>`;if(n<CHECKUPS.length)when+=`<p class="when"><small>${!done&&open?w[2]:w[3]}</small><b>${range(n)}</b></p>`;if(!done&&open)when+=`<button class="sub" data-a="ckdone:${ci}">${w[7]}</button>`}return `<div class="calm"><b>${w[0]}</b><span>${w[1]}</span>${when}<button data-a="root:help">${w[6]}</button></div>`};
+
 const RAW={nodate:['date'],nowk:['wk'],nobirth:['bh','bw'],nonow:['h','w']};
 const chev=`<span class="chev">${svg(I.chev,18)}</span>`;
 const DI={gross:'walk',fine:'hand',cog:'bulb',lang:'chat',soc:'people',self:'cup'};
 const baby=()=>(s.child.name||'').trim()||DW[LG[L()]].baby,mage=()=>t('mo').replace('{n}',age(s.child.birth));
-const hasData=()=>s.recs.length||Object.keys(s.chk).length;
+const hasData=()=>s.recs.length||Object.keys(s.chk).length||growNow().length;
+// ---- 성장곡선과 성장 알림: 계산은 growth.js, AI를 쓰지 않는다 ----
+const gname=(k,l=L())=>k==='h'?H[LG[l]].ht:k==='w'?H[LG[l]].wt:k==='c'?ad(T.hc[l]).replace(/ ?[(（]cm[)）]/,''):ad(T.gvs[l]),GU_={h:'cm',w:'kg',c:'cm',l:'kg',b:'kg/m²'};
+const growNow=()=>GROW.now(s.child,s.growth),growAsk=()=>growNow().filter(a=>!a.g.ok),growOk=()=>growNow().filter(a=>a.g.ok);
+// 알림이 걸린 항목과 값. 같은 항목은 한 번만
+const gval=l=>l.filter((a,i)=>l.findIndex(b=>b.k===a.k)===i).map(a=>`${gname(a.k)} ${a.k==='l'||a.k==='b'?'':a.g[a.k].toFixed(1)+' '+GU_[a.k]}`.trim()),nth=p=>Math.min(99,Math.max(1,Math.round(p)));
+const sexPick=()=>`<div class="two">${['f','m'].map(k=>btn('sex:'+k,t('gs'+k),s.child.sex===k)).join('')}</div>`;
+// 곡선 그림. 24개월(누운 키에서 선 키로)과 36개월(WHO에서 한국 자료로)에서 기준이 바뀌므로 선을 끊어 그린다
+function gchart(c,rows,k,l){
+ const pts=[];const near=rows.some(g=>g[k]!==undefined&&GROW.months(c.birth,g.d)<=12);if(near&&(k==='h'||k==='w')&&+c[k==='h'?'bh':'bw'])pts.push({x:0,v:+c[k==='h'?'bh':'bw'],birth:1});
+ for(const g of rows.slice().sort((a,b)=>a.d<b.d?-1:1)){const r=GROW.read(c,g)?.[k];if(r)pts.push({x:r.x,v:r.v})}
+ if(!pts.some(p=>!p.birth))return '';
+ const W=340,H0=250,lft=34,r=30,top=12,bot=26,xs=pts.map(p=>p.x),len=k==='l',lo=k==='b'?24:len?45:0,hi=len?110:71,sp=len?20:12;
+ let x0=Math.max(lo,Math.min(...xs)-(len?5:2)),x1=Math.min(hi,Math.max(...xs)+(len?5:4));if(x1-x0<sp){x1=Math.min(hi,x0+sp);x0=Math.max(lo,x1-sp)}
+ const X=[];for(let x=x0;x<x1;x+=len?.5:1)X.push(x);X.push(x1);
+ const seg=[];for(const x of X){if(!seg.length||(!len&&((x===24&&k==='h')||x===36)))seg.push([]);seg.at(-1).push(x)}
+ const at=(x,z)=>GROW.xOf(GROW.lms(c.sex,k,x),z),all=[...pts.map(p=>p.v),...X.flatMap(x=>[at(x,GROW.ZL[0]),at(x,GROW.ZL[7])])],m0=Math.min(...all),m1=Math.max(...all),pad=(m1-m0)*.05;
+ const fx=x=>lft+(x-x0)/(x1-x0)*(W-lft-r),fy=v=>top+(m1+pad-v)/(m1-m0+2*pad)*(H0-top-bot),n=v=>v.toFixed(1);
+ const step=[.5,1,2,5,10,20].find(q=>(m1-m0)/q<=6)||20,ys=[];for(let v=Math.ceil(m0/step)*step;v<=m1;v+=step)ys.push(v);
+ const xt=len?10:x1-x0<=14?2:x1-x0<=30?6:12,xl=[];for(let x=Math.ceil(x0/xt)*xt;x<=x1;x+=xt)xl.push(x);
+ return `<svg class="gch" viewBox="0 0 ${W} ${H0}" role="img" aria-label="${e(gname(k,l))}: ${pts.map(p=>`${len?p.x+'cm':T.mo[l].replace('{n}',p.x)} ${n(p.v)}${GU_[k]}`).join(', ')}">${ys.map(v=>`<path class="g" d="M${lft} ${n(fy(v))}H${W-r}"/><text x="${lft-5}" y="${n(fy(v)+4)}" text-anchor="end">${+v.toFixed(1)}</text>`).join('')}${xl.map(x=>`<text x="${n(fx(x))}" y="${H0-9}" text-anchor="middle">${x}</text>`).join('')}<text x="${W-2}" y="${H0-9}" text-anchor="end">${len?'cm':l===2?'개월':''}</text>${GROW.ZL.map((z,i)=>seg.map(q=>`<path class="c ${i===4?'m':i===0||i===7?'o':''}" d="M${q.map(x=>n(fx(x))+' '+n(fy(at(x,z)))).join('L')}"/>`).join('')+([0,2,4,7].includes(i)?`<text class="p" x="${W-r+4}" y="${n(fy(at(x1,z))+(i===0?7:i===2?1:4))}">${GROW.LINES[i]}</text>`:'')).join('')}<path class="k" d="M${pts.map(p=>n(fx(p.x))+' '+n(fy(p.v))).join('L')}"/>${pts.map(p=>`<circle cx="${n(fx(p.x))}" cy="${n(fy(p.v))}" r="4.5" class="${p.birth?'b':''}"/>`).join('')}</svg>`}
+const gban=()=>{const q=growAsk(),o=growOk();return (o.length?`<button class="warn" data-a="page:gal"><span class="t"><small>${t('gct')}</small><b>${t('ga1')}</b><span>${t('ga2')}</span><span>${gval(o).join(' · ')}</span></span>${chev}</button>`:'')+(q.length?`<button class="warn ok" data-a="gask:${s.growth.indexOf(q[0].g)}"><span class="t"><small>${t('gct')}</small><b>${t('grc')}</b><span>${t('grp')}</span></span>${chev}</button>`:'')};
+const why0=b=>b==='sex'?`<div class="box sky"><p>${t('gsp')}</p>${sexPick()}</div>`:b==='birth'?`<div class="box sky"><p>${t('gnb')}</p>${btn('page:baby',t('ek'))}</div>`:`<p class="box b">${t('gpre')}</p>`;
 // 고른 값(raw)에서 실제로 쓰는 값을 만든다. 날짜를 모르면 개월 수로 생일을 어림한다
 function fold(){const c=s.child,r=c.raw;if(r.nodate){if(r.age===undefined)c.birth='';else{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-r.age);c.birth=iso(d)}}else c.birth=r.date?`${r.date[0]}-${String(r.date[1]).padStart(2,'0')}-${String(r.date[2]).padStart(2,'0')}`:'';
  c.nd=r.nodate?1:'';c.gest=r.nowk?'':r.wk??'';c.bh=r.nobirth?'':r.bh??'';c.bw=r.nobirth?'':r.bw??'';touch()}
 const syncG=()=>{const g=s.growth.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0),l=k=>g.filter(v=>v[k]!==undefined).pop()?.[k];for(const [k,f] of [['h','ht'],['w','wt'],['c','hc']]){const v=l(k);s.child[f]=v===undefined?'':v.toFixed(1)}touch()};
-const band6=()=>Q.filter(q=>q[5]===band(cor(s.child)));
+const band6=()=>items(kb(cor(s.child)));
 // 이번 달 질문 + 아직 “해요”가 아닌, 놓치면 안 되는 지난 질문
-const queue=()=>{const a=cor(s.child),b=band6();return [...Object.keys(MIN).filter(k=>a>=MIN[k]&&s.chk[k]!=='yes'&&!b.some(q=>q[0]===k)),...b.map(q=>q[0])]};
+const queue=()=>{const a=cor(s.child),b=band6().map(q=>q[0]);return [...Object.keys(MIN).filter(k=>s.chk[k]==='no'&&sigAt(k,a)&&!b.includes(k)),...b.filter(k=>!(k in MIN)||s.chk[k]!=='yes'||base(kb(a)).some(q=>q[0]===k))]};
 const quote=v=>`<small>${v.t?dt(v.t,L())+' · ':''}${v.src?`<mark>${e(v.src)}</mark>`:t('chk')}</small>`;
 function hero(rise){const l=LG[L()],p=s.page,full=p==='lang',H0=p==='welcome'?300:232,big=full||H0>=300,k=big?1:.62;
  // 홈 전까지의 화면도 첫 화면과 같은 로고를 쓴다
- const tag=window.LOGOS[{ko:'ko',vi:'vi',ja:'ja',zh:'zh'}[l]||'la'].replace('class="logo"',`class="logo" width="${big?252:232}" height="${big?98:90}"`);
+ const tag=LOGOS(l).replace('class="logo"',`class="logo" width="${big?252:232}" height="${big?98:90}"`);
  return `<div class="hero ${full?'full':''} ${rise?'rise':''}" ${full?'':`style="height:${H0}px"`}><svg class="sky" viewBox="0 0 360 240" aria-hidden="true"><circle cx="318" cy="52" r="24" style="fill:#fff4c7;stroke:#fff9e2;stroke-width:8"/>${cloud(10,22,.85)}${cloud(268,108,.7)}${balloon(30,96,'#f7a9a9')+balloon(330,118,'#ffe08a')}</svg><svg class="hills" viewBox="0 0 360 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 56Q90 12 190 58T360 42V120H0Z" style="fill:#d9efe9"/><path d="M0 86Q120 50 230 84T360 76V120H0Z" style="fill:#fff0c2"/></svg><svg class="bear" style="bottom:${full?128:-6}px" width="${120*k}" height="${136*k}" viewBox="-60 -40 120 136" aria-hidden="true">${bear(0,0,1)}</svg>${full?'<p class="langlabel">Language · 언어 · Ngôn ngữ</p>':''}<div class="tagbox" style="top:56px">${tag}${full?`<p>${tx()[0]}</p>`:''}</div></div>`}
 const show=k=>{const v=s.child.raw[k];return v===undefined?'—':k==='date'?v.map((n,i)=>String(n).padStart(i?2:4,'0')).join('. '):k==='wk'||k==='age'?v:v.toFixed(1)};
 const pick=(k,label,unit='')=>{const r=s.child.raw,off=Object.keys(RAW).some(o=>r[o]&&RAW[o].includes(k));return `<button class="field pick" id="p-${k}" data-a="pick:${k}" aria-label="${label}" ${off?'disabled':''}>${show(k)}${unit&&r[k]!==undefined?' '+unit:''}</button>`};
@@ -527,43 +635,52 @@ function area(a){const out=[];for(const w of a.replace(/[(),]/g,' ').split(/\s+/
 const mapq=()=>{const st=(s.addr||'').split(',')[0].replace(/\([^)]*\)/g,' ').replace(/(^|\s)\d+(동|호|층)(?=\s|$)/g,'$1').replace(/\s+/g,' ').trim(),q=/\d/.test(st)?st:area(st);return q?q+' 소아청소년과':''};
 const P={
 lang(){return {body:''}},
+kids(){const l=allKids(),q=ask&&l.find(k=>k.kid===ask),nm=k=>`<b>${kname(k.child)}</b>`;return {body:`<h1>${t('kdh')}</h1><p class="lead">${t('kdp')}</p>${q?`<div class="box red" role="alertdialog"><p class="b">${t('kdq').replaceAll('{n}',kname(q.child))}</p><div class="two">${btn('kask:',t('kdc'))}${btn('kdel:'+q.kid,t('kdy'),undefined,'p')}</div></div>`:''}<div class="rows">${l.map((k,i)=>`<div class="krow"><button class="kgo" data-a="kgo:${k.kid}" ${i?'':'aria-current="true"'}><span class="kface">${k.photo?`<img src="${k.photo}" alt="">`:face}</span><span class="t">${nm(k)}<small>${[kage(k.child),i?'':t('kdn')].filter(Boolean).join(' · ')}</small></span></button><button class="gdel" data-a="kask:${k.kid}" aria-label="${t('kdx').replace('{n}',kname(k.child))}">${t('del')}</button></div>`).join('')}</div>${l.length<6?`<button class="gadd" style="margin-top:14px" data-a="kadd">＋ ${t('kda')}</button>`:`<p class="fine">${t('kdm')}</p>`}<div class="rows" style="margin-top:14px">${li('page:wipe','',t('wph'))}</div>`}},
+wipe(){return {body:`<h1>${t('wph')}</h1><p class="lead">${t('wpp')}</p><div class="box"><ul class="wl"><li>${t('wp1').replace('{n}',allKids().map(k=>kname(k.child)).join(', '))}</li><li>${t('wp2')}</li><li>${t('wp3')}</li></ul></div><label class="cons" style="margin-top:14px"><input type="checkbox" id="wok" data-a="wok" ${wok?'checked':''}><span>${t('wpc')}</span></label>`,cta:[t('wpb'),'wipe',!wok]}},
+wiped(){return {body:`<h1>${t('wdh')}</h1><p class="lead" role="status">${wiping?t('wd1'):s.bin.length?t('wd2'):t('wd0')}</p>`,cta:[t('wdb'),'restart']}},
 rel(){return {body:`<h1>${tx()[13]}</h1><div class="rows">${tx()[14].map((o,i)=>`<button data-a="rel:${i}" aria-pressed="${s.child.rel===i}"><span class="t">${o}</span><span class="mark"></span></button>`).join('')}</div>`,cta:[tx()[16],'next',!(s.child.rel>=0)]}},
-consent(){const c=DC[LG[L()]];return {body:`<h1>${c[0]}</h1><div>${c[1].slice(0,2).map(([a],i)=>`<div class="agree"><label><input type="checkbox" id="c${i}" data-n="${i}" ${s.ag[i]?'checked':''}><span class="mark"></span><span class="t">${a}</span></label><button class="view" data-a="doc:${i}">${DD[LG[L()]].view}</button></div>`).join('')}</div><p class="fine">${c[2]}</p>`,cta:[tx()[16],'next',!(s.ag[0]&&s.ag[1])]}},
-baby(){const T5=tx();return {body:`<h1>${T5[1]}</h1><input class="field" id="c-name" data-c="name" autocomplete="off" maxlength="30" aria-label="${T5[1]}" value="${e(s.child.name)}"><span class="label">${T5[2]}</span>${pick('date',T5[2])}${tog('nodate',T5[6])}${s.child.raw.nodate?`<div><span class="label">${T5[7]}</span>${pick('age',T5[7],T5[8])}</div>`:''}${s.child.birth?'':`<p class="fine">${t('ag')}</p>`}`,cta:[T5[16],'next',!s.child.birth]}},
+consent(){const c=DC[LG[L()]];return {body:`<h1>${c[0]}</h1>${s.on&&!s.adding?`<p class="box sky b">${t('agn')}</p>`:''}<div>${c[1].map(([a],i)=>`<div class="agree"><label><input type="checkbox" id="c${i}" data-n="${i}" ${s.ag[i]?'checked':''}><span class="mark"></span><span class="t">${a}</span></label><button class="view" data-a="doc:${i}">${DD[LG[L()]].view}</button></div>`).join('')}</div><p class="fine">${c[2]}</p>${s.on&&!s.adding?`<button class="link" data-a="page:wipe">${t('wph')}</button>`:''}`,cta:[tx()[16],'next',!agAll()]}},
+baby(){const T5=tx();return {body:`<h1>${T5[1]}</h1><input class="field" id="c-name" data-c="name" autocomplete="off" maxlength="30" aria-label="${T5[1]}" value="${e(s.child.name)}"><span class="label">${t('gsx')}</span>${sexPick()}<p class="fine" style="margin:8px 0 0">${t('gsp')}</p><span class="label">${T5[2]}</span>${pick('date',T5[2])}${tog('nodate',T5[6])}${s.child.raw.nodate?`<div><span class="label">${T5[7]}</span>${pick('age',T5[7],T5[8])}</div>`:''}${s.child.birth?'':`<p class="fine">${t('ag')}</p>`}`,cta:[T5[16],'next',!s.child.birth]}},
 body(){const T5=tx(),h=x_();return {body:`<h1>${T5[9]}</h1><span class="label">${h.wkl}</span>${pick('wk',h.wkl,T5[10])}${tog('nowk',T5[11])}<span class="label">${h.hw}</span><div class="two">${pick('bh','cm','cm')}${pick('bw','kg','kg')}</div>${tog('nobirth',T5[11])}`,cta:[s.on?t('done'):T5[16],'next']}},
-now(){const T5=tx();return {body:`<h1>${T5[12]}</h1><span class="label">${x_().hw}</span><div class="two">${pick('h','cm','cm')}${pick('w','kg','kg')}</div>${tog('nonow',T5[11])}`,cta:[T5[16],'next']}},
+now(){const T5=tx();return {body:`<h1>${T5[12]}</h1><span class="label">${x_().hw}</span><div class="two">${pick('h','cm','cm')}${pick('w','kg','kg')}</div>${s.child.birth&&age(s.child.birth)>=24&&!s.child.raw.nonow?`<span class="label">${t('gly')}</span><div class="two">${[1,0].map(v=>btn('nly:'+v,t('gl'+v),s.child.raw.ly===v)).join('')}</div>`:''}${tog('nonow',T5[11])}`,cta:[T5[16],'next']}},
 welcome(){const w=DW[LG[L()]];return {body:`<h1>${w.hi[s.child.rel||0].replace('{n}',()=>e(baby()))}</h1><div class="rows" style="font-size:15px">${w.intro.map((v,i)=>`<div><span class="ic">${svg(I[['log','help','card'][i]])}</span><span class="t" style="font-size:15px">${v}</span></div>`).join('')}</div><p class="fine" style="text-align:center">${w.note}</p>`,cta:[w.go,'next']}},
-home(){const x=x_(),c=s.child,m=age(c.birth),ci=CHECKUPS.findIndex(([,b])=>m<=b),b=band6(),n=b.filter(q=>s.chk[q[0]]).length,f=live(),qn=queue().length,days=c.birth&&!c.nd?Math.max(0,Math.floor((Date.now()-new Date(c.birth+'T00:00'))/DAY)):null,has=s.growth.length||c.bh||c.bw;
+home(){const x=x_(),c=s.child,m=age(c.birth),ci=CHECKUPS.findIndex(([,b])=>m<=b),b=band6(),n=b.filter(q=>s.chk[q[0]]).length,f=live(),qn=queue().length,yg=!b.length,days=c.birth&&!c.nd?Math.max(0,Math.floor((Date.now()-new Date(c.birth+'T00:00'))/DAY)):null,has=s.growth.length||c.bh||c.bw;
  const u=(v,k)=>v===''||v===undefined?'—':(+v).toFixed(1)+' '+k,stat=(a,b)=>`<div><small>${a}</small><b>${b}</b></div>`,q=(a,i,k)=>`<button data-a="${a}"><span class="ic">${svg(I[i],24)}</span>${x.quick[k]}</button>`;
- const dom=Object.keys(D).map((d,i)=>{const g=f.filter(y=>y.dom===d),v=b.filter(y=>y[1]===d).map(y=>s.chk[y[0]]).filter(Boolean),cl=g.some(y=>y.lv===1)?'alert':g.length||v.some(y=>y!=='yes')?'watch':v.length?'ok':'';return `<div class="dom ${cl}"><span class="ic">${svg(I[DI[d]],20)}</span><span>${x.dom[i]}<small>${cl==='ok'?x.can:cl?x.look:x.none}</small></span></div>`}).join('');
+ const dom=Object.keys(D).map((d,i)=>{const g=f.filter(y=>y.ds.includes(d)),v=b.filter(y=>y[1]===d).map(y=>s.chk[y[0]]).filter(Boolean),cl=g.some(y=>y.lv===1)?'alert':g.length||v.some(y=>y!=='yes')?'watch':v.length?'ok':'';return `<div class="dom ${cl}"><span class="ic">${svg(I[DI[d]],20)}</span><span>${x.dom[i]}<small>${cl==='ok'?x.can:cl?x.look:x.none}</small></span></div>`}).join('');
  const ck=ci<0?'':(ci===0?x.first:x.from.replace('{a}',CHECKUPS[ci][0]).replace('{b}',CHECKUPS[ci][1]))+(m>=CHECKUPS[ci][0]?' · '+x.now:'');
- return {flush:true,tab:0,body:`<div class="home"><div class="top"><span><small>${x.hello}</small><b>${(c.name||'').trim()?e(baby())+' · ':''}${mage()}</b></span><button class="bell" data-a="${f.length?'signal':'root:log'}" aria-label="${f.length?t('ban'):x.tabs[1]}">${svg(I.bell,20)}${f.length?'<i></i>':''}</button></div>
-${f.length?`<button class="warn" data-a="signal"><span class="t"><small>${x.alert[0]}</small><b>${t('ban')}</b><span>${f.slice(0,2).map(y=>ftm(y.c)).join(' · ')}${f.length>2?` +${f.length-2}`:''}</span></span>${chev}</button>`:''}
-${s.dec?`<button class="warn ok" data-a="page:next"><span class="t"><small>${t('dcc')}</small><b>${DEC[s.dec.type][1][L()]}</b></span>${chev}</button>`:''}
-<div class="hcard"><div class="kid"><button class="face" data-a="photo" aria-label="${x.photo}">${s.photo?`<img src="${s.photo}" alt="">`:face}<i class="cam">${svg(I.camera,13)}</i></button><span><b>${x.month}</b><span>${t('msub').replace('{n}',qn).replace('{m}',Math.max(1,Math.round(qn/4)))}</span></span></div>${days===null&&!has?'<div style="height:16px"></div>':`<div class="stats">${stat(x.days,days===null?'—':x.dayn.replace('{n}',days))}${stat(x.ht,u(c.ht,'cm'))}${stat(x.wt,u(c.wt,'kg'))}</div>`}<div class="meta"><span>${t('dn').replace('{a}',n).replace('{n}',b.length)}</span></div><div class="meter"><i style="width:${n/b.length*100}%"></i></div><button class="cta" data-a="q0">${n===b.length?x.again:x.start}</button></div>
+ return {flush:true,tab:0,body:`<div class="home"><div class="top"><button class="kpick" data-a="page:kids" aria-label="${t('kdh')}"><small>${x.hello}</small><b>${(c.name||'').trim()?e(baby())+' · ':''}${mage()} ▾</b></button><button class="bell" data-a="${f.length?'signal':'root:log'}" aria-label="${f.length?t('ban'):x.tabs[1]}">${svg(I.bell,20)}${f.length?'<i></i>':''}</button></div>
+${f.length?`<button class="warn" data-a="signal"><span class="t"><small>${x.alert[0]}</small><b>${t('ban')}</b><span>${f.slice(0,2).map(y=>ftm(y.c)).join(' · ')}${f.length>2?` +${f.length-2}`:''}</span><span>${t('nd1')}</span></span>${chev}</button>`:''}
+${gban()}
+${s.kids.length?`<div class="chips kc">${allKids().map((k,i)=>`<button class="bt" data-a="kgo:${k.kid}" aria-pressed="${!i}">${kname(k.child)}</button>`).join('')}</div>`:''}${f.length||gban()?'':calm(c,m,ci)}
+<div class="hcard"><div class="kid"><button class="face" data-a="photo" aria-label="${x.photo}">${s.photo?`<img src="${s.photo}" alt="">`:face}<i class="cam">${svg(I.camera,13)}</i></button><span><b>${x.month}</b><span>${yg?t('lt4'):t('msub').replace('{n}',qn).replace('{m}',Math.max(1,Math.round(qn/4)))}</span></span></div>${days===null&&!has?'<div style="height:16px"></div>':`<div class="stats">${stat(x.days,days===null?'—':x.dayn.replace('{n}',days))}${stat(x.ht,u(c.ht,'cm'))}${stat(x.wt,u(c.wt,'kg'))}</div>`}${yg?'':`<div class="meta"><span>${t('dn').replace('{a}',n).replace('{n}',b.length)}</span></div><div class="meter"><i style="width:${n/b.length*100}%"></i></div>`}<button class="cta" data-a="q0">${yg?t('add'):n===b.length?x.again:x.start}</button></div>
 <div class="quick">${q('page:worry','chat',0)}${q('root:help','help',1)}${q('root:card','card',2)}<a href="tel:1577-1366" target="_blank" rel="noopener"><span class="ic">${svg(I.phone,24)}</span>${x.quick[3]}<small>1577-1366</small></a></div>
 <div class="sec band"><h3>${x.doms}</h3><div class="doms">${dom}</div><div class="rows">${li('page:chk','',t('all'))}</div></div>
-<div class="sec band"><h3>${t('vis')}</h3><div class="rows">${li('page:talk','chat',t('tkh'),t('tkp'))}${li('page:next','log',s.dec?t('decb'):t('wait'))}</div></div>
+<div class="sec band"><h3>${t('vis')}</h3><div class="rows">${visitLi()}${li('page:talk','chat',t('tkh'),t('tkp'))}</div></div>
 <div class="sec band"><h3>${x.sched}</h3><div class="line" id="line">${CHECKUPS.map(([a,b],i)=>`<div class="step ${i===ci&&m>=a?'on':''}">${i===0?'14–35d':a+'–'+b}</div>`).join('')}</div><p class="fine" style="margin:0 0 14px">${ck}</p>
 <label class="label" for="c-ex">${t('ex')}</label><select class="field" id="c-ex" data-c="ex"><option value="">${t('none')}</option>${['no','ok','re','deep'].map(k=>`<option value="${k}" ${c.ex===k?'selected':''}>${t('x_'+k)}</option>`).join('')}</select>${c.ex&&c.ex!=='no'?`<label class="label" for="c-exw">${t('exw')}</label><input class="field" id="c-exw" data-c="exw" type="month" value="${e(c.exw)}">`:''}${c.ex==='deep'?`<label class="label" for="c-exd">${t('exd')}</label><select class="field" id="c-exd" data-c="exd"><option value="">${t('none')}</option>${['yes','no'].map(k=>`<option value="${k}" ${c.exd===k?'selected':''}>${t(k)}</option>`).join('')}</select>`:''}<div style="height:18px"></div></div>
-<div class="sec band"><h3>${x.grow}</h3>${has?`<table class="grow"><tr><th></th><th>${x.ht}</th><th>${x.wt}</th></tr><tr><td>${x.birth}</td><td>${u(c.bh,'cm')}</td><td>${u(c.bw,'kg')}</td></tr>${s.growth.map((g,i)=>`<tr><td>${g.d.split('-').map(Number).join('. ')} <button class="gdel" data-a="gdel:${i}" aria-label="${x.gdel}">✕</button></td><td>${u(g.h,'cm')}</td><td>${u(g.w,'kg')}</td></tr>`).join('')}</table>`:`<p class="fine" style="margin:0 0 14px">${x.nogrow}</p>`}<button class="gadd" data-a="addgrow">＋ ${x.gadd}</button></div>
-<div class="sec band"><div class="rows">${li('page:baby','',t('ek'))}${li('page:lang','',t('cl'))}${li('role:info','',t('ab'))}</div></div></div>`}},
-grow(add){const x=x_(),f=(k,l,u)=>`<label class="label" for="g-${k}">${l} (${u})</label><input class="field" id="g-${k}" data-g="${k}" inputmode="decimal" autocomplete="off" value="${e(gf[k]||'')}">`;return {body:`<h1>${add?x.gadd:x.gask}</h1>${add?`<label class="label" for="g-d">${x.gdate}</label><input class="field" type="date" id="g-d" data-g="d" value="${gf.d||''}" max="${iso(Date.now())}" ${s.child.birth&&!s.child.nd?`min="${s.child.birth}"`:''}>`:''}${f('h',x.ht,'cm')}${f('w',x.wt,'kg')}${f('c',t('hc').replace(/ ?\(cm\)/,''),'cm')}<p class="fine">${x.ghint}</p>${add?'':`<button class="link" data-a="gskip">${x.gskip}</button>`}`,cta:[add?x.gsave:x.gsaveres,'gsave',!gform()]}},
+<div class="sec band"><h3>${x.grow}</h3>${has?`<table class="grow"><tr><th></th><th>${x.ht}</th><th>${x.wt}</th></tr><tr><td>${x.birth}</td><td>${u(c.bh,'cm')}</td><td>${u(c.bw,'kg')}</td></tr>${s.growth.map((g,i)=>`<tr><td>${g.d.split('-').map(Number).join('. ')} <button class="gdel" data-a="gdel:${i}" aria-label="${x.gdel}">✕</button></td><td>${u(g.h,'cm')}</td><td>${u(g.w,'kg')}</td></tr>`).join('')}</table>`:`<p class="fine" style="margin:0 0 14px">${x.nogrow}</p>`}<div class="rows">${li('page:curve','log',t('gct'))}</div><button class="gadd" data-a="addgrow">＋ ${x.gadd}</button></div>
+<div class="sec band"><div class="rows">${li('page:baby','',t('ek'))}${li('page:kids','',t('kda'))}${li('page:lang','',t('cl'))}${li('role:info','',t('ab'))}${li('page:wipe','',t('wph'))}</div></div></div>`}},
+grow(add){const x=x_(),f=(k,l,u)=>`<label class="label" for="g-${k}">${l} (${u})</label><input class="field" id="g-${k}" data-g="${k}" inputmode="decimal" autocomplete="off" value="${e(gf[k]||'')}">`;return {body:`<h1>${add?x.gadd:x.gask}</h1>${add?`<label class="label" for="g-d">${x.gdate}</label><input class="field" type="date" id="g-d" data-g="d" value="${gf.d||''}" max="${iso(Date.now())}" ${s.child.birth&&!s.child.nd?`min="${s.child.birth}"`:''}>`:''}${f('h',x.ht,'cm')}${gst()?`<span class="label">${t('gly')}</span><div class="two">${[1,0].map(v=>btn('gly:'+v,t('gl'+v),gf.ly===v)).join('')}</div>`:s.child.birth?`<p class="fine" style="margin:6px 0 0">${t('gl2')}</p>`:''}${f('w',x.wt,'kg')}${f('c',t('hc').replace(/ ?\(cm\)/,''),'cm')}<p class="fine">${x.ghint}</p>${add?'':`<button class="link" data-a="gskip">${x.gskip}</button>`}`,cta:[add?x.gsave:x.gsaveres,'gsave',!gform()]}},
 addgrow(){return P.grow(1)},
-q(){const x=x_(),k=s.qs[s.qi],q=Q.find(q=>q[0]===k);return {prog:(s.qi+1)/s.qs.length,body:`<h1>${qt(q)}</h1>${L()===2?'':`<span class="ko" lang="ko">${q[4]}</span>`}<div class="answers">${['yes','some','no','lost'].map(a=>`<button data-a="qa:${a}" aria-pressed="${s.chk[k]===a}">${t('a_'+a)}${L()===2?'':`<span class="ko" lang="ko">${T['a_'+a][2]}</span>`}</button>`).join('')}</div><button class="link" data-a="qskip">${t('skq')}</button><p class="fine">${t('chkp')} ${x.nodx}</p>`}},
-result(){if(live().length)return P.signal();const x=x_();return {body:`<div class="state">${x.fine[0]}</div><h1>${x.fine[1]}</h1><p class="lead">${t('pace')}</p><p class="fine">${x.nodx}</p>`,cta:[x.done,'root:home']}},
-signal(){const x=x_(),f=live(),c=Q.filter(q=>s.chk[q[0]]==='yes').slice(-3);if(!f.length)return P.result();return {body:`<div class="state alert">${x.alert[0]}</div><h1>${x.alert[1]}</h1><p class="lead">${t('ban')}</p>
-<div class="box red">${f.map(y=>`<div class="sgn"><b>${ftm(y.c)}</b> <span>(${D[y.dom][0][L()]})</span>${y.ev.map(quote).join('')}</div>`).join('')}</div>
-${f.some(y=>y.c==='lost')?`<p class="b" style="margin-top:14px">${t('soon')}</p>`:''}<p class="lead" style="margin:14px 0">${t('alp')}</p><p class="box b">${t('visit')}</p>
-<h2>${t('act')}</h2><div class="rows">${li('root:help','help',t('o_find'))}${li('page:send','card',t('o_send'))}${li('page:talk','chat',t('o_talk'))}${li('cost','log',t('o_cost'))}</div>${s.cost?`<div class="box"><p>${t('costn')}</p><p>${t('costy')}</p></div>`:''}
-${c.length?`<h2>${t('cani')}</h2><div class="box mint">${c.map(q=>`<span>${qt(q)}</span>`).join('')}</div>`:''}<h2>${t('hard')}</h2>${why('costn')}<p class="fine">${t('notdx')}</p>`,cta:[t('mk'),'page:send',false,'red']}},
+curve(){const c=s.child,b=GROW.block(c),g=s.growth.slice().sort((x,y)=>x.d<y.d?1:-1),a=growNow();let body;
+ if(b)body=why0(b);else{const ks=['h','w','c','l','b'].filter(k=>gchart(c,s.growth,k,L())),k=ks.includes(s.gk)?s.gk:ks[0],lt=k&&g.map(x=>[x,GROW.read(c,x)?.[k]]).find(x=>x[1]);
+ body=k?`<div class="chips">${ks.map(q=>btn('gk:'+q,gname(q)+(q==='b'?' (24+)':''),q===k)).join('')}</div>${gchart(c,s.growth,k,L())}<p class="b">${lt[0].d.split('-').map(Number).join('. ')} · ${lt[1].v.toFixed(1)} ${GU_[k]}</p><p>${t('gpc').replace('{n}',nth(lt[1].p))}</p><p class="fine">${t('gcp')}</p>${a.length?gban():`<p class="box">${t('gno')}</p>`}`:`<p class="lead">${t('gnm')}</p>`}
+ return {body:`<h1>${t('gct')}</h1>${body}<p class="fine">${t('gsrc')}</p>`,cta:[x_().gadd,'addgrow']}},
+recheck(){const g=s.growth[s.gi],x=x_();if(!g)return P.curve();return {body:`<h1>${t('grc')}</h1><p class="lead">${t('grp')}</p><div class="box"><p class="m">${g.d.split('-').map(Number).join('. ')}</p>${['h','w','c'].filter(k=>g[k]!==undefined).map(k=>`<p>${gname(k)} <b>${g[k].toFixed(1)} ${GU_[k]}</b>${k==='h'&&g.ly!==undefined?` · ${t('gl'+g.ly)}`:''}</p>`).join('')}</div><div class="st" style="margin-top:14px">${btn('gsame',t('grs'),undefined,'p')}${btn('gedit',t('gre'))}${btn('glater',t('grl'))}</div>`}},
+gal(){const a=growOk();if(!a.length)return P.curve();return {body:`<div class="state alert">${t('gct')}</div><h1>${t('ga1')}</h1><p class="lead" style="margin:0 0 14px">${t('ga2')}</p><div class="box red">${gval(a).map(v=>`<p class="b">${v}</p>`).join('')}</div><div class="rows">${li('page:curve','log',t('gct'))}${li('root:help','help',t('o_find'))}${li('page:talk','chat',t('o_talk'))}</div><p class="box sky" style="margin-top:14px">${qrw()}</p><p class="fine">${t('gsrc')}</p>`,cta:[x_().done,'root:home']}},
+q(){const x=x_(),k=s.qs[s.qi],q=Q.find(q=>q[0]===k);return {prog:(s.qi+1)/s.qs.length,body:`<h1>${qt(q)}</h1>${L()===2?'':`<span class="ko" lang="ko">${q[4]}</span>`}<div class="answers">${AN(k).map(a=>`<button class="${a==='lost'?'lost':''}" data-a="qa:${a}" aria-pressed="${s.chk[k]===a}">${al(k,a,L())}${L()===2?'':`<span class="ko" lang="ko">${al(k,a,2)}</span>`}</button>`).join('')}</div><button class="link" data-a="qskip">${t('skq')}</button><p class="fine">${t('chkp')} ${x.nodx}</p>`}},
+result(){if(live().length)return P.signal();const x=x_(),ny=band6().filter(q=>s.chk[q[0]]==='no');return {body:`<div class="state">${x.fine[0]}</div><h1>${x.fine[1]}</h1><p class="lead">${t('pace')}</p>${ny.length?`<div class="box"><b>${x.look}</b>${ny.map(q=>`<p>${qt(q)}</p>`).join('')}</div>`:''}<p class="fine">${t('kd')} ${x.nodx}</p>`,cta:[x.done,'root:home']}},
+signal(){const x=x_(),f=live(),c=can(s.chk).slice(0,3);if(!f.length)return P.result();return {body:`<div class="state alert">${x.alert[0]}</div><h1>${x.alert[1]}</h1><p class="lead">${t('ban')}<br><b>${t('nd1')}</b></p>
+<div class="box red">${f.map(y=>`<div class="sgn"><b>${ftm(y.c)}</b>${y.ev.map(quote).join('')}</div>`).join('')}</div>
+${f.some(y=>y.c==='lost')?`<p class="b" style="margin-top:14px">${t('soon')}</p>`:''}<p class="lead" style="margin:14px 0">${t('alp')}</p><p class="box b">${t('visit')}</p><p class="box sky" style="margin-top:10px">${qrw()}</p>
+<h2>${t('act')}</h2><div class="rows">${li('page:talk','chat',t('o_talk'))}${li('cost','log',t('o_cost'))}</div>${s.cost?`<div class="box"><p>${t('costn')}</p><p>${t('costy')}</p></div>`:''}
+${c.length?`<h2>${t('cani')}</h2><div class="box mint">${c.map(q=>`<span>${qt(q)}</span>`).join('')}</div>`:''}<h2>${t('hard')}</h2>${why('costn')}<p class="fine">${t('notdx')}</p>`,cta:[t('o_find'),'root:help',false,'red']}},
 worry(){const x=x_(),d=s.dr;return {body:`<h1>${d.kind==='can'?t('can'):x.worry}</h1><div class="rows"><button data-a="lostrow" aria-pressed="${d.lost==='yes'}"><span class="t"><b>${x.lost}</b><small style="color:var(--alert)">${x.lsub}</small></span><span class="mark"></span></button></div>
-<div class="two" style="margin-top:14px">${btn('kind:wor',t('wor'),d.kind==='wor')}${btn('kind:can',t('can'),d.kind==='can')}</div><span class="label">${x.doms}</span><div class="six">${Object.keys(D).map((k,i)=>`<button class="bt" data-a="dom:${k}" aria-pressed="${d.dom===k}">${svg(I[DI[k]],24)}${x.dom[i]}</button>`).join('')}</div>
-<label class="label" for="txt">${t('hi')}</label><textarea class="field" id="txt" placeholder="${t('ph')}">${e(d.text)}</textarea>${SR?`<div style="margin-top:8px">${btn('mic',rec?t('stop'):t('mic'),!!rec)}</div>`:''}
-<span class="label">${t('lostq')}</span><div class="three">${['yes','no','dk'].map(k=>btn('lost:'+k,t(k),d.lost===k)).join('')}</div><p class="toast" role="status">${e(msg)}</p>`,cta:[x.save,'save']}},
-log(){const x=x_(),sg=s.recs.some(isRed);return {tab:1,body:`<h1>${x.tabs[1]}</h1>${ban()}<button class="gadd" style="margin:14px 0 6px" data-a="page:worry">＋ ${t('add')}</button><button class="link" style="margin:0" data-a="page:chk">${t('all')}</button>${undo?btn('undo',t('undo')):''}${s.recs.length?`${sg?`<p class="fine"><mark>${t('sg')}</mark> ${t('mrk')}</p>`:''}<div class="rows">${s.recs.map(r=>`<div class="rc ${isRed(r)?'rd':''}"><span class="t" lang="${LG[r.lg]}">${hl(r.text,marks(r,'src'))}<small>${dt(r.t,L())} · ${D[r.dom][0][L()]} · ${t(r.kind)}</small>${isRed(r)?`<span class="tag r">${t('sg')}</span>`:''}</span><button class="gdel" data-a="del:${r.id}">${t('del')}</button></div>`).join('')}</div>`:`<p class="lead" style="margin-top:14px">${x.empty}</p>`}`}},
-chk(){const a=cor(s.child),cur=band(a),m=s.band||cur,qs=Q.filter(q=>q[5]===m),n=qs.filter(q=>!s.chk[q[0]]).length;return {body:`<h1>${t('chkh')}</h1><p class="lead" style="margin-bottom:12px">${t('chkp')} ${t('pace')}</p><div class="chips">${MB.filter(x=>x<=Math.max(cur,6)).reverse().map(x=>btn('band:'+x,t('mo').replace('{n}',x),x===m)).join('')}</div>
-<p style="margin:12px 0"><span class="tag">${t('none')} ${n}/${qs.length}</span> <span class="m">${t('nonep')}</span></p>${qs.map(q=>`<div class="li"><div class="row"><span class="ic">${svg(I[DI[q[1]]],20)}</span><b style="flex:1">${qt(q)}</b>${s.chk[q[0]]?'':`<span class="tag k-none">${t('none')}</span>`}</div><div class="ans">${['yes','some','no','lost'].map(k=>btn(`ans:${q[0]}:${k}`,t('a_'+k),s.chk[q[0]]===k,k==='lost'?'lost':'')).join('')}</div>${hit===q[0]?ban():''}</div>`).join('')}
+<div class="two" style="margin-top:14px">${btn('kind:wor',t('wor'),d.kind==='wor')}${btn('kind:can',t('can'),d.kind==='can')}</div><label class="label" for="txt">${t('hi')}</label><textarea class="field" id="txt" maxlength="1500" placeholder="${t('ph')}">${e(d.text)}</textarea>${SR?`<div style="margin-top:8px">${btn('mic',rec?t('stop'):t('mic'),!!rec)}</div>`:''}
+<span class="label">${t('lostq')}</span><div class="three">${['yes','no','dk'].map(k=>btn('lost:'+k,t(k),d.lost===k)).join('')}</div><p class="toast" role="status">${e(msg)}</p><p class="box sky" style="margin-top:14px">${t('aib')}</p><p class="fine">${t('etc')}</p>`,cta:[x.save,'save']}},
+log(){const x=x_(),sg=s.recs.some(isRed);return {tab:1,body:`<h1>${x.tabs[1]}</h1>${ban()}<button class="gadd" style="margin:14px 0 6px" data-a="page:worry">＋ ${t('add')}</button><button class="link" style="margin:0" data-a="page:chk">${t('all')}</button>${undo?btn('undo',t('undo')):''}${s.recs.length?`${sg?`<p class="fine"><mark>${t('sg')}</mark> ${t('mrk')}</p>`:''}<div class="rows">${s.recs.map(r=>`<div class="rc ${isRed(r)?'rd':''}"><span class="t" lang="${LG[r.lg]}">${hl(r.text,marks(r,'src'))}<small>${dt(r.t,L())} · ${t(r.kind)}</small>${isRed(r)?`<span class="tag r">${t('sg')}</span>`:''}</span><button class="gdel" data-a="del:${r.id}">${t('del')}</button></div>`).join('')}</div>`:`<p class="lead" style="margin-top:14px">${x.empty}</p>`}`}},
+chk(){const a=cor(s.child),cur=kb(a)||KB[0],m=KB.find(b=>b[0]===s.band&&b[0]<=a)||cur,qs=items(m).filter(q=>m===cur||!yn(q[0])),n=qs.filter(q=>!s.chk[q[0]]).length;return {body:`<h1>${t('chkh')}</h1><p class="lead" style="margin-bottom:12px">${t('chkp')} ${t('pace')}</p><p class="fine">${t('kd')}</p><div class="chips">${KB.filter(x=>x[0]<=cur[0]).reverse().map(x=>btn('band:'+x[0],t('mo').replace('{n}',kn(x)),x===m)).join('')}</div>
+<p style="margin:12px 0"><span class="tag">${t('none')} ${n}/${qs.length}</span> <span class="m">${t('nonep')}</span></p>${qs.map(q=>`<div class="li"><div class="row"><span class="ic">${svg(I[DI[q[1]]],20)}</span><b style="flex:1">${qt(q)}</b>${s.chk[q[0]]?'':`<span class="tag k-none">${t('none')}</span>`}</div><div class="ans">${AN(q[0]).map(k=>btn(`ans:${q[0]}:${k}`,al(q[0],k,L()),s.chk[q[0]]===k,k==='lost'?'lost':'')).join('')}</div>${hit===q[0]?ban():''}</div>`).join('')}
 <h2>${t('words')}</h2><div class="two">${['wm','wk'].map(k=>`<label class="label" for="${k}">${t(k)}<select class="field" id="${k}" data-c="${k}">${W.map((w,i)=>`<option value="${i}" ${+s.child[k]===i?'selected':''}>${i?w:t('none')}</option>`).join('')}</select></label>`).join('')}</div>`}},
 help(){const x=x_(),dj=s.region==='대전',gs=GU[s.region],g=gs?.find(y=>y[0]===s.gu),h=HP[s.region]||[],hd=y=>hosp(y[0],y[3],pl(y[1])+' '+pl(y[2])),mq=mapq();return {tab:2,body:`<h1>${x.tabs[2]}</h1>${ban()}
 <div class="two"><label class="label" for="region">${t('reg')}<select class="field" id="region">${RG.map(y=>`<option value="${y[2]}" ${y[2]===s.region?'selected':''}>${L()===2?y[2]:`${y[L()]} (${y[2]})`}</option>`).join('')}</select></label>${gs?`<label class="label" for="gu">${t('gu')}<select class="field" id="gu"><option value="">${t('pick')}</option>${gs.map(y=>`<option value="${y[0]}" ${y[0]===s.gu?'selected':''}>${L()===2?y[0]:`${pl(y[0])} (${y[0]})`}</option>`).join('')}</select></label>`:''}</div>
@@ -573,45 +690,38 @@ ${g?`<h2>${t('pub')}</h2><div class="rows">${hosp(g[0]+' 보건소',g[3])}</div>
 ${dj?`<details id="dcs"><summary>${t('docs')}</summary>${DOCS.map(y=>`<p style="padding:6px 0">${y[L()]}${L()===2?'':`<br><span class="m" lang="ko">${y[2]}</span>`}</p>`).join('')}<p class="fine">${t('docp')}</p></details>`:''}
 <label class="label" for="addr">${x.addr}</label><input class="field" id="addr" autocomplete="off" placeholder="${x.addrph}" value="${e(s.addr||'')}"><a class="cta maplink" id="maplink" target="_blank" rel="noopener" ${mq?`href="https://map.kakao.com/link/search/${encodeURIComponent(mq)}"`:'aria-disabled="true"'}>${x.mapbtn}</a><p class="fine" id="mapq" lang="ko">${mq?'🔍 '+e(mq):''}</p><p class="fine">${x.mapnote}</p>
 <div class="rows" style="margin-top:14px"><div class="hosp"><span class="t"><b>${x.n129}</b><small>${x.d129}</small><small class="no">129</small></span>${dial('129')}</div><div class="hosp"><span class="t"><b>${x.n119}</b><small>${x.d119}</small><small class="no">119</small></span>${dial('119')}</div></div><p class="fine">${t('nh')} <span lang="ko">건강모아 → 검진기관/병원찾기 → 특성별 기관찾기 → 영유아 발달정밀검사 의료기관 찾기</span></p>`}},
-card(){const x=x_(),c=s.child;if(!hasData())return {tab:3,body:`<h1>${x.tabs[3]}</h1><p class="lead">${t('nogu')}</p>`,cta:[x.start,'q0']};
- const f=live(),wr=s.recs.filter(r=>r.kind==='wor'&&!r.skip),ok=[...s.recs.filter(r=>r.kind==='can'&&r.brief).map(r=>e(r.brief)),...Q.filter(q=>s.chk[q[0]]==='yes').reverse().map(q=>q[4])].slice(0,3),un=band6().filter(q=>!s.chk[q[0]]).length;
- const d=[['아이',`${(c.name||'').trim()?e(c.name):'이름 없음'} · ${c.nd?'약 ':''}${age(c.birth)}개월`],['위험 신호',f.length?f.map(y=>`<mark>${FT[y.c][3]}${y.c==='lost'||y.c==='maybe'?` (${D[y.dom][0][2]})`:''}</mark>`).join('<br>'):'찾은 신호 없음'],['걱정',wr.length?wr.slice(0,3).map(r=>r.brief?e(r.brief):'(번역 전) '+e(r.text)).join('<br>'):'없음'],['할 수 있음',ok.join('<br>')||'기록 없음'],...(un?[['기록 없음',`이번 시기 질문 ${un}개`]]:[]),['보호자',`${REL[c.rel]||'보호자'} · ${LK[L()]}${L()===2?'':' (통역 필요)'}`]];
- return {tab:3,body:`<h1>${x.tabs[3]}</h1>${s.sent?`${s.dirty?`<p class="box b" style="margin-bottom:12px">${t('chg')}</p>`:''}${qrBox('mom')}`:''}<button class="cta" style="margin:14px 0 6px" data-a="page:send">${t('mk')}</button>
-<div class="cardk" lang="ko"><h3>${f.length?'발달 확인이 필요해요':'발달 기록'}</h3><dl>${d.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div><p class="fine">${x.show} · ${t('notdx')}</p>
-<div class="rows" style="margin-top:10px">${li('page:talk','chat',t('tkh'),t('tkp'))}${s.dec?li('page:next','log',t('decb')):''}${s.sent?`<span class="nar">${li('role:doc','card',t('dv'))}</span>`:''}</div>`}},
-send(){const x=x_(),un=s.recs.some(r=>!r.skip&&!r.ko);return {body:`<h1>${t('revh')}</h1><p class="lead">${t('revp')}</p>
+card(){const x=x_(),c=s.child;if(!hasData())return {tab:3,body:`<h1>${x.tabs[3]}</h1><p class="lead">${t('nogu')}</p>`,cta:[band6().length?x.start:t('add'),'q0']};
+ const f=live(),wr=s.recs.filter(r=>r.kind==='wor'&&!r.skip),ok=[...s.recs.filter(r=>r.kind==='can'&&r.brief).map(r=>e(r.brief)),...can(s.chk).map(q=>q[4])].slice(0,3),un=band6().filter(q=>!s.chk[q[0]]).length;
+ const d=[['아이',`${(c.name||'').trim()?e(c.name):'이름 없음'} · ${c.nd?'약 ':''}${age(c.birth)}개월`],...(growNow().length?[['성장',growNow().map(v=>'<mark>'+gdoc(v)+'</mark>').join('<br>')]]:[]),['위험 신호',f.length?f.map(y=>`<mark>${FT[y.c][3]}</mark>`).join('<br>'):'찾은 신호 없음'],['걱정',wr.length?wr.slice(0,3).map(r=>r.brief?e(r.brief):'(번역 전) '+e(r.text)).join('<br>'):'없음'],['할 수 있음',ok.join('<br>')||'기록 없음'],...(un?[['기록 없음',`이번 시기 질문 ${un}개`]]:[]),['보호자',`${REL[c.rel]||'보호자'} · ${LK[L()]}${L()===2?'':' (통역 필요)'}`]];
+ return {tab:3,body:`<h1>${x.tabs[3]}</h1>${s.sent?`${s.dirty?`<p class="box b" style="margin-bottom:12px">${t('chg')}</p>`:''}${qrBox('mom')}<div style="margin-top:10px">${visitAsk()}</div>`:''}<button class="cta" style="margin:14px 0 6px" data-a="page:send">${t('mk')}</button>
+<div class="cardk" lang="ko"><h3>${f.length?'의사에게 물어볼 기록이 있어요':'발달 기록'}</h3><dl>${d.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div><p class="fine">${x.show} · ${t('notdx')}</p>
+<div class="rows" style="margin-top:10px">${visitLi()}${li('page:talk','chat',t('tkh'),t('tkp'))}${s.sent?`<span class="nar">${li('role:doc','card',t('dv'))}</span>`:''}</div>`}},
+send(){const x=x_(),un=s.recs.some(r=>!r.skip&&!r.ko);return {body:`<h1>${t('revh')}</h1><p class="lead">${t('revp')}</p><p class="box b" style="margin-bottom:10px">${t('aiw')}</p><p class="box sky">${visits(s)[0]?t('vis1').replace('{d}',dt(dayT(visits(s)[0].d),L())):t('vin')}</p>
 ${un?btn('tr',busy?t('tring'):t('tr'),undefined,'p'):''}<p class="toast" role="status">${e(msg)}</p>${s.recs.length?'':`<p class="box">${x.empty}</p>`}
-${s.recs.map(r=>`<div class="li" ${r.skip?'style="opacity:.55"':''}><span class="m">${dt(r.t,L())} · ${D[r.dom][0][L()]}</span>${edit===r.id?`<textarea class="field" id="ed" aria-label="${t('bad')}">${e(r.text)}</textarea>${btn('edok:'+r.id,t('save'),undefined,'p')}`:`<p lang="${LG[r.lg]}">${r.ko&&r.back!==r.text?e(r.back):hl(r.text,marks(r,'src'))}</p>${r.ko?'':`<span class="tag">${t('notr')}</span>`}${r.unsure?`<p class="box">${t('uns')}</p>`:''}
+${s.recs.map(r=>`<div class="li" ${r.skip?'style="opacity:.55"':''}><span class="m">${dt(r.t,L())} · ${t(r.kind)}</span>${edit===r.id?`<textarea class="field" id="ed" maxlength="1500" aria-label="${t('bad')}">${e(r.text)}</textarea>${btn('edok:'+r.id,t('save'),undefined,'p')}`:`<p lang="${LG[r.lg]}">${r.ko&&r.back!==r.text?e(r.back):hl(r.text,marks(r,'src'))}</p>${r.ko?'':`<span class="tag">${t('notr')}</span>`}${r.unsure?`<p class="box">${t('uns')}</p>`:''}
 <div class="row">${r.skip?btn('skip:'+r.id,t('inc')):(r.ko?btn('ok:'+r.id,t('ok'),r.ok):'')+btn('ed:'+r.id,t('bad'))+btn('skip:'+r.id,t('skip'))}</div>`}</div>`).join('')}
-<div class="box" style="margin-top:16px"><p>${t('notdx')}</p><label class="cons"><input type="checkbox" id="cons" data-a="cons" ${s.consent?'checked':''}><span>${t('cons')}</span></label></div><p class="fine">${t('qrp')}</p>`,cta:[t('go'),'send',!s.consent||busy||!hasData()]}},
-talk(){return {body:`<h1>${t('tkh')}</h1><p class="lead">${t('tkp')}</p>${chat('mom')}
-<div class="st" style="margin-top:14px"><textarea class="field" id="mt" style="min-height:76px" aria-label="${t('tkph')}" placeholder="${t('tkph')}">${e(s.mt)}</textarea>${SR?btn('mic:mt',rec?t('stop'):t('mic'),!!rec):''}<button class="cta" data-a="say:mom" ${tb?'disabled':''}>${tb?t('tring'):t('tks')}</button></div>
-<h2>${t('tkq')}</h2><div class="rows">${QP.mom.map((q,i)=>li('qp:mom:'+i,'',q[L()])).join('')}</div><p class="box">${t('tkw')}</p>`}},
-next(){const d=s.dec;if(!d)return {body:`<h1>${t('wait')}</h1><p class="lead">${t('waitp')}</p>`,cta:[x_().tabs[3],'root:card']};const x=DEC[d.type],p=s.prog;
-const phrase=d.ck?'영유아 건강검진에서 심화평가 권고를 받았어요. 발달 정밀검사를 예약하고 싶어요. 통역이 필요해요.':'소아과 선생님이 발달 심화평가를 권했어요. 발달 정밀검사를 예약하고 싶어요. 통역이 필요해요.';
-return {body:`<div class="state">${t('dcc')}</div><h1>${x[1][L()]}</h1><p class="lead">${ad(x[2][L()])}</p><div class="st">
-${d.note?`<div class="box"><b>${t('note')}</b><p>${e(d.noteT?.[L()]||d.note)}</p>${d.noteT?.[L()]&&L()!==2?`<p class="m" lang="ko">${e(d.note)}</p>`:''}</div>`:''}
-<details><summary>${t('fam')}</summary><div class="box" lang="ko"><b>${x[1][2]}</b><p>${x[2][2]}</p></div></details>
-${d.type==='refer'?`<div class="st">${[0,1,2].map(i=>`<div class="stp ${p.step>=i?'on':''}"><i></i><span class="${p.step===i?'b':''}">${t('s'+i)}</span></div>`).join('')}<div class="row">${p.step<2?btn('step:'+(p.step+1),t('s'+(p.step+1)),undefined,'p'):''}${p.step?btn('step:'+(p.step-1),t('undo')):''}</div></div>
-<div class="box sky"><b>${t('say')}</b><p lang="ko">${phrase}</p><div>${btn('copy',t('copy'))}</div></div>
-<div class="box"><b>${t('cost')}</b><p>${t(d.ck?'costy':'costn')}</p></div>
-${p.step<2?`<div class="rows">${li('root:help','help',t('o_find'))}</div><div class="st"><b>${t('hard')}</b>${why(d.ck?'costy':'costn')}</div>`:''}`
-:`<p class="box b">${t('again')} ${e(d.weeks)} ${t('wk_')}</p>`}
-<p class="red box">${t('early')}</p><p>${t('mean')}</p><p class="b">${t('call')}</p></div>`}}};
-let decMsg=false,gf={},pop=null,cur=null,last='',nud=false;
-function gform(){const o={};for(const [k,a,b] of [['h',30,140],['w',1,50],['c',25,65]]){const v=String(gf[k]??'').trim().replace(',','.');if(!v)continue;const n=Number(v);if(!(n>=a&&n<=b))return null;o[k]=n}if(!Object.keys(o).length)return null;const d=s.page==='addgrow'?gf.d:iso(Date.now());if(!d||d>iso(Date.now())||(!s.child.nd&&s.child.birth&&d<s.child.birth))return null;return {d,...o}}
-function popHtml(){const l=LG[L()],d=DD[l],x=x_();return pop===null?'':pop==='photo'?`<div class="doc"><div class="panel" role="dialog" aria-modal="true"><button class="cta" data-a="repick">${x.repick}</button><button class="link" data-a="delphoto">${x.delphoto}</button><button class="link" data-a="pop">${d.close}</button></div></div>`:`<div class="doc"><div class="panel" role="dialog" aria-modal="true"><div class="scroll"><h4>${DC[l][1][pop][0]}</h4><dl>${d.d[pop].map((v,j)=>`<div><dt>${d.h[j]}</dt><dd>${v}</dd></div>`).join('')}</dl><p class="fine">${t('etc')}</p></div><button class="cta" data-a="agree:${pop}">${d.ok}</button><button class="link" data-a="pop">${d.close}</button></div></div>`}
+<div class="box" style="margin-top:16px"><p>${t('notdx')}</p><label class="cons"><input type="checkbox" id="cons" data-a="cons" ${s.consent?'checked':''}><span>${t('cons')}</span></label></div><p class="b" style="margin-top:14px;color:var(--alert)">${t('qro')}</p><p class="fine">${t('qrp')}</p>`,cta:[t('go'),'send',!s.consent||busy||!hasData()]}},
+visit(){const l=visits(s),n=iso(Date.now());return {body:`<h1>${t('vih')}</h1><p class="lead">${t('vip')}</p>${visitAsk()}<label class="label" for="vday">${t('vid')}</label><input class="field" type="date" id="vday" value="${n}" max="${n}" ${s.child.birth&&!s.child.nd?`min="${s.child.birth}"`:''}>${msg===t('viy')?`<p class="box mint b" role="status">✓ ${msg}</p>`:`<p class="toast" role="status">${e(msg)}</p>`}<div class="rows">${l.map(v=>`<div class="rc"><span class="t">${dt(dayT(v.d),L())}<small>${v.d.split('-').map(Number).join('. ')}</small></span><button class="gdel" data-a="vdel:${v.d}">${t('del')}</button></div>`).join('')||`<p class="fine">${t('vin')}</p>`}</div>`,cta:[t('via'),'vadd']}},
+talk(){return {body:`<h1>${t('tkh')}</h1><p class="lead">${t('tkp')}</p><p class="box b" style="margin-bottom:10px">${t('aiw')}</p>${chat('mom')}
+<div class="st" style="margin-top:14px"><textarea class="field" id="mt" maxlength="1500" style="min-height:76px" aria-label="${t('tkph')}" placeholder="${t('tkph')}">${e(s.mt)}</textarea>${SR?btn('mic:mt',rec?t('stop'):t('mic'),!!rec):''}<button class="cta" data-a="say:mom" ${tb?'disabled':''}>${tb?t('tring'):t('tks')}</button></div>
+<h2>${t('tkq')}</h2><div class="rows">${QP.mom.map((q,i)=>li('qp:mom:'+i,'',q[L()])).join('')}</div><p class="box">${t('tkw')}</p>`}}};
+let gf={},pop=null,ask=null,wok=false,wiping=false,cur=null,last='';
+// 24개월 이상이면 키를 어떻게 쟀는지 묻는다
+const gst=()=>{const d=s.page==='addgrow'?gf.d:iso(Date.now()),b=s.child.birth;return !!(b&&d&&GROW.months(b,d)>=24)};
+function gform(){const o={};for(const [k,a,b] of [['h',30,140],['w',1,50],['c',25,65]]){const v=String(gf[k]??'').trim().replace(',','.');if(!v)continue;const n=Number(v);if(!(n>=a&&n<=b))return null;o[k]=n}if(!Object.keys(o).length)return null;const d=s.page==='addgrow'?gf.d:iso(Date.now());if(!d||d>iso(Date.now())||(!s.child.nd&&s.child.birth&&d<s.child.birth))return null;if(o.h!==undefined){if(gst()){if(gf.ly===undefined)return null;o.ly=gf.ly}else o.ly=1}return {d,...o}}
+function popHtml(){const l=LG[L()],d=DD[l],x=x_();return pop===null?'':pop==='photo'?`<div class="doc"><div class="panel" role="dialog" aria-modal="true"><button class="cta" data-a="repick">${x.repick}</button><button class="link" data-a="delphoto">${x.delphoto}</button><button class="link" data-a="pop">${d.close}</button></div></div>`:`<div class="doc"><div class="panel" role="dialog" aria-modal="true"><div class="scroll"><h4>${DC[l][1][pop][0]}</h4><dl>${d.d[pop].map((v,j)=>`<div><dt>${d.h[j]}</dt><dd>${v}</dd></div>`).join('')}</dl>${pop===3?`<p>${t('aiv')}</p>`:''}<p class="fine">${t('etc')}</p></div><button class="cta" data-a="agree:${pop}">${d.ok}</button><button class="link" data-a="pop">${d.close}</button></div></div>`}
 // 첫 화면: 보내 주신 파일과 똑같이 보이도록 다른 화면의 모양과 분리해서 그린다
 let fkey='',fin=true;
-function firstPage(){let f=$('first');$('mom').classList.remove('cute');$('mom').lang=LG[L()];if(!f){$('view').innerHTML='<div id="first" style="flex:1;min-height:0;display:flex;flex-direction:column"></div>';f=$('first');fkey='';const r=f.attachShadow({mode:'open'});r.addEventListener('click',v=>{const b=v.target.closest('button');if(!b||b.disabled)return;fin=false;if(b.dataset.lang){A.lng(LG.indexOf(b.dataset.lang));draw();r.querySelector(`[data-lang=${b.dataset.lang}]`).focus({preventScroll:true})}else{A.next();draw()}})}
- const l=s.lg?LG[L()]:null,k='k'+l,r=f.shadowRoot;if(k===fkey)return;const q=x=>r.querySelector(x),y=fkey?[q('.first').scrollTop,q('.ls').scrollTop]:null;fkey=k;r.innerHTML=FIRST(l,fin);const z=q('.ls'),end=()=>z.parentNode.classList.toggle('end',z.scrollTop+z.clientHeight>=z.scrollHeight-4);z.onscroll=end;end();const on=q('[aria-pressed=true]');if(y){q('.first').scrollTop=y[0];z.scrollTop=y[1]}else if(on)z.scrollTop=on.offsetTop-50}
-function mom(){if(s.page==='lang'){firstPage();last='lang0';return}const p=s.page,c=P[p](),x=x_(),cute=p==='lang'||p==='welcome'||ONB.includes(p),same=last===p+(s.qi||0),old=$('screen')?.scrollTop||0,rise=p==='rel'&&last.startsWith('lang'),bk=`data-a="back" aria-label="${tx()[15]}"`;
+function firstPage(){const was=$('first')?null:INTRO.grab();let f=$('first');$('mom').classList.remove('cute');$('mom').lang=LG[L()];if(!f){$('view').innerHTML='<div id="first" style="flex:1;min-height:0;display:flex;flex-direction:column"></div>';f=$('first');fkey='';const r=f.attachShadow({mode:'open'});r.addEventListener('click',v=>{const b=v.target.closest('button');if(!b||b.disabled)return;fin=false;if(b.dataset.lang){A.lng(LG.indexOf(b.dataset.lang));draw();r.querySelector(`[data-lang=${b.dataset.lang}]`).focus({preventScroll:true})}else{A.next();draw()}})}
+ const l=s.lg?LG[L()]:null,k='k'+l,r=f.shadowRoot;if(k===fkey)return;const q=x=>r.querySelector(x),y=fkey?[q('.first').scrollTop,q('.ls').scrollTop]:null;fkey=k;r.innerHTML=FIRST(l,fin);const z=q('.ls'),end=()=>z.parentNode.classList.toggle('end',z.scrollTop+z.clientHeight>=z.scrollHeight-4);z.onscroll=end;end();const on=q('[aria-pressed=true]');if(y){q('.first').scrollTop=y[0];z.scrollTop=y[1]}else if(on)z.scrollTop=on.offsetTop-50;fit();INTRO.slide(was)}
+// 필수 동의가 모자라면(예전에 쓰던 휴대폰 등) 동의부터 다시 받는다
+function mom(){if(s.on&&!agAll()&&!['lang','consent','kids','wipe','wiped'].includes(s.page)){s.page='consent';s.nav=[]}if(s.page==='lang'){firstPage();last='lang0';return}const p=s.page,c=P[p](),x=x_(),cute=p==='lang'||p==='welcome'||ONB.includes(p),was=cute?INTRO.grab():null,same=last===p+(s.qi||0),old=$('screen')?.scrollTop||0,rise=p==='rel'&&last.startsWith('lang'),bk=`data-a="back" aria-label="${tx()[15]}"`;
  if(rise)$('mom').style.setProperty('--from',($('view').querySelector('.hero')?.offsetHeight||760)+'px');
  $('mom').classList.toggle('cute',cute);$('mom').lang=LG[L()];
- const bar=cute?hero(rise)+(p==='lang'&&!s.on?'':`<button class="cback" ${bk}>${svg(I.back)}</button>`):`<p class="vd">${t('vd')}</p>`+(TABS.includes(p)?'':`<div class="bar"><button class="back" ${bk}>${svg(I.back)}</button>${c.prog?`<span class="prog"><i style="width:${c.prog*100}%"></i></span>`:''}</div>`);
+ const bar=cute?hero(rise)+(p==='lang'&&!s.on?'':`<button class="cback" ${bk}>${svg(I.back)}</button>`):`<p class="vd">${t('vd')}</p>${s.kids.length&&!['home','kids','wipe','wiped'].includes(p)?`<p class="who">${kname(s.child)}${s.child.birth?' · '+kage(s.child):''}</p>`:''}`+(p==='wiped'?'':TABS.includes(p)?'':`<div class="bar"><button class="back" ${bk}>${svg(I.back)}</button>${c.prog?`<span class="prog"><i style="width:${c.prog*100}%"></i></span>`:''}</div>`);
  $('view').innerHTML=bar+`<div class="screen ${c.flush?'flush':''} p-${p}" id="screen">${c.body}</div>`+(c.cta?`<div class="foot ${p==='lang'?'lang-foot':''}"><button class="cta ${c.cta[3]||''}" id="next" data-a="${c.cta[1]}" ${c.cta[2]?'disabled':''}>${c.cta[0]}</button>${c.more||''}</div>`:'')+(c.tab!==undefined?`<nav class="tabs">${TABS.map((k,j)=>`<button data-a="root:${k}" ${c.tab===j?'aria-current="page"':''}>${svg(I[k])}${x.tabs[j]}</button>`).join('')}</nav>`:'')+popHtml();
  const l=$('line');if(l){const o=l.querySelector('.on');if(o)l.scrollLeft=o.offsetLeft-l.offsetLeft-120}
- $('screen').scrollTop=same?old:0;last=p+(s.qi||0)}
+ $('screen').scrollTop=same?old:0;last=p+(s.qi||0);if(cute){fit();INTRO.slide(was)}}
 const go=p=>{s.nav.push(s.page);s.page=p;msg=edit=hit=''},root=p=>{s.nav=[];s.page=p;msg=edit=hit='';pop=null};
 // 시안의 바퀴 모양 고르기 창
 const NUM={age:[0,71,12],wk:[22,43,40],bh:[30,60,50],bw:[0,6,3],h:[40,130,70],w:[2,35,8]};
@@ -626,158 +736,148 @@ $('wheels').addEventListener('keydown',v=>{const d={ArrowDown:44,ArrowUp:-44}[v.
 $('cancel').onclick=()=>{$('sheet').hidden=true};
 $('ok').onclick=()=>{const v=[...document.querySelectorAll('.wheel')].map(wval),n=new Date(),r=s.child.raw;if(cur==='date'){v[2]=Math.min(v[2],new Date(v[0],v[1],0).getDate());r.date=new Date(v[0],v[1]-1,v[2])>n?[n.getFullYear(),n.getMonth()+1,n.getDate()]:v}else r[cur]=v.length===1?v[0]:+(v[0]+v[1]/10).toFixed(1);$('sheet').hidden=true;fold();draw();$('p-'+cur)?.focus()};
 // 사진은 정사각형으로 줄여 이 브라우저에만 둔다
-$('file').addEventListener('change',v=>{const f=v.target.files[0];v.target.value='';if(!f)return;const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const n=Math.min(im.width,im.height),c=document.createElement('canvas');c.width=c.height=256;c.getContext('2d').drawImage(im,(im.width-n)/2,(im.height-n)/2,n,n,0,0,256,256);s.photo=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);draw()};im.onerror=()=>URL.revokeObjectURL(u);im.src=u});
+$('file').addEventListener('change',v=>{const f=v.target.files[0];v.target.value='';if(!f)return;const u=URL.createObjectURL(f),im=new Image();const id=s.kid;im.onload=()=>{const n=Math.min(im.width,im.height),c=document.createElement('canvas');c.width=c.height=256;c.getContext('2d').drawImage(im,(im.width-n)/2,(im.height-n)/2,n,n,0,0,256,256);const k=s.kid===id?s:s.kids.find(k=>k.kid===id);if(k)k.photo=c.toDataURL('image/jpeg',.85);URL.revokeObjectURL(u);draw()};im.onerror=()=>URL.revokeObjectURL(u);im.src=u});
 function fit(){const p=$('mom'),m=innerWidth<=480;if(!m){p.style.cssText='';return}const k=s?.page==='lang'?1:Math.min(innerWidth/360,innerHeight/640);p.style.width=innerWidth/k+'px';p.style.height=innerHeight/k+'px';p.style.transform=`scale(${k})`}
 addEventListener('resize',fit);fit();
 function why(c){const w=s.prog.why;return `<div class="row">${Object.keys(B).map(k=>btn('why:'+k,B[k][1][L()],w===k)).join('')}</div>${w?`<p class="box">${w==='cost'?t(c):ad(B[w][2][L()])}</p>`:''}`}
 function chat(v){const l=v==='mom'?L():2;return s.talk.length?`<div class="st" role="log">${s.talk.map(m=>{const me=m.w===v;if(m.tri)return `<div class="msg ${me?'me':''}"><span>${m.tri[l]}</span>${me||l===2?'':`<span class="m" lang="ko">${m.tri[2]}</span>`}</div>`;
 return `<div class="msg ${me?'me':''}"><span>${e(me?m.src:m.out||m.src)}</span>${m.wait?`<span class="m">${v==='mom'?t('tring'):'옮기는 중…'}</span>`:!m.out?`<span class="m b">${v==='mom'?t('nt'):'옮기지 못했습니다. 다누리콜센터 1577-1366으로 통역을 연결해 주세요.'}</span>`:me?(m.back&&m.back!==m.src?`<span class="m">${v==='mom'?t('chkb'):'보호자에게 이렇게 전해집니다:'} ${e(m.back)}</span>`:''):`<span class="m" lang="${LG[m.lg]}">${e(m.src)}</span>`}${m.unsure?`<span class="m b">${v==='mom'?t('uns'):'뜻 확인 필요: '+e(m.unsure)}</span>`:''}</div>`}).join('')}</div>`:''}
-function doc(){const d=s.sent;if(SH&&(SH.dead||!d)){$('doc').innerHTML=`<p class="vd">가상 데이터입니다. 실제 아이가 아닙니다.</p><div class="scr"><h2>${SH.dead?'이 화면은 사라졌습니다':'의사용 화면'}</h2><p role="status">${SH.dead?(SH.demo?'QR코드를 만든 지 2시간이 지났습니다.':'2시간이 지났거나 보호자가 QR코드를 없앴습니다.')+' 다시 보려면 보호자에게 새 QR코드를 요청해 주세요.':shMsg}</p>${SH.exp===Infinity&&!SH.dead&&shMsg.startsWith('기록을 불러')?'':btn('leave','처음 화면으로')}</div>`;return}if(!d){$('doc').innerHTML='<p class="vd">가상 데이터입니다. 실제 아이가 아닙니다.</p><div class="scr"><h2>받은 기록이 없습니다</h2><p>보호자가 전하기를 누르면 여기에 표시됩니다.</p></div>';return}
-const c=d.child,a=age(c.birth),k=cor(c),f=flags(d),strong=[...d.recs.filter(r=>r.kind==='can').map(r=>r.brief||r.text),...Q.filter(q=>d.chk[q[0]]==='yes').reverse().map(q=>q[4])],
-bs=MB.filter(m=>m<=Math.max(band(k),6)),un=Q.filter(q=>q[5]===band(k)&&!d.chk[q[0]]),nt=Q.filter(q=>q[5]<=band(k)&&d.chk[q[0]]==='no'),rs=s.only?d.recs.filter(isRed):d.recs,nr=x=>x?`<b>${e(x)}</b>`:'<span class="tag k-none">기록 없음</span>',wor=d.recs.filter(r=>r.kind==='wor').sort((x,y)=>(y.lost==='yes')-(x.lost==='yes')),z=s.df;
+function doc(){const d=s.sent;if(SH&&(SH.dead||!d)){$('doc').innerHTML=`<p class="vd">가상 데이터입니다. 실제 아이가 아닙니다.</p><div class="scr"><h2>${SH.dead?'이 화면은 사라졌습니다':'의사용 화면'}</h2><p role="status">${SH.dead?'2시간이 지났거나 보호자가 공유를 취소했습니다. 다시 보려면 보호자에게 새 QR코드를 요청해 주세요.':shMsg}</p>${SH.id&&!SH.dead&&!SH.wait?btn('reopen','다시 불러오기'):''}</div>`;return}if(!d){$('doc').innerHTML='<p class="vd">가상 데이터입니다. 실제 아이가 아닙니다.</p><div class="scr"><h2>받은 기록이 없습니다</h2><p>보호자가 전하기를 누르면 여기에 표시됩니다.</p></div>';return}
+// 직전 진료가 있으면 그 뒤의 기록부터 보여 준다. 위험 신호는 언제 적었든 모두 남긴다
+const vs=visits(d),pv=vs[s.vi]||vs[0],since=!!pv&&s.view!=='all',nw=x=>!pv||x>=pv.t,sc=l=>since?l.filter(r=>nw(r.t)):l,vday=v=>dt(dayT(v.d)),nrec=pv?d.recs.filter(r=>nw(r.t)):d.recs,gr=(d.growth||[]).slice().sort((x,y)=>x.d<y.d?1:-1),wh=x=>{const n=x.ev.filter(v=>nw(v.t||0)).length;return n===x.ev.length?['직전 진료 이후 기록','s']:n?['직전 진료 이전과 이후 모두 기록','s']:x.ev.every(v=>!v.t)?['적은 날 모름','']:['직전 진료 이전 기록','']};
+const c=d.child,a=age(c.birth),k=cor(c),f=flags(d).sort((x,y)=>(y.c==='lost')-(x.c==='lost')||x.lv-y.lv||(pv?y.ev.some(v=>nw(v.t||0))-x.ev.some(v=>nw(v.t||0)):0)),strong=[...sc(d.recs).filter(r=>r.kind==='can').map(r=>r.brief||r.text),...can(d.chk).filter(q=>!since||nw(chkAt(d,q[0])||0)).map(q=>q[4])],
+bs=MB.filter(m=>m<=Math.max(k,4)),un=items(kb(k)).filter(q=>!d.chk[q[0]]),nt=Q.filter(q=>q[5]<=k&&!yn(q[0])&&d.chk[q[0]]==='no'),rs=s.only?d.recs.filter(isRed):d.recs,hs=(d.hist||[]).filter(h=>!since||nw(h.t)),nr=x=>x?`<b>${e(x)}</b>`:'<span class="tag k-none">기록 없음</span>',wor=sc(d.recs).filter(r=>r.kind==='wor').sort((x,y)=>(y.lost==='yes')-(x.lost==='yes'));
+const old=x=>since&&x.c!=='lost'&&wh(x)[0]==='직전 진료 이전 기록',f1=f.filter(x=>!old(x)),f2=f.filter(old),frow=x=>`<div class="flag"><div class="row"><span class="tag ${x.lv===1?'r':''}" ${x.lv===1?'style="color:var(--bg)"':'style="background:var(--bg)"'}>${x.lv===1?'먼저 확인':'확인 필요'}</span><b>${FT[x.c][3]}</b>${pv?`<span class="tag ${wh(x)[1]}">${wh(x)[0]}</span>`:''}</div>${x.ev.map(v=>`<div class="q"><span class="tag" style="background:var(--bg);color:var(--ink)">${BY[v.by]}</span> ${v.t?dt(v.t)+' ':''}${v.ko?e(v.ko):v.src?'번역 없음':''}${v.src?`<br><span class="m" lang="${LG[v.lg]}" style="color:var(--ink);opacity:.8">${e(v.src)}</span>`:''}${v.says?'<br><b>보호자는 “전에는 했는데 지금은 안 하나요?”에 아니라고 답했습니다. 다시 물어봐 주세요.</b>':''}</div>`).join('')}</div>`;
+const rrow=r=>`<div class="li"><div class="row"><span class="m">${dt(r.t)} · ${T[r.kind]?.[2]||''}</span>${isRed(r)?'<span class="tag r">레드플래그 관련</span>':''}${r.unsure?'<span class="tag">번역 확인 필요</span>':''}${r.ko&&!r.ok?'<span class="tag">보호자 확인 전</span>':''}${r.fix?'<span class="tag s">의사가 고침</span>':''}</div><div class="pair"><p lang="${LG[r.lg]}">${hl(r.text,marks(r,'src'))}</p><div class="st">${edit==='k'+r.id?`<textarea id="ed" aria-label="번역 고치기">${e(r.ko)}</textarea>${btn('kok:'+r.id,'저장',undefined,'p')}`:`<p>${r.err?'오류로 신고된 번역이라 가렸습니다. 원문을 통역으로 확인해 주세요.':r.ko?hl(r.ko,marks(r,'ko')):'번역이 없습니다. 원문을 통역으로 확인해 주세요.'}</p>${r.unsure?`<p class="m">${e(r.unsure)}</p>`:''}<div class="row">${r.ko&&!SH?btn('ked:'+r.id,'번역 고치기'):''}${!SH&&(r.ko||r.err)?btn('err:'+r.id,r.err?'신고 취소':'번역 오류 신고',!!r.err):''}</div>`}</div></div></div>`;
 $('doc').innerHTML=`<p class="vd">가상 데이터입니다. 실제 아이가 아닙니다. 이 화면은 진단이나 처방을 하지 않습니다.</p><div class="dtop"><div><h2>${(c.name||'').trim()?e(c.name):'이름 없음'}, ${c.nd?'약 ':''}${a}개월${k!==a?` (교정 ${k}개월)`:''}</h2><p class="m">${dt(d.t)}에 받음 · 보호자가 공유에 동의함<br>기록한 사람 <b>${REL[c.rel]||'보호자'}</b> · 사용 언어 <b>${LK[L()]}</b>${L()===2?'':' (통역 필요)'}${c.nd?' · 생일을 몰라 개월 수로 어림함':''}</p></div>
-${SH?`<p class="tag s">${T.qrl[2]} <span data-left="${SH.exp}">${left(SH.exp)}</span></p>`:''}<div class="seg">${btn('dv:sum','요약',s.dv==='sum')}${btn('dv:talk','통역',s.dv==='talk')}</div></div>${s.dv==='talk'?docTalk():`<div class="scr"><div class="row">${s.tm.on?btn('t1','핵심을 파악했어요',undefined,'p'):btn('t0','읽기 시간 재기')} ${btn('jump','조치 정하기로 가기')} ${SH?'':btn('qrd','내 기기로 보기 (QR)',!!s.qrd)}</div>${s.qrd?qrBox('doc'):''}
+${SH?`<p class="tag s">${T.qrl[2]} <span data-left="${SH.exp}">${left(SH.exp)}</span></p>`:''}<div class="seg">${btn('dv:sum','요약',s.dv==='sum')}${btn('dv:talk','통역',s.dv==='talk')}</div></div>${s.dv==='talk'?docTalk():`<div class="scr"><div class="row">${s.tm.on?btn('t1','핵심을 파악했어요',undefined,'p'):btn('t0','읽기 시간 재기')} ${SH||!s.share?'':btn('qrd','내 기기로 보기 (QR)',!!s.qrd)}</div>${s.qrd&&s.share?qrBox('doc'):''}
+${pv?`<section class="box sky st"><div class="row"><b>직전 진료 ${vday(pv)}</b><span class="m">${Math.round((dayT(iso(d.t))-dayT(pv.d))/DAY)>0?Math.round((dayT(iso(d.t))-dayT(pv.d))/DAY)+'일 전':'같은 날'} · 보호자가 적은 진료 ${vs.length}번</span></div><p>그 뒤 새 기록: 걱정 <b>${nrec.filter(r=>r.kind==='wor').length}건</b>, 할 수 있는 것 <b>${nrec.filter(r=>r.kind==='can').length}건</b>, 달라진 체크 <b>${(d.hist||[]).filter(h=>nw(h.t)).length}개</b></p><div class="row">${btn('view:','직전 진료 이후',since)}${btn('view:all','전체 기록',!since)}</div>${vs.length>1?`<label for="vi">기준으로 삼을 진료<select id="vi" style="font-size:16px;padding:8px">${vs.map((v,i)=>`<option value="${i}" ${v===pv?'selected':''}>${vday(v)}${i?'':' (가장 최근)'}</option>`).join('')}</select></label>`:''}<p class="m">기록을 적은 날로 나눴습니다. 증상이 시작된 날과는 다를 수 있습니다.</p>${since&&!nrec.length&&!hs.length?'<p class="b">직전 진료 이후 새로 적은 글이나 달라진 체크가 없습니다. 증상이 없다는 뜻은 아닙니다.</p>':''}</section>`:'<p class="box sky">보호자가 적은 지난 진료가 없어 기록 전체를 보여 줍니다.</p>'}
 ${s.tm.last&&!s.tm.on?`<p class="${s.tm.last>30?'red':'sky'} box">파악까지 ${s.tm.last}초. ${s.tm.last>30?'기준 30초를 넘었습니다. 요약 항목을 줄일 때입니다.':'기준 30초 안입니다.'}${s.tm.log?.length>1?` 지금까지 ${s.tm.log.length}번 중 30초 안은 ${s.tm.log.filter(x=>x<=30).length}번입니다.`:''}</p>`:''}
-${d.cut?`<p class="box b">QR코드에 담지 못한 기록이 ${d.cut}건 있습니다. 진료실 화면에서 확인해 주세요.</p>`:''}${d.recs.some(r=>!r.ko)?`<p class="box b">AI가 아직 읽지 못한 기록이 ${d.recs.filter(r=>!r.ko).length}건 있습니다. 원문을 통역으로 확인해 주세요.</p>`:''}
-${f.length?`<section class="box red" style="gap:4px"><h2>위험 신호 ${f.length}건</h2>${f.map(x=>`<div class="flag ${s.judge?.[x.c+x.dom]==='n'?'off':''}"><div class="row"><span class="tag ${x.lv===1?'r':''}" ${x.lv===1?'style="color:var(--bg)"':'style="background:var(--bg)"'}>${x.lv===1?'먼저 확인':'확인 필요'}</span><b>${FT[x.c][3]}${x.c==='lost'||x.c==='maybe'?` (${D[x.dom][0][2]})`:''}</b></div>${x.ev.map(v=>`<div class="q"><span class="tag" style="background:var(--bg);color:var(--ink)">${BY[v.by]}</span> ${v.t?dt(v.t)+' ':''}${v.ko?e(v.ko):v.src?'번역 없음':''}${v.src?`<br><span class="m" lang="${LG[v.lg]}" style="color:var(--ink);opacity:.8">${e(v.src)}</span>`:''}${v.says?'<br><b>보호자는 “전에는 했는데 지금은 안 하나요?”에 아니라고 답했습니다. 다시 물어봐 주세요.</b>':''}</div>`).join('')}<div class="row" style="color:var(--ink)">${[['y','진찰에서 확인함'],['n','해당 없음']].map(j=>btn(`jd:${x.c}:${x.dom}:${j[0]}`,j[1],s.judge?.[x.c+x.dom]===j[0])).join('')}</div></div>`).join('')}</section>`:'<section class="box"><h2>찾은 신호가 없습니다</h2><p>발달이 정상이라는 뜻은 아닙니다. 아래 보호자의 걱정을 확인해 주세요.</p></section>'}
+${d.recs.some(r=>!r.ko)?`<p class="box b">AI가 아직 읽지 못한 기록이 ${d.recs.filter(r=>!r.ko).length}건 있습니다. 원문을 통역으로 확인해 주세요.</p>`:''}
+${f.length?(f1.length?`<section class="box red" style="gap:4px"><h2>위험 신호 ${f.length}건${f2.length?` 중 ${f1.length}건`:''}</h2>${f1.map(frow).join('')}</section>`:`<section class="box red"><p><b>직전 진료 이후 새로 찾은 신호는 없습니다.</b> 이전 신호 ${f2.length}건은 새 기록 아래에 있습니다.</p></section>`):'<section class="box"><h2>찾은 신호가 없습니다</h2><p>발달이 정상이라는 뜻은 아닙니다. 아래 보호자의 걱정을 확인해 주세요.</p></section>'}
+${gsec(d)}
 <p class="m">보호자의 답과 체크에 정해진 규칙을 적용하고, AI가 글에서 찾은 신호를 더한 결과입니다. 진단이 아니며 실제 문제인지는 진찰로 판단해 주세요.</p>
-<div class="pair"><section class="st"><h3>보호자의 걱정</h3>${wor.length?wor.map(r=>`<p>${e(r.brief||r.text)}</p>`).join(''):'<p class="m">걱정으로 남긴 기록이 없습니다.</p>'}</section>
-<section class="st"><h3>아이가 할 수 있는 것</h3>${strong.length?strong.slice(0,6).map(x=>`<p>${e(x)}</p>`).join(''):'<p class="m">아직 기록이 없습니다.</p>'}</section></div>
+<div class="pair"><section class="st"><h3>보호자의 걱정${since?' (직전 진료 이후)':''}</h3>${wor.length?wor.map(r=>`<p>${e(r.brief||r.text)}</p>`).join(''):`<p class="m">${since?'직전 진료 이후 ':''}걱정으로 남긴 기록이 없습니다.</p>`}</section>
+<section class="st"><h3>아이가 할 수 있는 것${since?' (직전 진료 이후)':''}</h3>${strong.length?strong.slice(0,6).map(x=>`<p>${e(x)}</p>`).join(''):`<p class="m">${since?'직전 진료 이후':'아직'} 기록이 없습니다.</p>`}</section></div>
+${f2.length?`<section class="box red" style="gap:4px"><h2>직전 진료 이전부터 있던 위험 신호 ${f2.length}건</h2>${f2.map(frow).join('')}</section>`:''}
 <div class="pair"><section class="st"><h3>지난 영유아 건강검진</h3><p>${c.ex?`<b>${T['x_'+c.ex][2]}</b>${c.ex!=='no'&&c.exw?`, ${e(c.exw.replace('-','년 '))}월`:''}`:nr('')}</p>${c.ex==='deep'?`<p>심화평가: ${c.exd==='yes'?'<b>받음</b>':c.exd==='no'?'<b>아직 받지 않음</b>':nr('')}</p>`:''}</section>
-<section class="st"><h3>아이의 변화</h3>${(d.hist||[]).length?d.hist.slice().sort((x,y)=>y.t-x.t).slice(0,5).map(h=>`<p>${qk(h.q)}<br><span class="m">${dt(h.t0)} ${T['a_'+h.from][2]} → ${dt(h.t)} <b>${T['a_'+h.to][2]}</b></span></p>`).join(''):'<p class="m">날짜를 두고 달라진 체크가 아직 없습니다.</p>'}</section></div>
-<section class="st"><h2>개월 수별 발달 과정</h2><div class="scroll"><table class="mx"><thead><tr><th></th>${bs.map(m=>`<th>${m}개월</th>`).join('')}</tr></thead><tbody>${Object.keys(D).map(x=>`<tr><th>${D[x][0][2]}</th>${bs.map(m=>{const q=Q.find(q=>q[5]===m&&q[1]===x);if(!q)return '<td></td>';const v=d.chk[q[0]]||'none';return `<td><span class="k-${v}" title="${q[4]}">${{yes:'해요',some:'가끔',no:'확인 필요',lost:'잃음',none:'기록 없음'}[v]}</span></td>`}).join('')}</tr>`).join('')}</tbody></table></div>
+<section class="st"><h3>아이의 변화${since?' (직전 진료 이후)':''}</h3>${hs.length?hs.slice().sort((x,y)=>y.t-x.t).slice(0,5).map(h=>`<p>${qk(h.q)}<br><span class="m">${dt(h.t0)} ${al(h.q,h.from,2)} → ${dt(h.t)} <b>${al(h.q,h.to,2)}</b></span></p>`).join(''):`<p class="m">${since?'직전 진료 이후 달라진 체크가 없습니다.':'날짜를 두고 달라진 체크가 아직 없습니다.'}</p>`}</section></div>
+<section class="st"><h2>개월 수별 발달 과정</h2><p class="m">보호자의 관찰 기록이며 K-DST 결과가 아닙니다. 점수와 절단점을 쓰지 않습니다.${kb(k)?` 지금 월령의 K-DST 검사지는 <b>${kn(kb(k))}개월용</b>입니다.`:''}</p><div class="scroll"><table class="mx"><thead><tr><th></th>${bs.map(m=>`<th>${m}개월</th>`).join('')}</tr></thead><tbody>${Object.keys(D).map(x=>`<tr><th>${D[x][0][2]}</th>${bs.map(m=>{const q=Q.find(q=>q[5]===m&&q[1]===x);const v=q&&d.chk[q[0]]||'none';if(!q||x==='self'&&m<18&&v==='none')return '<td></td>';return `<td><span class="k-${v}" title="${q[4]}">${{yes:'해요',some:'가끔',no:'확인 필요',lost:'잃음',none:'기록 없음'}[v]}</span></td>`}).join('')}</tr>`).join('')}</tbody></table></div>
 <p class="m">‘기록 없음’은 못 한다는 뜻이 아닙니다. ‘확인 필요’는 보호자가 아직 못 봤다고 답한 항목입니다.</p>
 ${nt.length?`<p><b>확인 필요:</b> ${nt.map(q=>q[4]).join(', ')}</p>`:''}${un.length?`<p><b>이번 시기에 기록 없음:</b> ${un.map(q=>q[4]).join(', ')}</p>`:''}</section>
-<div class="facts"><span>키(cm) ${nr(c.ht)}</span><span>몸무게(kg) ${nr(c.wt)}</span><span>머리둘레(cm) ${nr(c.hc)}</span><span>출생 주수 ${nr(c.gest)}</span><span>출생 키(cm) ${nr(c.bh)}</span><span>출생 몸무게(kg) ${nr(c.bw)}</span><span>낱말 수: 엄마 나라 말 <b>${W[c.wm]}</b>, 한국어 <b>${W[c.wk]}</b></span></div>
-<details open><summary>전체 기록, 원문과 번역 (${d.recs.length}건)</summary><div class="row" style="padding-bottom:10px">${btn('only','레드플래그 관련만 보기',s.only)}<span class="m"><mark>표시</mark>는 레드플래그와 관련된 표현입니다.</span></div>${rs.map(r=>`<div class="li"><div class="row"><span class="m">${dt(r.t)} · ${D[r.dom][0][2]}</span>${isRed(r)?'<span class="tag r">레드플래그 관련</span>':''}${r.unsure?'<span class="tag">번역 확인 필요</span>':''}${r.ko&&!r.ok?'<span class="tag">보호자 확인 전</span>':''}${r.fix?'<span class="tag s">의사가 고침</span>':''}</div><div class="pair"><p lang="${LG[r.lg]}">${hl(r.text,marks(r,'src'))}</p><div class="st">${edit==='k'+r.id?`<textarea id="ed" aria-label="번역 고치기">${e(r.ko)}</textarea>${btn('kok:'+r.id,'저장',undefined,'p')}`:`<p>${r.err?'오류로 신고된 번역이라 가렸습니다. 원문을 통역으로 확인해 주세요.':r.ko?hl(r.ko,marks(r,'ko')):'번역이 없습니다. 원문을 통역으로 확인해 주세요.'}</p>${r.unsure?`<p class="m">${e(r.unsure)}</p>`:''}<div class="row">${r.ko&&!SH?btn('ked:'+r.id,'번역 고치기'):''}${!SH&&(r.ko||r.err)?btn('err:'+r.id,r.err?'신고 취소':'번역 오류 신고',!!r.err):''}</div>`}</div></div></div>`).join('')}</details>
-<section class="box" id="act"><h2>조치 정하기</h2><div class="three">${Object.keys(DEC).map(x=>btn('dt:'+x,DEC[x][0],z.type===x)).join('')}</div>
-${z.type==='refer'?`<label class="cons" style="display:flex"><input id="ck" type="checkbox" data-a="ck" ${z.ck?'checked':''}><span>영유아 건강검진 결과로 권고함 (검사비 지원 대상 조건)</span></label>`:z.type?`<label for="weeks">다시 볼 때까지 (주)<input id="weeks" type="number" min="1" max="52" value="${e(z.weeks)}"></label>`:''}
-<label for="note">보호자에게 남길 말 (선택)<textarea id="note" style="min-height:64px" placeholder="예: 청력검사도 함께 받아 보세요.">${e(z.note)}</textarea></label>
-<button class="bt p" data-a="dec" ${busy?'disabled':''}>${busy?'보내는 중…':'보호자에게 모국어로 안내하기'}</button>
-${decMsg?'<p class="b" role="status" style="color:var(--alert)">먼저 위에서 경과 관찰, 재검사, 심화평가 의뢰 중 하나를 골라 주세요.</p>':''}${SH?.demo?(s.dec?decBox():'<p class="m">누르면 보호자의 언어로 된 안내와, 보호자 휴대폰으로 가져갈 QR코드가 여기에 나옵니다.</p>'):''}${s.dec&&!SH?.demo?`<p role="status"><b>${DEC[s.dec.type][0]}</b> 안내를 보냈습니다.${s.dec.note&&!s.dec.noteT?' 남긴 말은 번역하지 못해 한국어로 보였습니다.':''}</p>`:''}
-${shMsg?`<p class="b" role="status">${shMsg}</p>`:''}${!SH&&s.dec?.type==='refer'?`<div class="row"><span class="tag s">${['예약 전','예약함','평가 완료'][s.prog.step]}</span>${s.prog.why&&s.prog.step<2?`<span>보호자가 말한 어려움: <b>${B[s.prog.why][0]}</b></span>`:''}</div>`:''}</section></div>`}`}
+<div class="facts"><span>성별 ${nr({m:'남',f:'여'}[c.sex]||'')}</span><span>키(cm) ${nr(c.ht)}</span><span>몸무게(kg) ${nr(c.wt)}</span><span>머리둘레(cm) ${nr(c.hc)}</span><span>출생 주수 ${nr(c.gest)}</span><span>출생 키(cm) ${nr(c.bh)}</span><span>출생 몸무게(kg) ${nr(c.bw)}</span><span>낱말 수: 엄마 나라 말 <b>${W[c.wm]}</b>, 한국어 <b>${W[c.wk]}</b></span></div>
+${gr.length?`<details ${gr.length>1?'open':''}><summary>성장 기록 (${gr.length}번)</summary><div class="scroll"><table class="mx"><thead><tr><th>잰 날</th><th>키(cm)</th><th>몸무게(kg)</th><th>머리둘레(cm)</th><th>몸무게/키</th></tr></thead><tbody>${gr.map(g=>`<tr><th>${e(g.d)}${pv&&g.d>=pv.d?' <span class="tag s">이후</span>':''}</th>${(r=>['h','w','c'].map(k=>`<td>${+g[k]?(+g[k]).toFixed(1):'·'}${k==='h'&&g.ly&&r?.mo>=24?' <small>(누워서)</small>':''}${r?.[k]?`<br><small>${gp(r[k].p)}</small>`:''}</td>`).join('')+`<td>${r?.l?`<small>신장별 체중</small><br><small>${gp(r.l.p)}</small>`:r?.b?`<small>BMI ${r.b.v.toFixed(1)}</small><br><small>${gp(r.b.p)}</small>`:'·'}</td>`)(GROW.read(c,g))}</tr>`).join('')}</tbody></table></div>
+${GROW.block(c)==='sex'?'<p class="m">성별 기록이 없어 백분위수를 계산하지 않았습니다.</p>':GROW.block(c)==='birth'?'<p class="m">생일을 정확히 몰라 백분위수를 계산하지 않았습니다.</p>':GROW.block(c)?'':`<p class="m">작은 숫자는 백분위수입니다. 24개월 이상인데 누워서 잰 키는 0.7cm를 빼고 계산했습니다. 자료: 질병관리청 2017 소아청소년 성장도표(0~35개월은 WHO 기준).</p><div class="gcs">${['h','w','c','l','b'].map(k=>[k,gchart(c,gr,k,2)]).filter(x=>x[1]).map(([k,v])=>`<figure><figcaption class="b">${GN[k]} (${GU_[k]})</figcaption>${v}</figure>`).join('')}</div>`}</details>`:''}
+<details open><summary>${since?`직전 진료 이후 기록, 원문과 번역 (${nrec.length}건)`:`전체 기록, 원문과 번역 (${d.recs.length}건)`}</summary><div class="row" style="padding-bottom:10px">${btn('only','레드플래그 관련만 보기',s.only)}<span class="m"><mark>표시</mark>는 레드플래그와 관련된 표현입니다.</span></div><p class="m">AI가 번역했습니다. 틀릴 수 있습니다. 약과 용량은 보호자에게 다시 확인해 주세요.</p>${sc(rs).map(rrow).join('')||'<p class="m">해당하는 기록이 없습니다.</p>'}</details>${since&&d.recs.length>nrec.length?`<details id="old" ${s.old?'open':''}><summary>직전 진료 이전 기록 (${d.recs.length-nrec.length}건)</summary>${rs.filter(r=>!nw(r.t)).map(rrow).join('')||'<p class="m">해당하는 기록이 없습니다.</p>'}</details>`:''}</div>`}`}
+// 성장 알림을 의사에게 보여 주는 말. 진단명은 쓰지 않는다
+const GN={h:'키',w:'몸무게',c:'머리둘레',l:'신장별 체중',b:'체질량지수'},gp=p=>p<.1?'0.1 미만':p>99.9?'99.9 초과':p.toFixed(1);
+const gdoc=a=>a.t==='drop'?`${GN[a.k]} 백분위선 ${a.lines.length}개 아래로 (${a.lines.slice().reverse().join(', ')})`:`${GN[a.k]} ${a.line}백분위수 ${a.t==='low'?'미만':'이상'}`;
+function gsec(d){const c=d.child,rows=d.growth||[],b=GROW.block(c),l=b?[]:GROW.now(c,rows);if(b==='pre'&&rows.length)return `<section class="box"><h2>성장: 자동 판정 안 함</h2><p>출생 ${e(c.gest)}주인 이른둥이입니다. 아래 성장 기록을 직접 확인해 주세요.</p></section>`;if(!l.length)return '';
+ return `<section class="box red" style="gap:8px"><h2>성장 알림 ${l.length}건</h2>${l.map(a=>`<div><b>${gdoc(a)}</b> <span class="tag" style="background:var(--bg);color:var(--ink)">${a.g.ok?'다시 재서 확인함':'보호자가 아직 다시 재지 않음'}</span><br>${dt(dayT(a.g.d))} ${a.r.v.toFixed(1)} ${GU_[a.k]}, ${gp(a.r.p)}백분위수${a.t==='drop'?` · 이전 ${dt(dayT(a.from.d))} ${gp(a.from.p)}백분위수${a.mix?'. 그 사이 36개월이 지나 기준 도표가 WHO에서 한국 자료로 바뀌었습니다. 이 때문에 내려가 보일 수 있습니다.':''}`:''}</div>`).join('')}<p class="m">질병관리청 2017 성장도표로 계산한 값이며 AI를 쓰지 않았습니다. 진단이 아닙니다.</p></section>`}
 // ---- QR로 의사 기기에 전달: 기록은 이 브라우저에서 암호화하고, 열쇠는 QR 안에만 있다 ----
-const PAGE='https://claude.ai/artifact/LNcs1g6uGgBsdcEtrx1idJ',LIFE=2*3600e3;
-let db=null,dbReady=null,SH=null,qrErr=false,shMsg='',unsub=null;
-const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),unhex=h=>Uint8Array.from(h.match(/../g),x=>parseInt(x,16));
+let SH=null,qrErr=false,shMsg='',shNote='',polling=false;
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),unhex=h=>Uint8Array.from(h.match(/../g),x=>parseInt(x,16)),rnd=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
+const b64=x=>{let o='';for(let i=0;i<x.length;i+=8192)o+=String.fromCharCode(...x.subarray(i,i+8192));return btoa(o).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')},un64=x=>Uint8Array.from(atob(x.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
 const aes=k=>crypto.subtle.importKey('raw',unhex(k),'AES-GCM',false,['encrypt','decrypt']);
-async function lock(k,o){const iv=crypto.getRandomValues(new Uint8Array(12)),c=await crypto.subtle.encrypt({name:'AES-GCM',iv},await aes(k),new TextEncoder().encode(JSON.stringify(o)));return {iv:hex(iv),ct:hex(c),exp:o.exp}}
-async function unlock(k,d){return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:unhex(d.iv)},await aes(k),unhex(d.ct))))}
+async function lock(k,o){const iv=crypto.getRandomValues(new Uint8Array(12)),c=await crypto.subtle.encrypt({name:'AES-GCM',iv},await aes(k),new TextEncoder().encode(JSON.stringify(o)));return {iv:hex(iv),ct:b64(new Uint8Array(c))}}
+async function unlock(k,d){return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:unhex(d.iv)},await aes(k),un64(d.ct))))}
+// 서버의 공유 창구. 실패하면 상태 번호를 담은 오류를 던진다 (404: 만료되었거나 취소됨)
+async function api(method,q,body,headers={}){const r=await fetch('/api/shares'+q,{method,signal:AbortSignal.timeout(12000),headers:{...(body&&{'content-type':'application/json'}),...headers},body:body&&JSON.stringify(body)});if(!r.ok)throw Object.assign(new Error('share'),{status:r.status});return r.json()}
 const left=x=>{const m=Math.max(0,Math.ceil((x-Date.now())/6e4));return `${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}`};
-const wipe=id=>Promise.allSettled(['shares/','replies/'].map(p=>db?.doc(p+id).delete()));
-function qrSvg(x){const q=qrcode(0,x.url?'L':'M');q.addData(x.url||`${PAGE}#dr-${x.id}-${x.key}`);q.make();return q.createSvgTag({cellSize:4,margin:12,scalable:true})}
+function qrSvg(url){const q=qrcode(0,'M');q.addData(url);q.make();return q.createSvgTag({cellSize:4,margin:12,scalable:true})}
 function qrBox(v){const m=v==='mom',x=s.share,w=k=>m?t(k):T[k][2];if(SH)return '';
- return `<div class="box sky"${m?'':' lang="ko"'}>${x?`<b>${m?t('qrh'):'휴대폰이나 태블릿으로 찍으면 이 화면이 열립니다'}</b><div class="qr" ${x.url?'style="width:min(100%,420px)"':''} role="img" aria-label="QR">${qrSvg(x)}</div><p>${w('qrp')}</p>${x.code?`<p>${w('qrc')}<br><span class="cd">${x.code}</span></p>`:''}<p class="b">${w('qrl')} <span data-left="${x.exp}">${left(x.exp)}</span></p>${x.demo?`<p class="m" lang="ko">시연용 QR코드입니다. 기록이 QR코드 안에 들어 있어, 없애도 이미 찍은 기기에서는 2시간까지 보입니다.</p>`:''}${btn('unshare',w('qrx'))}`:`<b>${w('qrb')}</b><p>${w('qrp')}</p><button class="bt p" data-a="share" ${s.sent&&s.consent&&!busy?'':'disabled'}>${w('qrb')}</button>${qrErr?`<p class="b" role="status">${w('qrf')}</p>`:''}`}</div>`}
-// 코드 8자리에서 문서 번호와 열쇠를 함께 만든다
-const AB='23456789ABCDEFGHJKMNPQRSTUVWXYZ',norm=x=>x.toUpperCase().replace(/[^A-Z0-9]/g,'');
-const mk=()=>{let o='';while(o.length<8){const b=crypto.getRandomValues(new Uint8Array(1))[0];if(b<248)o+=AB[b%31]}return o};
-async function derive(c){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveBits']),b=hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('eommamal-qr-1'),iterations:300000},k,176));return {id:b.slice(0,12),key:b.slice(12)}}
-// ---- 로그인 없는 시연용: 줄인 기록을 QR 안에 직접 담아, 다른 곳에 올린 같은 앱을 연다 ----
-const u8=x=>btoa(String.fromCharCode(...x)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),un8=x=>Uint8Array.from(atob(x.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-const pipe=async(b,T)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(T)).arrayBuffer());
-const RK=Object.keys(FT),AK=['yes','some','no','lost'];
-// 예시 기록은 두 곳의 앱에 똑같이 들어 있으므로 번호만 보내 QR을 단순하게 만든다
-const CF=['name','birth','gest','ht','wt','hc','wm','wk','ex','exw','exd','bh','bw','nd','rel'];
-async function pack(d,exp){const c=d.child,Z=seed().recs;let rs=[...d.recs].sort((a,b)=>isRed(b)-isRed(a)||b.t-a.t),all=rs.length,out='';
- for(;;){const o=[Math.round(exp/1e3),Math.round(d.t/1e3),L(),CF.map(k=>c[k]??''),Q.map(q=>AK.indexOf(d.chk[q[0]])+1).join(''),(d.hist||[]).slice(-4).map(h=>[h.q,AK.indexOf(h.from),AK.indexOf(h.to),Math.round(h.t0/1e3),Math.round(h.t/1e3)]),rs.map(r=>{const z=Z.findIndex(z=>z.id===r.id&&z.text===r.text&&z.ko===r.ko&&z.lost===r.lost);return z>=0&&!r.err?[z,Math.round(r.t/1e3),r.ok?1:0]:[Math.round(r.t/1e3),Object.keys(D).indexOf(r.dom),r.kind==='can'?0:1,['no','yes','dk'].indexOf(r.lost),r.lg,r.text,r.err?'':r.brief,r.err?'':r.ko,r.unsure||'',r.ok?1:0,(r.signs||[]).map(g=>[RK.indexOf(g.rule),r.text.indexOf(g.src),g.src.length,r.ko.indexOf(g.ko),g.ko.length])]}),all-rs.length];
-  out=u8(await pipe(new TextEncoder().encode(JSON.stringify(o)),new CompressionStream('deflate-raw')));if(out.length<=1700||rs.length<2)return out;rs=rs.slice(0,-1)}}
-async function unpack(x){const o=JSON.parse(new TextDecoder().decode(await pipe(un8(x),new DecompressionStream('deflate-raw')))),c={},chk={},Z=seed().recs;CF.forEach((k,i)=>c[k]=o[3][i]);[...o[4]].forEach((v,i)=>{if(+v)chk[Q[i][0]]=AK[v-1]});
- return {exp:o[0]*1e3,lang:o[2],sent:{t:o[1]*1e3,child:c,chk,cut:o[7],hist:o[5].map(h=>({q:h[0],from:AK[h[1]],to:AK[h[2]],t0:h[3]*1e3,t:h[4]*1e3})),recs:o[6].map((r,i)=>r.length===3?{...Z[r[0]],id:'q'+i,t:r[1]*1e3,ok:!!r[2]}:({id:'q'+i,t:r[0]*1e3,dom:Object.keys(D)[r[1]],kind:r[2]?'wor':'can',lost:['no','yes','dk'][r[3]],lg:r[4],text:r[5],brief:r[6],ko:r[7],unsure:r[8],ok:!!r[9],signs:r[10].map(g=>({rule:RK[g[0]],src:g[1]<0?'':r[5].substr(g[1],g[2]),ko:g[3]<0?'':r[7].substr(g[3],g[4])}))}))}}}
-// 의사 휴대폰에서 정한 조치: 보호자의 언어로 바로 보여 주고, QR로 보호자 휴대폰에 옮긴다
-function decBox(){const d=s.dec,x=DEC[d.type],l=LG[L()],n=d.noteT?.[L()];return `<div class="box mint" id="decb"><b>1. 보호자에게 이 글을 보여 주세요</b><div class="st" lang="${l}" style="font-size:18px;line-height:28px"><b>${x[1][L()]}</b><p>${ad(x[2][L()])}</p>${d.type==='refer'?'':`<p class="b">${t('again')} ${e(d.weeks)} ${t('wk_')}</p>`}${d.note?`<p><b>${t('note')}</b><br>${e(n||d.note)}</p>`:''}<p>${t('early')}</p></div>${L()===2?'':`<p class="m" lang="ko">${x[1][2]}${d.note?'<br>남긴 말: '+e(d.note):''}</p>`}${d.note&&!n&&L()!==2?'<p class="b">남긴 말은 번역하지 못해 한국어로 보입니다. 다누리콜센터 1577-1366으로 통역을 연결해 주세요.</p>':''}
-${SH.ret&&SH.ret.length<2300?`<b>2. 보호자 휴대폰으로 이 QR코드를 찍게 해 주세요</b><div class="qr">${qrSvg({url:SH.ret})}</div><p class="m">보호자의 앱에 의사의 결정, 병원 전화번호, 다음 단계가 나옵니다.</p>`:'<p class="b">남긴 말이 길어 QR코드를 만들지 못했습니다. 위의 글을 직접 보여 주세요.</p>'}</div>`}
-const DECH=/^#dc-([\w-]{10,3000})$/;
-async function openDec(h){history.replaceState(null,'',location.pathname+location.search);try{const o=JSON.parse(new TextDecoder().decode(await pipe(un8(h),new DecompressionStream('deflate-raw')))),l=LG[o[0]]?o[0]:2;if(!DEC[o[1]])return;const n=String(o[2]||'').slice(0,1500),q=String(o[3]||'').slice(0,3000),w=[];w[l]=q;if(!s.on){s.lang=l;s.lg=true}
- s.dec={type:o[1],note:n,noteT:q?w:null,weeks:String(+o[4]||4),ck:!!o[5],t:+o[6]||Date.now()};s.prog={step:0,why:''};s.role='mom';s.nav=s.on?['home']:[];s.page='next';draw()}catch{}}
-async function openDemo(x){SH={demo:1,exp:Infinity};document.body.classList.add('share');s=seed();s.role='doc';s.sent=null;s.talk=[];shMsg='기록을 불러오는 중입니다.';draw();
- try{const o=await unpack(x);if(!(o.exp>0))throw 0;SH.exp=o.exp;if(Date.now()>=o.exp){SH.exp=0;tick();return}s.lang=o.lang;s.sent=o.sent;shMsg='';draw()}catch{shMsg='QR코드의 내용을 읽지 못했습니다. 새 QR코드를 찍어 주세요.';draw()}}
-// 로그인 없이 열리는 주소. 웹에 올린 앱은 자기 주소를 쓴다. 빈 글자는 원래 방식(암호화 저장)
-const PUB='https://moatodak.vercel.app/',OUT=/^https?:$/.test(location.protocol)&&!/claude|anthropic/.test(location.hostname),host=()=>s.host??(OUT?location.origin+location.pathname:PUB);
-async function share(){if(host()){qrErr=false;try{const exp=Date.now()+LIFE;s.share={demo:1,exp,url:host()+'#dd-'+await pack(s.sent,exp)}}catch{qrErr=true}draw();return}
-qrErr=false;busy=true;draw();try{await dbReady;if(!db)throw 0;const c=mk(),{id,key}=await derive(c),code=c.slice(0,4)+'-'+c.slice(4),exp=Date.now()+LIFE;await db.doc('shares/'+id).set(await lock(key,{exp,lang:s.lang,sent:s.sent}));s.share={id,key,exp,code};listen()}catch{qrErr=true}busy=false;draw()}
-function drop(){const x=s.share;unsub?.();unsub=null;s.share=null;if(x&&!x.demo)dbReady.then(()=>wipe(x.id))}
-// 의사가 자기 기기에서 정한 조치를 받는다
-function listen(){unsub?.();unsub=null;const x=s.share;if(!db||!x||x.demo)return;unsub=db.doc('replies/'+x.id).onSnapshot(async n=>{if(!n.exists)return;try{const o=await unlock(x.key,n.data());if(s.share?.id!==x.id||!DEC[o.dec?.type]||s.dec?.t===o.dec.t)return;s.dec=o.dec;s.judge=o.judge||{};s.prog={step:0,why:''};s.nav=['home'];s.page='next';draw()}catch{}},()=>{})}
-function tick(){const x=SH||s?.share;if(!x)return;if(Date.now()>=x.exp){if(SH){if(!SH.dead){SH.dead=true;s.sent=s.dec=null;s.df={type:'',note:'',weeks:'4',ck:true};if(!SH.demo)wipe(SH.id);draw()}}else{drop();draw()}return}document.querySelectorAll('[data-left]').forEach(n=>n.textContent=left(+n.dataset.left))}
-setInterval(tick,5000);document.addEventListener('visibilitychange',tick);addEventListener('pageshow',tick);addEventListener('focus',tick);
-const DEMO=/^#dd-([\w-]{20,})$/;
-const HASH=/^#dr-([a-f0-9]{12})-([a-f0-9]{32})$/;
-async function openShare(h){SH={id:h[1],key:h[2],exp:Infinity};document.body.classList.add('share');s=seed();s.role='doc';s.sent=null;s.talk=[];shMsg='기록을 불러오는 중입니다.';draw();
- try{await dbReady;if(!db){shMsg='열 수 없습니다. 이 기기에서 Claude에 로그인한 뒤 QR코드를 다시 찍어 주세요.';draw();return}
- const n=await db.doc('shares/'+SH.id).get();if(!n.exists){shMsg='';SH.dead=true;draw();return}
- const o=await unlock(SH.key,n.data());SH.exp=o.exp;if(Date.now()>=o.exp){SH.exp=0;tick();return}s.lang=o.lang;s.sent=o.sent;shMsg='';draw();
- db.doc('shares/'+SH.id).onSnapshot(n=>{if(!n.exists&&!n.metadata?.fromCache&&!SH.dead){SH.dead=true;s.sent=s.dec=null;s.df={type:'',note:'',weeks:'4',ck:true};draw()}},()=>{})}catch{shMsg='기록을 열지 못했습니다. 인터넷 연결을 확인하고 QR코드를 다시 찍어 주세요.';draw()}}
+ return `<div class="box sky"${m?'':' lang="ko"'}>${x?`<b>${m?'<span style="color:var(--alert)">'+t('qro')+'</span>':'휴대폰이나 태블릿으로 찍으면 이 화면이 열립니다'}</b><div class="qr" role="img" aria-label="QR">${qrSvg(`${location.origin}/d#dr-${x.id}-${x.key}`)}</div><p>${w('qrp')}</p><p class="b">${w('qrl')} <span data-left="${x.exp}">${left(x.exp)}</span></p>${shNote==='z'?`<p class="b" role="alert" style="color:var(--alert)">${w('qrz')}</p>`:''}<button class="bt" data-a="unshare" ${shNote==='w'?'disabled':''}>${w('qrx')}</button>`:`${shNote==='y'?`<p class="b" role="status">${w('qry')}</p>`:''}<b>${w('qrb')}</b><p>${w('qrp')}</p><button class="bt p" data-a="share" ${s.sent&&s.consent&&!busy?'':'disabled'}>${w('qrb')}</button>${qrErr?`<p class="b" role="status">${w('qrf')}</p>`:''}`}</div>`}
+async function share(){if(busy)return;const me=s,key=rnd(16),cancel=rnd(16);qrErr=false;shNote='';busy=true;draw();
+ try{const o=await api('POST','',{...await lock(key,{lang:s.lang,sent:s.sent}),cancel}),x={id:o.id,key,cancel,exp:Date.now()+o.left};if(s===me)s.share=x;else{s.bin.push(binOf(x));flush()}}catch{qrErr=true}busy=false;draw()}
+const cancelShare=x=>api('DELETE','?id='+x.id,null,{'x-cancel':x.cancel});
+// 보호자가 직접 취소: 서버가 지웠다고 답한 뒤에만 없앴다고 말한다
+async function unshare(){const x=s.share;if(!x)return;shNote='w';draw();const me=s;try{await cancelShare(x);for(const k of [s,...s.kids])if(k.share?.id===x.id)k.share=null;if(s===me)shNote='y'}catch{if(s===me)shNote='z'}draw()}
+// 새로 보내거나 처음부터 시작할 때: 옛 공유는 지울 목록에 넣고 될 때까지 다시 시도한다
+function drop(){const x=s.share;s.share=null;shNote='';if(x){s.bin.push(binOf(x));flush()}}
+const binOf=x=>({id:x.id,cancel:x.cancel,exp:x.exp});
+async function flush(){for(const x of [...s.bin||[]]){if(Date.now()<x.exp)try{await cancelShare(x)}catch{continue}s.bin=s.bin.filter(y=>y.id!==x.id);keep()}if(s.page==='wiped')draw()}
+function die(){if(SH.dead)return;SH.dead=true;SH.key='';s.sent=null;s.talk=[];s.dtx=s.mt='';draw()}
+// 몇 초마다 공유가 살아 있는지 서버에 묻는다. 의사가 앱으로 보내는 답은 없다
+async function poll(){const x=SH||s?.share;if(polling||document.hidden||!x?.id||x.dead||x.wait||(SH&&!s.sent))return;polling=true;
+ try{await api('GET','?id='+x.id+'&alive=1')}catch(v){if(v.status===404){if(SH===x)die();else if(!SH&&s.share===x){s.share=null;draw()}}}polling=false}
+function tick(){const x=SH||s?.share;if(!SH&&s?.bin?.length)flush();if(!SH)for(const k of s?.kids||[])if(k.share&&Date.now()>=k.share.exp)k.share=null;if(!x)return;if(Date.now()>=x.exp){if(SH)die();else{s.share=null;draw()}return}document.querySelectorAll('[data-left]').forEach(n=>n.textContent=left(+n.dataset.left))}
+setInterval(tick,5000);setInterval(poll,3000);for(const [o,v] of [[document,'visibilitychange'],[window,'pageshow'],[window,'focus']])o.addEventListener(v,()=>{tick();poll()});
+// 의사 전용 주소 /d: 이 기기에 저장된 보호자 기록을 읽지도 쓰지도 않는다
+const HASH=/^#dr-([a-f0-9]{24})-([a-f0-9]{32})$/;
+async function openShare(h){const me=SH={id:h?.[1],key:h?.[2],exp:Infinity,wait:!!h};document.body.classList.add('share');s=seed();s.role='doc';s.sent=null;s.talk=[];shMsg=h?'기록을 불러오는 중입니다.':'보호자 휴대폰에 나온 QR코드를 찍으면 기록이 열립니다.';draw();if(!h)return;
+ try{const n=await api('GET','?id='+me.id),o=await unlock(me.key,n);if(SH!==me)return;me.wait=false;me.exp=Date.now()+n.left;s.lang=LG[o.lang]?o.lang:2;s.sent=o.sent;shMsg='';draw()}
+ catch(v){if(SH!==me)return;me.wait=false;if(v.status===404){die();return}s.sent=null;shMsg='기록을 열지 못했습니다. 인터넷 연결을 확인하고 다시 불러오거나 QR코드를 다시 찍어 주세요.';draw()}}
 // 의사 휴대폰 한 대를 가운데 두고 의사와 보호자가 번갈아 쓰는 통역
 function oneTalk(){const l=LG[L()],ko=L()===2,lines=s.talk.map(m=>{const d=m.w==='doc',a=m.tri?m.tri[d?L():2]:m.out,b=m.tri?m.tri[d?2:L()]:m.src;return `<div class="msg ${d?'me':''}" style="max-width:100%;justify-self:stretch"><span class="m b">${d?'의사 → 보호자':'보호자 → 의사'}</span>${m.wait?'<span>옮기는 중…</span>':a?`<b lang="${d?l:'ko'}" style="font-size:20px;line-height:30px">${e(a)}</b>`:'<span class="b">옮기지 못했습니다. 다누리콜센터 1577-1366으로 통역을 연결해 주세요.</span>'}<span class="m" lang="${d?'ko':l}">${e(b)}</span>${m.back&&m.back!==m.src&&!ko?`<span class="m" lang="${d?'ko':l}">${d?'보호자에게 이렇게 전해집니다:':t('chkb')} ${e(m.back)}</span>`:''}${m.unsure?`<span class="m b">뜻 확인 필요: ${e(m.unsure)}</span>`:''}</div>`}).join('');
- return `<div class="scr"><div class="st"><h2>진료 통역</h2><p class="m">이 휴대폰을 보호자와 함께 보면서 쓰세요. 보호자의 언어는 ${LK[L()]}입니다.</p></div>${lines?`<div class="st" role="log">${lines}</div>`:''}
-<div class="box st"><b>의사</b><textarea id="dtx" style="min-height:70px" aria-label="보호자에게 할 말" placeholder="보호자에게 할 말을 한국어로 쓰세요">${e(s.dtx)}</textarea><div class="row"><button class="bt p" data-a="say:doc" ${tb?'disabled':''}>${tb?'옮기는 중…':'옮겨서 보여주기'}</button>${SR?btn('mic:dtx',rec?'그만 듣기':'말로 하기',!!rec):''}</div></div>
-<div class="box sky st" lang="${l}"><b>${LN[L()]}</b><textarea id="mt" style="min-height:70px" aria-label="${t('tkph')}" placeholder="${t('tkph')}">${e(s.mt)}</textarea><div class="row"><button class="bt p" data-a="say:mom" ${tb?'disabled':''}>${tb?t('tring'):t('tks')}</button>${SR?btn('mic:mt',rec?t('stop'):t('mic'),!!rec):''}</div></div>
+ return `<div class="scr"><div class="st"><h2>진료 통역</h2><p class="m">이 휴대폰을 보호자와 함께 보면서 쓰세요. 보호자의 언어는 ${LK[L()]}입니다.</p></div><p class="box b">AI가 번역했습니다. 틀릴 수 있습니다. 약과 용량은 다시 확인해 주세요.</p>${ko?'':`<p class="box b" lang="${l}">${t('aiw')}</p>`}${lines?`<div class="st" role="log">${lines}</div>`:''}
+<div class="box st"><b>의사</b><textarea id="dtx" maxlength="1500" style="min-height:70px" aria-label="보호자에게 할 말" placeholder="보호자에게 할 말을 한국어로 쓰세요">${e(s.dtx)}</textarea><div class="row"><button class="bt p" data-a="say:doc" ${tb?'disabled':''}>${tb?'옮기는 중…':'옮겨서 보여주기'}</button>${SR?btn('mic:dtx',rec?'그만 듣기':'말로 하기',!!rec):''}</div></div>
+<div class="box sky st" lang="${l}"><b>${LN[L()]}</b><textarea id="mt" maxlength="1500" style="min-height:70px" aria-label="${t('tkph')}" placeholder="${t('tkph')}">${e(s.mt)}</textarea><div class="row"><button class="bt p" data-a="say:mom" ${tb?'disabled':''}>${tb?t('tring'):t('tks')}</button>${SR?btn('mic:mt',rec?t('stop'):t('mic'),!!rec):''}</div></div>
 ${s.talk.length?`<div>${btn('clr','대화 지우기')}</div>`:''}<div class="st"><h3>바로 쓰는 말</h3><div class="row">${QP.doc.map((q,i)=>btn('qp:doc:'+i,q[2])).join('')}</div></div>${ko?'':`<div class="st" lang="${l}"><h3>${t('tkq')}</h3><div class="row">${QP.mom.map((q,i)=>btn('qp:mom:'+i,q[L()])).join('')}</div></div>`}<p class="box">약 용량, 알레르기, 수술, 동의서는 AI 번역만으로 확정하지 말고 통역사와 다시 확인해 주세요. 다누리콜센터 1577-1366, 24시간.</p></div>`}
-function docTalk(){if(SH)return oneTalk();return `<div class="scr"><div class="st"><h2>진료 통역</h2><p class="m">한국어로 말하거나 쓰면 보호자 휴대폰에 ${LN[L()]} 문장으로 나타납니다.</p></div>${chat('doc')}<div class="st"><textarea id="dtx" style="min-height:70px" aria-label="보호자에게 할 말" placeholder="보호자에게 할 말을 쓰세요">${e(s.dtx)}</textarea><div class="row"><button class="bt p" data-a="say:doc" ${tb?'disabled':''}>${tb?'옮기는 중…':'옮겨서 보호자에게 보여주기'}</button>${SR?btn('mic:dtx',rec?'그만 듣기':'말로 하기',!!rec):''}${s.talk.length?btn('clr','대화 지우기'):''}</div></div><div class="st"><h3>바로 쓰는 말</h3><div class="row">${QP.doc.map((q,i)=>btn('qp:doc:'+i,q[2])).join('')}</div></div><p class="box">약 용량, 알레르기, 수술, 동의서는 AI 번역만으로 확정하지 말고 통역사와 다시 확인해 주세요. 다누리콜센터 1577-1366, 24시간.</p></div>`}
+function docTalk(){if(SH)return oneTalk();return `<div class="scr"><div class="st"><h2>진료 통역</h2><p class="m">한국어로 말하거나 쓰면 보호자 휴대폰에 ${LN[L()]} 문장으로 나타납니다.</p></div><p class="box b">AI가 번역했습니다. 틀릴 수 있습니다. 약과 용량은 다시 확인해 주세요.</p>${chat('doc')}<div class="st"><textarea id="dtx" maxlength="1500" style="min-height:70px" aria-label="보호자에게 할 말" placeholder="보호자에게 할 말을 쓰세요">${e(s.dtx)}</textarea><div class="row"><button class="bt p" data-a="say:doc" ${tb?'disabled':''}>${tb?'옮기는 중…':'옮겨서 보호자에게 보여주기'}</button>${SR?btn('mic:dtx',rec?'그만 듣기':'말로 하기',!!rec):''}${s.talk.length?btn('clr','대화 지우기'):''}</div></div><div class="st"><h3>바로 쓰는 말</h3><div class="row">${QP.doc.map((q,i)=>btn('qp:doc:'+i,q[2])).join('')}</div></div><p class="box">약 용량, 알레르기, 수술, 동의서는 AI 번역만으로 확정하지 말고 통역사와 다시 확인해 주세요. 다누리콜센터 1577-1366, 24시간.</p></div>`}
 function draw(){const f=document.activeElement?.id,y=$('doc').querySelector('.scr')?.scrollTop||0;
  $('main').dataset.r=document.body.dataset.r=SH?'doc':s.role;$('sw').innerHTML=s.role==='mom'||s.role==='doc'?btn('role:mom','보호자 화면',s.role==='mom')+btn('role:doc','의사 화면',s.role==='doc'):btn('role:mom','보호자 화면으로 돌아가기');fit();
- mom();doc();$('ops').innerHTML=`${btn('reset','처음부터 다시 시작')}${btn('sample','예시 아이로 채우기')}<b>AI 번역과 신호 찾기</b> ${btn('aioff',s.aiOff?'꺼짐, 다시 켜기':'켜짐, 끄기',s.aiOff)}<span class="m">오류로 신고된 번역 ${s.recs.filter(r=>r.err).length}건. 꺼도 기록, 규칙 신호, 의사 화면은 그대로 작동합니다.</span>`;$('appqr').innerHTML=host()?`<b>이 앱을 여는 QR코드</b><p class="m">찍으면 로그인 없이 자기 휴대폰에서 앱을 처음부터 써 볼 수 있습니다.</p><div class="qr" style="justify-self:start">${qrSvg({url:host()})}</div>`:'';if(document.activeElement!==$('host'))$('host').value=host()||'';const z=$('doc').querySelector('.scr');if(z)z.scrollTop=y;if(f&&$(f))$(f).focus({preventScroll:true});keep()}
+ mom();doc();$('ops').innerHTML=`${btn('reset','처음부터 다시 시작')}${btn('sample','예시 아이로 채우기')}<b>AI 번역과 신호 찾기</b> ${btn('aioff',s.aiOff?'꺼짐, 다시 켜기':'켜짐, 끄기',s.aiOff)}<span class="m">오류로 신고된 번역 ${s.recs.filter(r=>r.err).length}건. 꺼도 기록, 규칙 신호, 의사 화면은 그대로 작동합니다.</span>`;$('appqr').innerHTML=`<b>이 앱을 여는 QR코드</b><p class="m">찍으면 자기 휴대폰에서 앱을 처음부터 써 볼 수 있습니다. 아이의 기록은 들어 있지 않습니다.</p><div class="qr" style="justify-self:start">${qrSvg(location.origin+'/')}</div>`;const z=$('doc').querySelector('.scr');if(z)z.scrollTop=y;const mx=$('doc').querySelector('.scroll');if(mx)mx.scrollLeft=1e4;if(f&&$(f))$(f).focus({preventScroll:true});keep()}
 const R=i=>s.recs.find(r=>r.id===i),touch=()=>{s.dirty=true};
-const jsonAI=async(k,d)=>{if(!ai||s.aiOff)throw 0;if(!ai.web)return ai.json(PROMPTS[k](d),{modelTier:'default'});const r=await fetch('api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({k,d})});if(!r.ok)throw 0;return r.json()};
+// 국외 AI 전송에 동의하기 전에는 글을 보내지 않는다. 의사 기기에서는 보호자가 동의하고 만든 QR로만 들어온다
+const jsonAI=async(k,d)=>{if(!ai||s.aiOff||!(SH||s.ag[3]))throw 0;const r=await fetch('/api/ai',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({k,d})});if(!r.ok)throw 0;return r.json()};
 async function translate(auto){
- const todo=s.recs.filter(r=>!r.skip&&!r.ko);if(busy||!todo.length||(auto&&(!ai||s.aiOff)))return;const was=sig();busy=true;msg='';draw();
+ let sz=0;const me=s,all=s.recs.filter(r=>!r.skip&&!r.ko),todo=all.filter((r,i)=>i<8&&((sz+=r.text.length)<=3000||!i));let done=0;if(busy||!todo.length||(auto&&(!ai||s.aiOff)))return;const was=sig();busy=true;msg='';draw();
  const src=new Map(todo.map(r=>[r.id,r.text]));
  try{const out=await jsonAI('notes',todo.map(r=>({id:r.id,language:LG[r.lg],text:r.text})));
   if(!Array.isArray(out))throw 0;let n=0;
-  for(const o of out){const r=R(String(o?.id));if(!r||r.text!==src.get(r.id)||!o.ko||!o.back)continue;Object.assign(r,{brief:String(o.brief||o.ko),ko:String(o.ko),back:String(o.back),unsure:String(o.unsure||''),signs:(Array.isArray(o.signs)?o.signs:[]).filter(g=>g&&(g.rule==='lost'||g.rule in MIN)).map(g=>({rule:g.rule,src:String(g.src||''),ko:String(g.ko||'')})),ok:false});n++}
-  if(n<todo.length)msg=t('trfail');touch()
- }catch{if(!auto)msg=t('trfail')}busy=false;if(auto&&['home','log','result','send'].includes(s.page)&&sig().some(x=>!was.includes(x)))A.signal();draw();if(auto&&s.recs.some(r=>!r.skip&&!r.ko&&!src.has(r.id)))translate(1)}
+  for(const o of out){const r=me.recs.find(r=>r.id===String(o?.id));if(!r||r.text!==src.get(r.id)||!o.ko||!o.back)continue;Object.assign(r,{brief:String(o.brief||o.ko),ko:String(o.ko),back:String(o.back),unsure:String(o.unsure||''),signs:(Array.isArray(o.signs)?o.signs:[]).filter(g=>g&&(g.rule==='lost'||Object.hasOwn(MIN,g.rule))).map(g=>({rule:g.rule,src:String(g.src||''),ko:String(g.ko||'')})),ok:false});n++}
+  done=n;if(s===me){if(n<todo.length)msg=t('trfail');touch()}
+ }catch{if(!auto&&s===me)msg=t('trfail')}busy=false;if(s!==me){draw();return}if(auto&&['home','log','result','send'].includes(s.page)&&sig().some(x=>!was.includes(x)))A.signal();draw();if((done||auto)&&s.recs.some(r=>!r.skip&&!r.ko&&!src.has(r.id))&&(done||all.length===todo.length))translate(auto)}
 async function say(w){const k=w==='mom'?'mt':'dtx',src=s[k].trim();if(!src||tb)return;rec?.stop();const lg=w==='mom'?L():2,to=w==='mom'?2:L(),m={w,src,lg,out:'',back:'',unsure:''};s.talk.push(m);s[k]='';
  if(lg===to){m.out=m.back=src;draw();return}
  tb=m.wait=true;draw();
  try{const o=await jsonAI('say',{who:w,from:LG[lg],to:LG[to],text:src});if(o?.out){m.out=String(o.out);m.back=String(o.back||'');m.unsure=String(o.unsure||'')}}catch{}
  m.wait=tb=false;draw()}
-async function decide(){const z=s.df;busy=true;draw();let nt=null;
- if(z.note.trim())try{const o=await jsonAI('note',z.note);if(o?.[LG[L()]]||L()===2)nt=LG.map(l=>l==='ko'?z.note:o?.[l]?String(o[l]):'')}catch{}
- s.dec={type:z.type,note:z.note.trim(),noteT:nt,weeks:z.weeks||'4',ck:z.ck,t:Date.now()};s.prog={step:0,why:''};s.nav=['home'];s.page='next';if(SH?.demo){SH.ret='';try{SH.ret=(host()||location.origin+location.pathname)+'#dc-'+u8(await pipe(new TextEncoder().encode(JSON.stringify([L(),s.dec.type,s.dec.note,nt?.[L()]||'',s.dec.weeks,s.dec.ck?1:0,s.dec.t])),new CompressionStream('deflate-raw')))}catch{}}else if(SH){shMsg='';try{if(SH.dead||Date.now()>=SH.exp)throw 0;const c=await lock(SH.key,{exp:SH.exp,dec:s.dec,judge:s.judge});await db.doc('replies/'+SH.id).set(c);if(!(await db.doc('shares/'+SH.id).get()).exists){SH.dead=true;s.sent=s.dec=null;wipe(SH.id)}}catch{s.dec=null;shMsg='이 기기에서는 보내지 못했습니다. 진료실 화면에서 조치를 정해 주세요.'}}busy=false;draw();if(SH?.demo&&s.dec)$('decb')?.scrollIntoView({block:'start',behavior:'smooth'})}
-function mic(k){if(rec){rec.stop();return}try{const r=new SR();r.lang=k==='dtx'?LOC[2]:LOC[L()];r.onresult=v=>{const o=k?s:s.dr,f=k||'text';o[f]=(o[f]+' '+[...v.results].slice(v.resultIndex).map(x=>x[0].transcript).join(' ')).trim();draw()};r.onerror=x=>{if(x.error!=='no-speech'&&x.error!=='aborted')msg=t('nomic')};r.onend=()=>{rec=null;draw()};rec=r;msg='';r.start()}catch{rec=null;msg=t('nomic')}draw()}
+function mic(k){if(rec){rec.stop();return}try{const r=new SR();r.lang=k==='dtx'?LOC[2]:LOC[L()];r.onresult=v=>{const o=k?s:s.dr,f=k||'text';o[f]=(o[f]+' '+[...v.results].slice(v.resultIndex).map(x=>x[0].transcript).join(' ')).trim().slice(0,1500);draw()};r.onerror=x=>{if(x.error!=='no-speech'&&x.error!=='aborted')msg=t('nomic')};r.onend=()=>{rec=null;draw()};rec=r;msg='';r.start()}catch{rec=null;msg=t('nomic')}draw()}
 const setAns=(q,k)=>{const old=s.chk[q],n=Date.now();if(old&&old!==k&&s.chkT[q]&&iso(s.chkT[q])!==iso(n))s.hist.push({q,from:old,to:k,t0:s.chkT[q],t:n});if(!old||iso(s.chkT[q]||n)!==iso(n)||!s.chkT[q])s.chkT[q]=n;const h=s.hist.find(h=>h.q===q&&iso(h.t)===iso(n));if(h)h.to=k;s.chk[q]=k;touch()};
 const step=()=>{if(s.qi<s.qs.length-1)s.qi++;else{gf={};s.nav=['home'];s.page='grow'}};
+function toKid(k){if(k.kid===s.kid)return;const kids=[parkOf(s),...s.kids.filter(x=>x.kid!==k.kid)];wear(k,kids);s.nav=[];s.page='home'}
+function addKid(b){const kids=allKids();wear({...parkOf(b),kid:newId()},kids)}
+// 모두 지우기: 이 휴대폰의 기록부터 지우고, 의사에게 보낸 사본은 서버가 지웠다고 답할 때까지 다시 시도한다
+async function wipeAll(){const l=s.lang,b=[...s.bin,...allKids().filter(k=>k.share).map(k=>binOf(k.share))].map(binOf);rec?.stop();s=blank();s.lang=l;s.lg=true;s.bin=b;s.page='wiped';gf={};undo=null;pop=ask=null;wok=false;edit=hit=msg=shNote='';qrErr=false;wiping=b.length>0;try{localStorage.removeItem(KEY)}catch{}draw();await flush();wiping=false;draw()}
 const A={
+kgo(i){const k=s.kids.find(k=>k.kid===i);if(k){toKid(k);setTimeout(()=>translate(1))}else root('home')},kask(i){ask=i||null},
+kadd(){if(s.kids.length>5)return;const r=s.child.rel,b=blank();b.child.rel=r;addKid(b);s.adding=1;s.nav=['kids'];s.page='consent'},
+kdel(i){ask=null;const x=allKids().find(k=>k.kid===i);if(!x)return;if(!s.kids.length){wipeAll();return 1}if(x.share)s.bin.push(binOf(x.share));if(i===s.kid){const [k,...rest]=s.kids;wear(k,rest);s.nav=['home'];s.page='kids'}else s.kids=s.kids.filter(k=>k.kid!==i);flush()},
+wok(){wok=!wok},wipe(){if(!wok)return;wipeAll();return 1},restart(){const b=s.bin;s=blank();s.bin=b;last='';fkey='';fin=true},
 lng(i){s.lang=+i;s.lg=true;msg=''},rel(i){s.child.rel=+i;touch()},doc(i){pop=+i},pop(){pop=null},agree(i){s.ag[i]=true;pop=null},pick(k){openPick(k);return 1},
-next(){const p=s.page;if(s.on&&p==='lang')return root('home');if(s.on&&p==='body')return root('home');if(p==='welcome'){const r=s.child.raw,g={};if(!r.nonow){if(r.h!==undefined)g.h=r.h;if(r.w!==undefined)g.w=r.w}if(!s.growth.length&&Object.keys(g).length){s.growth.push({d:iso(Date.now()),...g});syncG()}s.on=true;return root('home')}go({lang:'rel',rel:'consent',consent:'baby',baby:'body',body:'now',now:'welcome'}[p])},
-back(){if(s.page==='q'&&s.qi>0){s.qi--;return}s.page=s.nav.pop()||(s.on?'home':'lang');msg=edit=hit='';pop=null},
-page(k){if(k==='worry'&&!s.dr.text)s.dr={dom:s.dr.dom,kind:'wor',text:'',lost:''};go(k);if(k==='send')setTimeout(()=>translate(1))},root(k){root(k)},signal(){if(s.page!=='signal')go('signal')},
-sample(){drop();const h=s.host,l=s.lg?s.lang:0;s=seed();s.host=h;s.lang=l;s.lg=true;gf={};undo=null},
-q0(){s.qs=queue();s.qi=0;go('q')},qa(k){setAns(s.qs[s.qi],k);step()},qskip(){step()},
-addgrow(){gf={d:iso(Date.now())};go('addgrow')},gsave(){const g=gform();if(!g)return;s.growth.push(g);syncG();gf={};if(s.page==='grow')s.page='result';else A.back()},gskip(){gf={};s.page='result'},gdel(i){s.growth.splice(+i,1);syncG()},
+next(){const p=s.page;if(p==='consent'){if(!agAll())return;s.agt=Date.now()}if(s.on&&(p==='lang'||(p==='consent'&&!s.adding)))return root('home');if(s.on&&p==='body'){s.adding=0;return root('home')}if(p==='welcome'){const r=s.child.raw,g={};if(!r.nonow){if(r.h!==undefined)g.h=r.h;if(r.w!==undefined)g.w=r.w;if(g.h!==undefined&&r.ly!==undefined)g.ly=r.ly}if(!s.growth.length&&Object.keys(g).length){s.growth.push({d:iso(Date.now()),...g});syncG()}s.on=true;return root('home')}go({lang:'rel',rel:'consent',consent:'baby',baby:'body',body:'now',now:'welcome'}[p])},
+back(){ask=null;wok=false;if(s.page==='q'&&s.qi>0){s.qi--;return}if(s.adding&&s.page==='consent'){const [k,...r]=s.kids;wear(k,r);s.nav=['home'];s.page='kids';return}s.page=s.nav.pop()||(s.on?'home':'lang');msg=edit=hit='';pop=null},
+page(k){if(k==='worry'&&!s.dr.text)s.dr={kind:'wor',text:'',lost:''};go(k);if(k==='send')setTimeout(()=>translate(1))},root(k){root(k)},ckdone(k){s.child.ckd=+k},signal(){if(s.page!=='signal')go('signal')},
+sample(){if(s.on&&hasData()&&s.kids.length<5){addKid(seed());s.nav=[];s.page='home';return}drop();const b=s.bin,l=s.lg?s.lang:0,k=s.kids;s=seed();s.kids=k;s.kid=newId();s.bin=b;s.lang=l;s.lg=true;gf={};undo=null},
+q0(){s.qs=queue();s.qi=0;if(s.qs.length)go('q');else A.page('worry')},qa(k){setAns(s.qs[s.qi],k);step()},qskip(){step()},
+addgrow(){gf={d:iso(Date.now())};go('addgrow')},gsave(){const g=gform();if(!g)return;const ed=s.growth[gf.ei];if(ed){g.ok=1;s.growth[gf.ei]=g}else s.growth.push(g);syncG();gf={};s.gnx=s.page==='grow'?'result':'';const a=growNow().some(v=>v.g===g);
+ if(a&&!g.ok){s.gi=s.growth.indexOf(g);s.page='recheck'}else if(ed){s.nav=['home'];s.page=a?'gal':'curve'}else if(s.gnx)s.page='result';else A.back()},
+sex(k){s.child.sex=s.child.sex===k?'':k;touch()},gly(v){gf.ly=+v},nly(v){s.child.raw.ly=+v},gk(k){s.gk=k},gask(i){s.gi=+i;s.gnx='';go('recheck')},
+gsame(){const g=s.growth[s.gi];if(g)g.ok=1;touch();s.nav=['home'];s.page='gal'},gedit(){const g=s.growth[s.gi];gf={d:g.d,h:g.h,w:g.w,c:g.c,ly:g.ly,ei:s.gi};s.page='addgrow'},glater(){if(s.gnx)s.page='result';else root('home')},gskip(){gf={};s.page='result'},gdel(i){s.growth.splice(+i,1);syncG()},
 photo(){if(s.photo){pop='photo';return}$('file').click();return 1},repick(){pop=null;$('file').click()},delphoto(){pop=null;delete s.photo},
 lostrow(){const d=s.dr;if(d.lost==='yes')d.lost='';else{d.lost='yes';d.kind='wor'}},
-role(k){s.role=k;setTimeout(()=>scrollTo(0,0))},cost(){s.cost=!s.cost},band(k){s.band=+k===band(cor(s.child))?0:+k;hit=''},only(){s.only=!s.only},dv(k){s.dv=k},jd(c,d,j){const k=c+d;s.judge[k]=s.judge[k]===j?'':j},jump(){$('act').scrollIntoView({block:'start'});return 1},err(i){for(const l of[s.sent.recs,s.recs]){const r=l.find(r=>r.id===i);if(r)r.err=!r.err}},aioff(){s.aiOff=!s.aiOff},clr(){s.talk=[]},say(w){say(w);return 1},qp(w,i){s.talk.push({w,tri:QP[w][i]});if(SH)setTimeout(()=>$('doc').scrollIntoView());else if(w==='mom')setTimeout(()=>{$('screen').scrollTop=0})},
-dom(k){s.dr.dom=k},kind(k){s.dr.kind=k},lost(k){s.dr.lost=k},mic,
-save(){const d=s.dr,was=sig(),x=x_(),tx0=d.text.trim();if(!d.lost||(!tx0&&d.lost!=='yes')){msg=t('need');return}rec?.stop();const fx=!tx0&&{text:x.lost,brief:H.ko.lost,ko:H.ko.lost,back:x.lost,ok:true,signs:[{rule:'lost',src:x.lost,ko:H.ko.lost}]};s.recs.unshift({id:'r'+Date.now(),t:Date.now(),dom:d.dom,kind:d.kind,lost:d.lost,text:tx0,lg:L(),brief:'',ko:'',back:'',unsure:'',ok:false,skip:false,...fx});s.dr={...d,text:'',lost:''};touch();const nw=sig().some(x=>!was.includes(x))||d.lost==='yes';root('log');if(nw)go('signal');setTimeout(()=>translate(1))},
+role(k){s.role=k;setTimeout(()=>scrollTo(0,0))},cost(){s.cost=!s.cost},band(k){s.band=+k===kb(cor(s.child))?.[0]?0:+k;hit=''},only(){s.only=!s.only},dv(k){s.dv=k},err(i){for(const l of[s.sent.recs,s.recs]){const r=l.find(r=>r.id===i);if(r)r.err=!r.err}},aioff(){s.aiOff=!s.aiOff},clr(){s.talk=[]},say(w){say(w);return 1},qp(w,i){s.talk.push({w,tri:QP[w][i]});if(SH)setTimeout(()=>$('doc').scrollIntoView());else if(w==='mom')setTimeout(()=>{$('screen').scrollTop=0})},
+kind(k){s.dr.kind=k},lost(k){s.dr.lost=k},mic,
+save(){const d=s.dr,was=sig(),x=x_(),tx0=d.text.trim();if(!d.lost||(!tx0&&d.lost!=='yes')){msg=t('need');return}rec?.stop();const fx=!tx0&&{text:x.lost,brief:H.ko.lost,ko:H.ko.lost,back:x.lost,ok:true,signs:[{rule:'lost',src:x.lost,ko:H.ko.lost}]};s.recs.unshift({id:'r'+Date.now(),t:Date.now(),kind:d.kind,lost:d.lost,text:tx0,lg:L(),brief:'',ko:'',back:'',unsure:'',ok:false,skip:false,...fx});s.dr={...d,text:'',lost:''};touch();const nw=sig().some(x=>!was.includes(x))||d.lost==='yes';root('log');if(nw)go('signal');setTimeout(()=>translate(1))},
 del(i){const n=s.recs.findIndex(r=>r.id===i);undo=[n,s.recs[n]];s.recs.splice(n,1);touch()},undo(){s.recs.splice(undo[0],0,undo[1]);undo=null;touch()},
-ans(q,k){const was=sig();if(s.chk[q]===k){delete s.chk[q];touch()}else setAns(q,k);hit=sig().some(x=>!was.includes(x))?q:''},
+ans(q,k){const was=sig();if(s.chk[q]===k){delete s.chk[q];s.hist=s.hist.filter(h=>h.q!==q||iso(h.t)!==iso(Date.now()));touch()}else setAns(q,k);hit=sig().some(x=>!was.includes(x))?q:''},
 tr(){translate();return 1},ok(i){R(i).ok=!R(i).ok;touch()},skip(i){R(i).skip=!R(i).skip;touch()},ed(i){edit=i},
 edok(i){const r=R(i),v=$('ed').value.trim();if(v&&v!==r.text)Object.assign(r,{text:v,lg:L(),ko:'',brief:'',back:'',unsure:'',signs:[],ok:false});edit='';touch()},
-cons(){s.consent=!s.consent},share(){share();return 1},unshare(){drop()},leave(){SH=null;shMsg='';document.body.classList.remove('share');boot(null,1);nudge();return 1},qrd(){s.qrd=!s.qrd},
-send(){drop();s.qrd=false;s.sent=snap(s);s.dirty=s.only=false;s.dv='sum';s.dec=null;s.df={type:'',note:'',weeks:'4',ck:true};s.prog={step:0,why:''};s.tm={on:0,last:0,log:s.tm.log};s.judge={};root('card');share()},
+cons(){s.consent=!s.consent},share(){share();return 1},unshare(){unshare();return 1},reopen(){openShare([0,SH.id,SH.key]);return 1},qrd(){s.qrd=!s.qrd},
+send(){drop();s.qrd=false;s.sent={...snap(s),q:1};s.view='';s.vi=0;s.dirty=s.only=false;s.dv='sum';s.tm={on:0,last:0,log:s.tm.log};root('card');share()},
 ked(i){edit='k'+i},kok(i){const r=s.sent.recs.find(r=>r.id===i),v=$('ed').value.trim();if(v&&v!==r.ko)Object.assign(r,{ko:v,brief:v.length>45?v.slice(0,44)+'…':v,fix:true,unsure:''});edit=''},
-dt(k){s.df.type=k;decMsg=false},ck(){s.df.ck=!s.df.ck},dec(){if(!s.df.type){decMsg=true;return}decMsg=false;decide();return 1},
-step(n){s.prog.step=+n},why(k){s.prog.why=s.prog.why===k?'':k},
+vadd(){const d=$('vday').value;if(!d||d>iso(Date.now())||(!s.child.nd&&s.child.birth&&d<s.child.birth)){msg=t('vie');return}addVisit(d);msg=t('viy')},vask(){addVisit(iso(s.sent.t))},vdel(d){s.visits=s.visits.filter(v=>v.d!==d);msg='';touch()},view(k){s.view=k},
+why(k){s.prog.why=s.prog.why===k?'':k},
 t0(){s.tm={on:Date.now(),last:0,log:s.tm.log};$('doc').querySelector('.scr').scrollTop=0},t1(){const x=Math.max(1,Math.round((Date.now()-s.tm.on)/1000));s.tm={on:0,last:x,log:[...(s.tm.log||[]),x]}},
-copy(_,b){const x=b.closest('.box').querySelector('p').textContent;navigator.clipboard?.writeText(x).then(()=>b.textContent=t('copied')).catch(()=>{});return 1},
-reset(_,b){if(b.dataset.y){drop();const h=s.host;s=blank();s.host=h;gf={};undo=null;last='';fkey='';fin=true}else{b.dataset.y=1;b.textContent='한 번 더 누르면 지워집니다';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터 다시 시작'},4000);return 1}}};
+reset(_,b){if(b.dataset.y){wipeAll();return 1}else{b.dataset.y=1;b.textContent='한 번 더 누르면 지워집니다';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터 다시 시작'},4000);return 1}}};
 document.addEventListener('click',v=>{const b=v.target.closest('[data-a]');if(!b){if(v.target.classList?.contains('doc')&&pop!==null){pop=null;draw()}return}if(b.disabled)return;const [k,...a]=b.dataset.a.split(':');if(!A[k](...(a.length?a:['']),b))draw()});
-document.addEventListener('input',v=>{const x=v.target;if(x.id==='txt')s.dr.text=x.value;else if(x.id==='mt'||x.id==='dtx')s[x.id]=x.value;else if(x.id==='note')s.df.note=x.value;else if(x.id==='weeks')s.df.weeks=x.value;else if(x.dataset.g){gf[x.dataset.g]=x.value;$('next').disabled=!gform();return}else if(x.id==='addr'){s.addr=x.value;const q=mapq(),m=$('maplink');$('mapq').textContent=q?'🔍 '+q:'';if(q){m.href='https://map.kakao.com/link/search/'+encodeURIComponent(q);m.removeAttribute('aria-disabled')}else{m.removeAttribute('href');m.setAttribute('aria-disabled','true')}}else if(x.dataset.c){s.child[x.dataset.c]=x.value;touch()}keep()});
-document.addEventListener('change',v=>{const x=v.target;if(x.id==='host'){let u='';try{const y=new URL(x.value.trim());if(/^https?:$/.test(y.protocol))u=y.origin+y.pathname}catch{}$('hm').textContent=!x.value.trim()?'원래 방식으로 돌아갔습니다.':u?'저장했습니다. 이제 QR코드를 새로 만들면 이 주소로 열립니다.':'https://로 시작하는 주소를 넣어 주세요.';drop();s.host=u;draw();return}if(x.dataset.r){s.child.raw[x.dataset.r]=x.checked;fold();draw()}else if(x.dataset.n){s.ag[x.dataset.n]=x.checked;draw()}else if(x.id==='region'){s.region=x.value;s.gu='';draw()}else if(x.id==='gu'){s.gu=x.value;draw()}else if(x.dataset.c)draw()});
-window.claude?.hot?.snapshot?.(()=>SH?null:s);
-dbReady=(async()=>{try{db=await window.claude?.use?.('db')||null}catch{}if(!db)return;try{const n=await db.collection('shares').where('exp','<',Date.now()).get();for(const d of n.docs)await wipe(d.id)}catch{}})();
-dbReady.then(()=>{if(!SH&&s?.share)listen()});
-// 다른 기기에서 만든 QR이 살아 있으면 코드 입력칸을 눈에 띄게 한다
-async function nudge(){await dbReady;if(!db||SH||s?.share)return;try{const n=await db.collection('shares').where('exp','>',Date.now()).get();if(n.docs.length&&!SH){nud=true;$('cf').classList.add('on');if(s&&!s.on&&innerWidth<=940&&s.page==='lang'&&!s.lg)s.role='code';if(s)draw();$('cm').textContent='QR코드를 찍고 오셨나요? QR코드 아래에 있는 코드 8자리를 입력하세요.'}}catch{}}
-nudge();
-$('cf').addEventListener('submit',async v=>{v.preventDefault();const c=norm($('code').value);if(c.length!==8){$('cm').textContent='코드는 8자리입니다. QR코드 아래에서 확인해 주세요.';return}
- $('cm').textContent='여는 중입니다.';try{await dbReady;if(!db){$('cm').textContent='이 기기에서 Claude에 로그인한 뒤 다시 열어 주세요.';return}const {id,key}=await derive(c);if(!(await db.doc('shares/'+id).get()).exists){$('cm').textContent='맞는 기록이 없습니다. 코드를 다시 확인하거나, 2시간이 지났다면 새 QR코드를 요청해 주세요.';return}$('code').value='';$('cm').textContent='';$('cf').classList.remove('on');openShare([0,id,key]);scrollTo(0,0)}catch{$('cm').textContent='열지 못했습니다. 인터넷 연결을 확인해 주세요.'}});
-addEventListener('hashchange',()=>{const h=location.hash.match(HASH);if(h)openShare(h);const g=location.hash.match(DEMO);if(g)openDemo(g[1]);const c=location.hash.match(DECH);if(c&&!SH)openDec(c[1])});
-if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.claude?.hot?.data);
-window.claude?.use?.('sample').then(x=>{ai=x}).catch(()=>{});
-// 웹에 따로 올린 앱은 함께 올린 서버(api/ai)로 번역한다
-if(OUT)fetch('api/ai').then(r=>r.ok?r.json():0).then(x=>{if(x?.ok&&!ai)ai={web:1};if(s)draw()}).catch(()=>{});
+document.addEventListener('input',v=>{const x=v.target;if(x.id==='txt')s.dr.text=x.value;else if(x.id==='mt'||x.id==='dtx')s[x.id]=x.value;else if(x.dataset.g){gf[x.dataset.g]=x.value;$('next').disabled=!gform();return}else if(x.id==='addr'){s.addr=x.value;const q=mapq(),m=$('maplink');$('mapq').textContent=q?'🔍 '+q:'';if(q){m.href='https://map.kakao.com/link/search/'+encodeURIComponent(q);m.removeAttribute('aria-disabled')}else{m.removeAttribute('href');m.setAttribute('aria-disabled','true')}}else if(x.dataset.c){s.child[x.dataset.c]=x.value;touch()}keep()});
+document.addEventListener('change',v=>{const x=v.target;if(x.dataset.r){s.child.raw[x.dataset.r]=x.checked;fold();draw()}else if(x.dataset.n){s.ag[x.dataset.n]=x.checked;draw()}else if(x.id==='region'){s.region=x.value;s.gu='';draw()}else if(x.id==='gu'){s.gu=x.value;draw()}else if(x.id==='g-d'){draw()}else if(x.id==='vi'){s.vi=+x.value;draw()}else if(x.dataset.c&&x.id!=='c-name')draw()}); // 이름 칸은 다시 그리지 않는다. 그리면 이름을 쓴 뒤 처음 누른 버튼이 먹히지 않는다
+document.addEventListener('toggle',v=>{if(v.target.id==='old')s.old=v.target.open},true);
+addEventListener('hashchange',()=>{const h=location.hash.match(HASH);if(h)openShare(h)});
+boot();if(!SH)INTRO.play(s.page==='lang'&&!s.lg?'ko':LG[L()]);
+// 번역 서버가 준비되었는지 확인한다
+fetch('/api/ai').then(r=>r.ok?r.json():0).then(x=>{ai=!!x?.ok;if(s)draw()}).catch(()=>{});
 }
 </script></body></html>
