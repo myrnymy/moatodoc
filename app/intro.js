@@ -8,7 +8,7 @@ const find=root=>{const hit=root.querySelector('svg.logo');if(hit)return hit;for
 const t0=Date.now();
 const wait=setInterval(()=>{
   const logo=find(document);
-  if(!logo){if(Date.now()-t0>8000){clearInterval(wait);boot.remove()}return}
+  if(!logo){if(Date.now()-t0>2500){clearInterval(wait);boot.remove()}return}
   if(document.visibilityState!=='visible')return;
   clearInterval(wait);run(logo);
 },40);

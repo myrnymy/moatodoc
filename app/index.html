@@ -232,7 +232,7 @@ body.share main{grid-template-columns:minmax(0,900px);justify-content:center;dis
 <p class="m">아이와 기록은 모두 지어낸 예시입니다. 입력한 내용은 이 브라우저에 저장되고 실제 병원으로 전송되지 않습니다. 소아청소년과 지도 버튼을 누르면 적은 주소가 동과 호수를 뺀 채 카카오맵 검색어로 전달됩니다. QR코드를 만들면 암호화한 사본이 이 페이지의 저장소에 올라가며, 열쇠는 QR코드와 그 아래 코드에만 있습니다. 2시간이 지나면 화면이 닫힙니다. 사본은 그때 이 페이지가 열려 있으면 바로, 아니면 다음에 누군가 열 때 지워집니다. 기록을 저장하거나 ‘한국어로 옮기기’를 누르면 기록이, 통역을 쓰면 대화가 Claude에게 전달되므로 실제 아이의 정보는 넣지 마세요.</p>
 <p class="m">근거: <a href="https://www.nice.org.uk/guidance/cg128/chapter/recommendations">NICE CG128</a>, <a href="https://www.cdc.gov/act-early/milestones/2-years.html">CDC 2세 발달 이정표</a>, <a href="https://cdc.gov/act-early/digital-online-checklist/18-months.html">CDC 18개월 체크리스트</a>. 대전 정밀검사 병원: <a href="https://seogu.go.kr/health/sub03_03_02.do">서구 보건소</a>. 대전 가족센터: <a href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=2269">대전시</a>. 대전 보건소: <a href="https://www.donggu.go.kr/dg/kor/contents/209">동구</a>, <a href="https://djjunggu.go.kr/health/sub04_07_08.do">중구</a>, <a href="https://www.yuseong.go.kr/health/sub03_03_02.do">유성구</a>, <a href="https://www.daedeok.go.kr/chc/goContents.do?link=%2Fchc%2Fchc02%2FCHC020401&amp;menuId=CHC020401">대덕구</a>. 다른 지역 병원: <a href="https://www.mohw.go.kr/menu.es?mid=a10710060500">보건복지부 발달장애인 거점병원</a>. 인천 센터: <a href="https://www.incheon.go.kr/welfare/WE020509">인천시 가족센터</a>, <a href="https://www.mogef.go.kr/sp/fam/sp_fam_f003.do">가족센터 대표번호</a>. 통역: <a href="https://www.mogef.go.kr/sp/fam/sp_fam_f011.do">다누리콜센터</a>.</p>
 </div></details></div></footer>
-<script src="intro.js?v=1"></script><script src="qrcode.js"></script>
+<script src="intro.js?v=2"></script><script src="qrcode.js"></script>
 <script src="text.js"></script>
 <script src="prompts.js"></script>
 <script src="first.js?v=10"></script>
@@ -468,7 +468,7 @@ function blank(){return {...seed(),lang:2,lg:false,on:false,page:'lang',ag:[fals
 const snap=x=>JSON.parse(JSON.stringify({t:Date.now(),child:x.child,recs:x.recs.filter(r=>!r.skip),chk:x.chk,hist:x.hist}));
 let s,busy=false,msg='',undo=null,edit='',rec=null,ai=null,tb=false,hit='';
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-function boot(d,x){const h=!x&&location.hash.match(HASH);if(h){openShare(h);return}const g=!x&&location.hash.match(DEMO);if(g){openDemo(g[1]);return}try{s=d?.recs?d:JSON.parse(localStorage.getItem(KEY))}catch{}
+function boot(d,x){const h=!x&&location.hash.match(HASH);if(h){openShare(h);return}const g=!x&&location.hash.match(DEMO);if(g){openDemo(g[1]);return}try{s=d?.recs?d:JSON.parse(localStorage.getItem(KEY))}catch{}if(s?.page&&new URLSearchParams(location.search).has('intro'))s.page='lang';
  // 예전 화면에서 직접 남긴 기록은 이어서 쓰고, 예시만 있었다면 처음 화면부터 시작한다
  if(s?.recs&&(s.v||0)<5){const z=seed();if(s.recs.every(r=>/^[a-e]$/.test(r.id)))s=null;else{const c={...z.child,...s.child},[y,m,q]=c.birth.split('-').map(Number);c.raw={date:[y,m,q],wk:+c.gest||undefined};c.bh=c.bw='';s={...z,talk:[],...s,child:c,growth:+c.ht||+c.wt?[{d:iso(Date.now()),...(+c.ht&&{h:+c.ht}),...(+c.wt&&{w:+c.wt}),...(+c.hc&&{c:+c.hc})}]:[],v:5,page:'home',nav:[]}}}
  if(!s?.recs||!P[s.page])s=blank();if(!['mom','doc'].includes(s.role))s.role='mom';draw();const c=!x&&location.hash.match(DECH);if(c)openDec(c[1])}
